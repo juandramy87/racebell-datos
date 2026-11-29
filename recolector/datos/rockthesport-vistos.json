@@ -6299,6 +6299,11 @@
   "v3": true,
   "motivo": "fuera de España o sin provincia: La Cizur-Gares 2026 (None)"
  },
+ "laconquista27": {
+  "espana": true,
+  "provincia": "Navarra",
+  "fecha": "2027-05-09"
+ },
  "lagos2026": {
   "espana": true,
   "provincia": "Asturias",
@@ -6412,6 +6417,11 @@
   "espana": true,
   "provincia": "Gipuzkoa",
   "fecha": "2025-12-31"
+ },
+ "legazpi-san-silbestrea-2026": {
+  "espana": true,
+  "provincia": "Gipuzkoa",
+  "fecha": "2026-12-31"
  },
  "legendaria-gran-fondo-2027": {
   "espana": false,
@@ -9219,6 +9229,11 @@
   "espana": true,
   "provincia": "Bizkaia",
   "fecha": "2026-09-19"
+ },
+ "trail-canarias-running": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: Trail Canarias Running (None)"
  },
  "trail-cap-de-creus-2026": {
   "espana": true,

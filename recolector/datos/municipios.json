@@ -1297,6 +1297,11 @@
   "lat": 39.1839,
   "lon": -0.3151
  },
+ "foz|lugo": {
+  "provincia": "Lugo",
+  "lat": 43.5826,
+  "lon": -7.3163
+ },
  "fraga|huesca": {
   "provincia": "Huesca",
   "lat": 41.4763,
@@ -2334,6 +2339,11 @@
   "provincia": "Baleares",
   "lat": 39.5696,
   "lon": 2.6501
+ },
+ "palomares del rio|sevilla": {
+  "provincia": "Sevilla",
+  "lat": 37.319,
+  "lon": -6.0634
  },
  "paradas|sevilla": {
   "provincia": "Sevilla",
