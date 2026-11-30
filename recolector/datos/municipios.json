@@ -223,6 +223,7 @@
  },
  "almedijar|castellon": null,
  "almenara de tormes|salamanca": null,
+ "almenara|castellon": null,
  "almendralejo|badajoz": {
   "provincia": "Badajoz",
   "lat": 38.6847,
@@ -291,6 +292,11 @@
   "provincia": "Bizkaia",
   "lat": 43.168,
   "lon": -2.6312
+ },
+ "anna|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.0204,
+  "lon": -0.6461
  },
  "antas|almeria": {
   "provincia": "Almería",
@@ -487,6 +493,11 @@
   "lat": 37.9458,
   "lon": -1.3415
  },
+ "barreros los|murcia": {
+  "provincia": "Murcia",
+  "lat": 37.6303,
+  "lon": -1.002
+ },
  "barrio el crucero|burgos": {
   "provincia": "Burgos",
   "lat": 42.3357,
@@ -618,6 +629,7 @@
   "lat": 39.5917,
   "lon": -0.4623
  },
+ "betxi|castellon": null,
  "bigastro|alicante": {
   "provincia": "Alicante",
   "lat": 38.0628,
@@ -659,6 +671,11 @@
   "lat": 37.5657,
   "lon": -1.3067
  },
+ "bolvir|girona": {
+  "provincia": "Girona",
+  "lat": 42.4179,
+  "lon": 1.8798
+ },
  "borja|zaragoza": {
   "provincia": "Zaragoza",
   "lat": 41.8348,
@@ -675,6 +692,11 @@
   "provincia": "Murcia",
   "lat": 38.0497,
   "lon": -1.6706
+ },
+ "burgos|burgos": {
+  "provincia": "Burgos",
+  "lat": 42.3448,
+  "lon": -3.6812
  },
  "burguillos del cerro|badajoz": {
   "provincia": "Badajoz",
@@ -710,6 +732,11 @@
   "provincia": "Cádiz",
   "lat": 36.5297,
   "lon": -6.2929
+ },
+ "calatayud|zaragoza": {
+  "provincia": "Zaragoza",
+  "lat": 41.3528,
+  "lon": -1.6423
  },
  "calles|valencia": {
   "provincia": "Valencia",
@@ -1099,6 +1126,11 @@
   "lat": 36.7573,
   "lon": -5.5067
  },
+ "el burgo|malaga": {
+  "provincia": "Málaga",
+  "lat": 36.7904,
+  "lon": -4.9481
+ },
  "el casar|guadalajara": null,
  "el cuervo de sevilla|sevilla": {
   "provincia": "Sevilla",
@@ -1244,6 +1276,11 @@
   "lat": 43.2461,
   "lon": -2.8913
  },
+ "ezcaray|la rioja": {
+  "provincia": "La Rioja",
+  "lat": 42.261,
+  "lon": -3.029
+ },
  "farajan|malaga": {
   "provincia": "Málaga",
   "lat": 36.6162,
@@ -1376,6 +1413,11 @@
   "provincia": "Almería",
   "lat": 37.1854,
   "lon": -1.8203
+ },
+ "gascones|madrid": {
+  "provincia": "Madrid",
+  "lat": 41.0186,
+  "lon": -3.6415
  },
  "gaucin|malaga": {
   "provincia": "Málaga",
@@ -1545,6 +1587,11 @@
   "lat": 37.7643,
   "lon": -3.0773
  },
+ "huesca|huesca": {
+  "provincia": "Huesca",
+  "lat": 42.1383,
+  "lon": -0.4081
+ },
  "huevar del aljarafe|sevilla": {
   "provincia": "Sevilla",
   "lat": 37.3559,
@@ -1644,6 +1691,11 @@
   "provincia": "Madrid",
   "lat": 40.8652,
   "lon": -3.6125
+ },
+ "la fuente de san esteban|salamanca": {
+  "provincia": "Salamanca",
+  "lat": 40.8011,
+  "lon": -6.2574
  },
  "la garrovilla|badajoz": {
   "provincia": "Badajoz",
@@ -1768,6 +1820,7 @@
   "lat": 42.5935,
   "lon": -5.5616
  },
+ "lerin|navarra": null,
  "les borges blanques|lleida": {
   "provincia": "Lleida",
   "lat": 41.5203,
@@ -1920,6 +1973,11 @@
   "provincia": "Granada",
   "lat": 36.7755,
   "lon": -3.3959
+ },
+ "lumbrales|salamanca": {
+  "provincia": "Salamanca",
+  "lat": 40.9365,
+  "lon": -6.7204
  },
  "macanet de cabrenys|girona": {
   "provincia": "Girona",
@@ -2161,6 +2219,11 @@
   "lon": -1.0858
  },
  "mugardos|a coruna": null,
+ "mula|murcia": {
+  "provincia": "Murcia",
+  "lat": 38.0419,
+  "lon": -1.4907
+ },
  "mundaka|bizkaia": {
   "provincia": "Bizkaia",
   "lat": 43.4078,
@@ -2449,6 +2512,11 @@
   "lon": -3.5215
  },
  "plaza de la iglesia de alcutar|granada": null,
+ "plaza de la iglesia|salamanca": {
+  "provincia": "Salamanca",
+  "lat": 40.8513,
+  "lon": -6.6132
+ },
  "pliego|murcia": {
   "provincia": "Murcia",
   "lat": 37.9885,
@@ -2543,6 +2611,11 @@
   "provincia": "Cádiz",
   "lat": 36.9213,
   "lon": -5.5421
+ },
+ "puigverd de lleida|lleida": {
+  "provincia": "Lleida",
+  "lat": 41.5436,
+  "lon": 0.7334
  },
  "quart de les valls|valencia": {
   "provincia": "Valencia",
@@ -3041,6 +3114,11 @@
   "lat": 39.1586,
   "lon": -3.0215
  },
+ "toro zamora|zamora": {
+  "provincia": "Zamora",
+  "lat": 41.5217,
+  "lon": -5.394
+ },
  "torre pacheco|murcia": {
   "provincia": "Murcia",
   "lat": 37.7847,
@@ -3273,6 +3351,11 @@
   "lat": 36.6966,
   "lon": -5.386
  },
+ "villamartin|cadiz": {
+  "provincia": "Cádiz",
+  "lat": 36.8592,
+  "lon": -5.6435
+ },
  "villanueva de gallego|zaragoza": {
   "provincia": "Zaragoza",
   "lat": 41.786,
@@ -3304,6 +3387,11 @@
   "provincia": "Córdoba",
   "lat": 37.848,
   "lon": -4.9138
+ },
+ "villarta de san juan|ciudad real": {
+  "provincia": "Ciudad Real",
+  "lat": 39.2384,
+  "lon": -3.4235
  },
  "villaverde del rio|sevilla": {
   "provincia": "Sevilla",
