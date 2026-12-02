@@ -25,6 +25,11 @@
   "lon": -15.7023
  },
  "aguas nuevas|albacete": null,
+ "aguilar de campoo palencia|palencia": {
+  "provincia": "Palencia",
+  "lat": 42.7956,
+  "lon": -4.3037
+ },
  "aguilar de la frontera|cordoba": {
   "provincia": "Córdoba",
   "lat": 37.5147,
@@ -176,6 +181,7 @@
   "lat": 40.5961,
   "lon": -3.4974
  },
+ "algimia de almonacid|castellon": null,
  "alginet|valencia": {
   "provincia": "Valencia",
   "lat": 39.2651,
@@ -190,6 +196,11 @@
   "provincia": "Lleida",
   "lat": 41.7361,
   "lon": 0.5859
+ },
+ "alguazas|murcia": {
+  "provincia": "Murcia",
+  "lat": 38.0515,
+  "lon": -1.2416
  },
  "alhaurin de la torre|malaga": {
   "provincia": "Málaga",
@@ -391,6 +402,7 @@
   "lon": -2.9187
  },
  "artziniega|alava": null,
+ "arzua|a coruna": null,
  "aspe|alicante": {
   "provincia": "Alicante",
   "lat": 38.3461,
@@ -764,6 +776,11 @@
   "lon": 2.7674
  },
  "campo de criptana|": null,
+ "campo de criptana|ciudad real": {
+  "provincia": "Ciudad Real",
+  "lat": 39.4053,
+  "lon": -3.1255
+ },
  "campoamor|alicante": {
   "provincia": "Alicante",
   "lat": 38.3576,
@@ -913,6 +930,11 @@
   "provincia": "Valencia",
   "lat": 39.4034,
   "lon": -0.4029
+ },
+ "cazalla de la sierra|sevilla": {
+  "provincia": "Sevilla",
+  "lat": 37.9322,
+  "lon": -5.7595
  },
  "cehegin|murcia": {
   "provincia": "Murcia",
@@ -1617,6 +1639,11 @@
   "lat": 43.3383,
   "lon": -1.7888
  },
+ "iscar valladolid|valladolid": {
+  "provincia": "Valladolid",
+  "lat": 41.3635,
+  "lon": -4.5339
+ },
  "iurreta|bizkaia": {
   "provincia": "Bizkaia",
   "lat": 43.1767,
@@ -1886,6 +1913,11 @@
   "lat": 41.9509,
   "lon": 1.4724
  },
+ "lloret de mar|girona": {
+  "provincia": "Girona",
+  "lat": 41.6974,
+  "lon": 2.8392
+ },
  "llosa de ranes la|valencia": {
   "provincia": "Valencia",
   "lat": 39.0214,
@@ -2085,6 +2117,11 @@
   "lat": 40.7358,
   "lon": -3.9456
  },
+ "medina del campo valladolid|valladolid": {
+  "provincia": "Valladolid",
+  "lat": 41.3085,
+  "lon": -4.915
+ },
  "melilla|melilla": {
   "provincia": "Melilla",
   "lat": 35.2919,
@@ -2187,6 +2224,11 @@
   "provincia": "Barcelona",
   "lat": 41.5515,
   "lon": 2.2481
+ },
+ "montserrat|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.3576,
+  "lon": -0.6031
  },
  "montuiri|baleares": {
   "provincia": "Baleares",
@@ -2297,6 +2339,11 @@
  },
  "o pino|a coruna": null,
  "o porto do son|a coruna": null,
+ "ogijares|granada": {
+  "provincia": "Granada",
+  "lat": 37.1237,
+  "lon": -3.6167
+ },
  "ojen|malaga": {
   "provincia": "Málaga",
   "lat": 36.5645,
@@ -2345,6 +2392,7 @@
   "lon": -0.9131
  },
  "oropesa del mar|castellon": null,
+ "oroso sigueiro|a coruna": null,
  "otura|granada": {
   "provincia": "Granada",
   "lat": 37.0713,
@@ -2465,6 +2513,11 @@
   "provincia": "Tarragona",
   "lat": 41.1853,
   "lon": 1.2477
+ },
+ "perales del puerto|caceres": {
+  "provincia": "Cáceres",
+  "lat": 40.1546,
+  "lon": -6.6824
  },
  "petra|baleares": {
   "provincia": "Baleares",
@@ -2611,6 +2664,11 @@
   "provincia": "Cádiz",
   "lat": 36.9213,
   "lon": -5.5421
+ },
+ "puigcerda|girona": {
+  "provincia": "Girona",
+  "lat": 42.4318,
+  "lon": 1.9279
  },
  "puigverd de lleida|lleida": {
   "provincia": "Lleida",
@@ -2791,6 +2849,11 @@
   "lat": 36.2101,
   "lon": -5.3868
  },
+ "san salvador|valladolid": {
+  "provincia": "Valladolid",
+  "lat": 41.6202,
+  "lon": -5.0868
+ },
  "san sebastian de los reyes|madrid": {
   "provincia": "Madrid",
   "lat": 40.5474,
@@ -2887,6 +2950,11 @@
   "lat": 41.4519,
   "lon": 2.2081
  },
+ "santa cruz de la zarza|toledo": {
+  "provincia": "Toledo",
+  "lat": 39.9813,
+  "lon": -3.1886
+ },
  "santa cruz|murcia": {
   "provincia": "Murcia",
   "lat": 38.0211,
@@ -2945,11 +3013,17 @@
   "lat": 37.9417,
   "lon": -1.128
  },
+ "santomera|murcia": {
+  "provincia": "Murcia",
+  "lat": 38.0817,
+  "lon": -1.0589
+ },
  "santurtzi|bizkaia": {
   "provincia": "Bizkaia",
   "lat": 43.3288,
   "lon": -3.0319
  },
+ "segorbe|castellon": null,
  "segovia|segovia": {
   "provincia": "Segovia",
   "lat": 40.9481,
@@ -3030,6 +3104,11 @@
   "provincia": "Valencia",
   "lat": 39.2026,
   "lon": -0.3112
+ },
+ "sumacarcer|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.0962,
+  "lon": -0.6296
  },
  "tacoronte|santa cruz de tenerife": {
   "provincia": "Santa Cruz de Tenerife",
@@ -3199,6 +3278,11 @@
   "provincia": "Granada",
   "lat": 37.1982,
   "lon": -3.8715
+ },
+ "trebujena|cadiz": {
+  "provincia": "Cádiz",
+  "lat": 36.8693,
+  "lon": -6.1767
  },
  "trujillo|caceres": {
   "provincia": "Cáceres",
@@ -3393,6 +3477,11 @@
   "lat": 39.2384,
   "lon": -3.4235
  },
+ "villasana de mena burgos|burgos": {
+  "provincia": "Burgos",
+  "lat": 43.1005,
+  "lon": -3.283
+ },
  "villaverde del rio|sevilla": {
   "provincia": "Sevilla",
   "lat": 37.5919,
@@ -3443,6 +3532,11 @@
   "provincia": "Toledo",
   "lat": 39.5823,
   "lon": -3.8702
+ },
+ "yecla|murcia": {
+  "provincia": "Murcia",
+  "lat": 38.6136,
+  "lon": -1.1158
  },
  "yepes|toledo": {
   "provincia": "Toledo",

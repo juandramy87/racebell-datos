@@ -19,6 +19,11 @@
   "provincia": "Tarragona",
   "fecha": "2026-09-20"
  },
+ "-campeonato-de-espana-ind-y-ssaa-cxm-xiii-abades-stones": {
+  "espana": true,
+  "provincia": "Granada",
+  "fecha": "2027-03-14"
+ },
  "-campus-de-atletismo-pamplona-iruna-semana-santa-2026": {
   "espana": true,
   "provincia": "Navarra",
@@ -1054,6 +1059,11 @@
   "provincia": "Madrid",
   "fecha": "2026-09-27"
  },
+ "40-marxa-pels-camins-del-penedes-2026": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: 40ª Marxa pels Camins del Penedès 2026 (None)"
+ },
  "40a-mitja-sant-cugat-2027": {
   "espana": true,
   "provincia": "Barcelona",
@@ -1545,6 +1555,11 @@
   "provincia": "Navarra",
   "fecha": "2025-12-31"
  },
+ "altsasuko-xlviii-san-silvestre-lasterketa": {
+  "espana": true,
+  "provincia": "Navarra",
+  "fecha": "2026-12-31"
+ },
  "amanece-trail-ayna": {
   "espana": true,
   "provincia": "Albacete",
@@ -1798,6 +1813,11 @@
   "fecha": "2025-12-06"
  },
  "backyar-ultra-los-verdaderos-heroes": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: Backyar ultra los verdaderos heroes (None)"
+ },
+ "backyar-ultra-los-verdaderos-heroess": {
   "espana": false,
   "v3": true,
   "motivo": "fuera de España o sin provincia: Backyar ultra los verdaderos heroes (None)"
@@ -3787,6 +3807,11 @@
   "espana": false,
   "motivo": "no es a pie: Durangoko IV. Mendi Duatloia - Smurfit Westrock Saria"
  },
+ "ebro-gold-ride-2027": {
+  "espana": true,
+  "provincia": "Burgos",
+  "fecha": "2027-04-17"
+ },
  "ebrogoldride26": {
   "espana": true,
   "provincia": "Burgos",
@@ -4148,6 +4173,11 @@
   "espana": true,
   "provincia": "Baleares",
   "fecha": "2026-05-10"
+ },
+ "galar-trail-20-2-edicion": {
+  "espana": true,
+  "provincia": "Navarra",
+  "fecha": "2027-03-07"
  },
  "galasolidaria": {
   "espana": true,
@@ -7683,6 +7713,11 @@
   "provincia": "A Coruña",
   "fecha": "2026-10-01"
  },
+ "pilates-para-cuidadors-decembro": {
+  "espana": true,
+  "provincia": "A Coruña",
+  "fecha": "2026-12-07"
+ },
  "pirate-race-betera": {
   "espana": true,
   "provincia": "Valencia",
@@ -8082,6 +8117,11 @@
   "provincia": "Valladolid",
   "fecha": "2026-11-21"
  },
+ "rocodromo-alvaro-paredes-izquierdo-semana-0912-al-1212": {
+  "espana": true,
+  "provincia": "Valladolid",
+  "fecha": "2026-12-12"
+ },
  "rocodromo-alvaro-paredes-izquierdo-semana-0912-al-1312": {
   "espana": true,
   "provincia": "Valladolid",
@@ -8320,6 +8360,11 @@
   "v3": true,
   "motivo": "fuera de España o sin provincia: San Romaneko IV. Kronoigoera 2026 (None)"
  },
+ "san-silvestre-acuatica-hellin": {
+  "espana": true,
+  "provincia": "Albacete",
+  "fecha": "2026-12-26"
+ },
  "san-silvestre-burriana-25": {
   "espana": true,
   "provincia": "Castellón",
@@ -8439,6 +8484,11 @@
   "espana": false,
   "v3": true,
   "motivo": "fuera de España o sin provincia: San Silvestre Vallera 2025 (None)"
+ },
+ "san-silvestre-vallera-2026": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: San Silvestre Vallera 2026 (None)"
  },
  "sanduzelaikozubiak2026": {
   "espana": true,
@@ -9663,6 +9713,11 @@
   "provincia": "Barcelona",
   "fecha": "2025-11-29"
  },
+ "tudela-cycling-solidario-2027": {
+  "espana": true,
+  "provincia": "Navarra",
+  "fecha": "2027-02-13"
+ },
  "tuejar-contra-el-cancer-2026": {
   "espana": true,
   "provincia": "Valencia",
@@ -10296,6 +10351,11 @@
   "espana": true,
   "provincia": "Gipuzkoa",
   "fecha": "2026-05-23"
+ },
+ "vi-trail-la-regalina-2027": {
+  "espana": true,
+  "provincia": "Asturias",
+  "fecha": "2027-03-14"
  },
  "vi-trail-navajas": {
   "espana": true,
@@ -11384,6 +11444,11 @@
   "provincia": "Alicante",
   "fecha": "2025-12-14"
  },
+ "xiv-perimetral-a-benissa-2027": {
+  "espana": true,
+  "provincia": "Alicante",
+  "fecha": "2027-03-13"
+ },
  "xiv-san-pintena-2026": {
   "espana": true,
   "provincia": "Madrid",
@@ -11882,6 +11947,11 @@
   "espana": true,
   "provincia": "Girona",
   "fecha": "2026-09-11"
+ },
+ "xx-sant-silvestre-alcoiana": {
+  "espana": true,
+  "provincia": "Alicante",
+  "fecha": "2026-12-31"
  },
  "xx-trail-mularroya": {
   "espana": true,
