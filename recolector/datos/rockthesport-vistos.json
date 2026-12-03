@@ -5883,7 +5883,7 @@
  },
  "jinglegirls": {
   "espana": true,
-  "provincia": "Barcelona",
+  "provincia": "Lugo",
   "fecha": "2026-12-13"
  },
  "jjp-sherry-maraton-2026": {
@@ -6130,6 +6130,11 @@
   "espana": true,
   "provincia": "Madrid",
   "fecha": "2026-06-07"
+ },
+ "kilometroak-iratirentzat": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: Kilometroak Iratirentzat (None)"
  },
  "kintoa-all-mountain-race-2026": {
   "espana": false,
@@ -6914,6 +6919,11 @@
   "provincia": "Asturias",
   "fecha": "2026-07-04"
  },
+ "medalla-finisher-circuito-nacional-de-running-pdc-sevilla-13-diciembre-2026": {
+  "espana": true,
+  "provincia": "Sevilla",
+  "fecha": "2026-12-13"
+ },
  "media-del-lince-2025": {
   "espana": true,
   "provincia": "Sevilla",
@@ -7532,6 +7542,11 @@
   "espana": true,
   "provincia": "Girona",
   "fecha": "2026-05-03"
+ },
+ "pa-amb-tomaquet-2027": {
+  "espana": true,
+  "provincia": "Girona",
+  "fecha": "2027-04-25"
  },
  "pack-alojamiento-cbbr-ar-diamante": {
   "espana": false,
@@ -8425,6 +8440,11 @@
   "v3": true,
   "motivo": "fuera de España o sin provincia: San Silvestre Las Regueras 2025 (None)"
  },
+ "san-silvestre-las-regueras-2026": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: San Silvestre Las Regueras 2026 (None)"
+ },
  "san-silvestre-majadahonda": {
   "espana": true,
   "provincia": "Madrid",
@@ -9043,6 +9063,11 @@
   "espana": false,
   "motivo": "no es a pie: Swimrun Costa Azahar '2026"
  },
+ "swimrun-costa-azahar-2027": {
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Swimrun Costa Azahar '2027"
+ },
  "t3t-mendi-maratoia-2026": {
   "espana": true,
   "provincia": "Gipuzkoa",
@@ -9128,6 +9153,11 @@
   "espana": true,
   "provincia": "Málaga",
   "fecha": "2026-02-22"
+ },
+ "the-iron-punch-spain-tour-2027": {
+  "espana": true,
+  "provincia": "Almería",
+  "fecha": "2027-02-06"
  },
  "the-last-lap-backyard-ultra-vilabella": {
   "espana": true,
@@ -10557,6 +10587,11 @@
   "provincia": "Alicante",
   "fecha": "2027-03-21"
  },
+ "viii-quedada-ningun-nino-sin-juguete-": {
+  "espana": true,
+  "provincia": "Madrid",
+  "fecha": "2026-12-20"
+ },
  "viii-rodanas-trail-race-villa-de-epila": {
   "espana": false,
   "v3": true,
@@ -11892,6 +11927,11 @@
  "xviii-f2r-2027": {
   "espana": false,
   "motivo": "circuito o temporada, no una carrera: XVIII Formentera to Run 2027"
+ },
+ "xviii-osan-cross-mountain": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: XVIII Osan Cross Mountain (None)"
  },
  "xviii-trail-villa-de-azuebar": {
   "espana": true,

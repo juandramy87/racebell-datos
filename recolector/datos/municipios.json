@@ -120,6 +120,11 @@
   "lat": 40.482,
   "lon": -3.364
  },
+ "alcaniz|teruel": {
+  "provincia": "Teruel",
+  "lat": 41.0507,
+  "lon": -0.13
+ },
  "alcantarilla|murcia": {
   "provincia": "Murcia",
   "lat": 37.9681,
@@ -325,6 +330,11 @@
   "lat": 37.8949,
   "lon": -6.5624
  },
+ "aranda de duero burgos|burgos": {
+  "provincia": "Burgos",
+  "lat": 41.6715,
+  "lon": -3.6851
+ },
  "aranda de duero|burgos": {
   "provincia": "Burgos",
   "lat": 41.6715,
@@ -385,6 +395,11 @@
   "provincia": "Bizkaia",
   "lat": 43.2066,
   "lon": -2.8874
+ },
+ "arroyo de la luz|caceres": {
+  "provincia": "Cáceres",
+  "lat": 39.484,
+  "lon": -6.5846
  },
  "arroyo de san servan|badajoz": {
   "provincia": "Badajoz",
@@ -540,6 +555,11 @@
   "lat": 41.9542,
   "lon": 3.2088
  },
+ "bejar salamanca|salamanca": {
+  "provincia": "Salamanca",
+  "lat": 40.3866,
+  "lon": -5.765
+ },
  "bellavista|sevilla": {
   "provincia": "Sevilla",
   "lat": 37.3215,
@@ -600,6 +620,11 @@
   "provincia": "Murcia",
   "lat": 38.0468,
   "lon": -1.0014
+ },
+ "benifaio|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.2854,
+  "lon": -0.4263
  },
  "benifla|valencia": {
   "provincia": "Valencia",
@@ -765,6 +790,11 @@
   "lat": 39.5496,
   "lon": 2.5184
  },
+ "camarena|toledo": {
+  "provincia": "Toledo",
+  "lat": 40.0926,
+  "lon": -4.1213
+ },
  "camas|sevilla": {
   "provincia": "Sevilla",
   "lat": 37.402,
@@ -774,6 +804,11 @@
   "provincia": "Girona",
   "lat": 42.094,
   "lon": 2.7674
+ },
+ "campillo de adentro|murcia": {
+  "provincia": "Murcia",
+  "lat": 37.5677,
+  "lon": -1.1511
  },
  "campo de criptana|": null,
  "campo de criptana|ciudad real": {
@@ -1113,6 +1148,11 @@
   "lat": 43.1707,
   "lon": -2.6335
  },
+ "durcal|granada": {
+  "provincia": "Granada",
+  "lat": 36.9879,
+  "lon": -3.5664
+ },
  "ecija|sevilla": {
   "provincia": "Sevilla",
   "lat": 37.5406,
@@ -1272,6 +1312,11 @@
  },
  "espinosa de henares|guadalajara": null,
  "espluga de francola l 039|tarragona": null,
+ "espluga de francoli l 039|tarragona": {
+  "provincia": "Tarragona",
+  "lat": 41.405,
+  "lon": 1.1242
+ },
  "espolla|girona": {
   "provincia": "Girona",
   "lat": 42.3893,
@@ -1406,6 +1451,7 @@
   "lat": 41.5114,
   "lon": -0.6287
  },
+ "fuentes de valdepero monzon de campos palencia|palencia": null,
  "fuentiduena de tajo|madrid": {
   "provincia": "Madrid",
   "lat": 40.1185,
@@ -1476,6 +1522,11 @@
   "provincia": "Girona",
   "lat": 41.9793,
   "lon": 2.8199
+ },
+ "golmayo soria|soria": {
+  "provincia": "Soria",
+  "lat": 41.7664,
+  "lon": -2.5229
  },
  "gran tarajal|las palmas": {
   "provincia": "Las Palmas",
@@ -2235,6 +2286,11 @@
   "lat": 39.5672,
   "lon": 2.9813
  },
+ "moralzarzal|madrid": {
+  "provincia": "Madrid",
+  "lat": 40.6792,
+  "lon": -3.9722
+ },
  "morana|pontevedra": {
   "provincia": "Pontevedra",
   "lat": 42.5626,
@@ -2483,6 +2539,11 @@
   "lat": 36.523,
   "lon": -5.8647
  },
+ "pedrajas de san esteban valladolid|valladolid": {
+  "provincia": "Valladolid",
+  "lat": 41.342,
+  "lon": -4.5807
+ },
  "pedreguer|alicante": {
   "provincia": "Alicante",
   "lat": 38.7938,
@@ -2620,6 +2681,7 @@
   "lat": 36.7879,
   "lon": -5.5572
  },
+ "pravia|asturias": null,
  "premia de mar|barcelona": {
   "provincia": "Barcelona",
   "lat": 41.4927,
@@ -2925,6 +2987,11 @@
   "lon": 2.6791
  },
  "sant sadurna d 039 anoia|barcelona": null,
+ "sant sadurni d 039 anoia|barcelona": {
+  "provincia": "Barcelona",
+  "lat": 41.456,
+  "lon": 1.7871
+ },
  "sant vicenc de castellet|barcelona": {
   "provincia": "Barcelona",
   "lat": 41.667,
@@ -2970,6 +3037,11 @@
   "provincia": "Barcelona",
   "lat": 41.5578,
   "lon": 1.5812
+ },
+ "santa maria de cayon|cantabria": {
+  "provincia": "Cantabria",
+  "lat": 43.3098,
+  "lon": -3.8555
  },
  "santa perpetua de mogoda|barcelona": {
   "provincia": "Barcelona",
@@ -3198,6 +3270,11 @@
   "lat": 41.5217,
   "lon": -5.394
  },
+ "torquemada baltanas palencia|palencia": {
+  "provincia": "Palencia",
+  "lat": 42.0072,
+  "lon": -4.178
+ },
  "torre pacheco|murcia": {
   "provincia": "Murcia",
   "lat": 37.7847,
@@ -3293,6 +3370,11 @@
   "provincia": "Pontevedra",
   "lat": 42.0669,
   "lon": -8.6638
+ },
+ "ubrique|cadiz": {
+  "provincia": "Cádiz",
+  "lat": 36.6776,
+  "lon": -5.443
  },
  "ugao miraballes|bizkaia": {
   "provincia": "Bizkaia",
