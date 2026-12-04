@@ -120,6 +120,11 @@
   "lat": 40.482,
   "lon": -3.364
  },
+ "alcalali|alicante": {
+  "provincia": "Alicante",
+  "lat": 38.7496,
+  "lon": -0.0414
+ },
  "alcaniz|teruel": {
   "provincia": "Teruel",
   "lat": 41.0507,
@@ -135,6 +140,11 @@
   "provincia": "Valencia",
   "lat": 39.3677,
   "lon": -0.4447
+ },
+ "alcaudete de la jara|toledo": {
+  "provincia": "Toledo",
+  "lat": 39.7885,
+  "lon": -4.8701
  },
  "alcaudete|jaen": {
   "provincia": "Jaén",
@@ -160,6 +170,11 @@
   "provincia": "Barcelona",
   "lat": 41.4956,
   "lon": 2.2935
+ },
+ "alfarnate|malaga": {
+  "provincia": "Málaga",
+  "lat": 36.9943,
+  "lon": -4.2604
  },
  "algar de palancia|valencia": {
   "provincia": "Valencia",
@@ -308,6 +323,11 @@
   "provincia": "Bizkaia",
   "lat": 43.168,
   "lon": -2.6312
+ },
+ "anievas|cantabria": {
+  "provincia": "Cantabria",
+  "lat": 43.2019,
+  "lon": -4.0052
  },
  "anna|valencia": {
   "provincia": "Valencia",
@@ -585,6 +605,11 @@
   "lat": 36.5945,
   "lon": -4.5723
  },
+ "benalup casas viejas|cadiz": {
+  "provincia": "Cádiz",
+  "lat": 36.3449,
+  "lon": -5.8137
+ },
  "benamargosa|malaga": {
   "provincia": "Málaga",
   "lat": 36.8353,
@@ -720,6 +745,11 @@
  },
  "borriol|castellon": null,
  "brihuega|guadalajara": null,
+ "briviesca burgos|burgos": {
+  "provincia": "Burgos",
+  "lat": 42.555,
+  "lon": -3.3015
+ },
  "buitrago del lozoya|madrid": {
   "provincia": "Madrid",
   "lat": 40.9953,
@@ -804,6 +834,11 @@
   "provincia": "Girona",
   "lat": 42.094,
   "lon": 2.7674
+ },
+ "campaspero valladolid|valladolid": {
+  "provincia": "Valladolid",
+  "lat": 41.4918,
+  "lon": -4.1941
  },
  "campillo de adentro|murcia": {
   "provincia": "Murcia",
@@ -890,6 +925,11 @@
   "provincia": "Málaga",
   "lat": 36.8935,
   "lon": -4.4288
+ },
+ "casarabonela|malaga": {
+  "provincia": "Málaga",
+  "lat": 36.7852,
+  "lon": -4.8431
  },
  "casas del monte|caceres": {
   "provincia": "Cáceres",
@@ -2286,6 +2326,11 @@
   "lat": 39.5672,
   "lon": 2.9813
  },
+ "moraira|alicante": {
+  "provincia": "Alicante",
+  "lat": 38.6881,
+  "lon": 0.1345
+ },
  "moralzarzal|madrid": {
   "provincia": "Madrid",
   "lat": 40.6792,
@@ -2636,6 +2681,11 @@
   "lat": 37.9885,
   "lon": -1.5061
  },
+ "pobla de vallbona la|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.5856,
+  "lon": -0.5516
+ },
  "polanco|cantabria": {
   "provincia": "Cantabria",
   "lat": 43.3846,
@@ -2675,6 +2725,11 @@
   "provincia": "Bizkaia",
   "lat": 43.319,
   "lon": -3.0199
+ },
+ "potes|cantabria": {
+  "provincia": "Cantabria",
+  "lat": 43.1537,
+  "lon": -4.6234
  },
  "prado del rey|cadiz": {
   "provincia": "Cádiz",
@@ -2756,6 +2811,11 @@
   "provincia": "Tarragona",
   "lat": 41.1556,
   "lon": 1.1076
+ },
+ "riano leon|leon": {
+  "provincia": "León",
+  "lat": 42.9756,
+  "lon": -5.0057
  },
  "ribadavia|ourense": {
   "provincia": "Ourense",
@@ -3214,6 +3274,7 @@
   "lat": 41.1172,
   "lon": 1.2546
  },
+ "teatro multiusos huercal de almeria|almeria": null,
  "teba|malaga": {
   "provincia": "Málaga",
   "lat": 36.9835,
@@ -3664,6 +3725,11 @@
   "provincia": "Murcia",
   "lat": 38.0105,
   "lon": -0.9979
+ },
+ "zestoa|gipuzkoa": {
+  "provincia": "Gipuzkoa",
+  "lat": 43.2401,
+  "lon": -2.2585
  },
  "zornotza|bizkaia": {
   "provincia": "Bizkaia",

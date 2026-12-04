@@ -881,7 +881,7 @@
  "2a-prova-de-lliga-cxm-femecv-2027-banyeres-de-mariola": {
   "espana": true,
   "provincia": "Alicante",
-  "fecha": "2027-02-14"
+  "fecha": "2027-02-28"
  },
  "2carrera-caravana-de-vida": {
   "espana": true,
@@ -1535,6 +1535,11 @@
   "provincia": "Gipuzkoa",
   "fecha": "2026-04-26"
  },
+ "alonako-igoera-2027": {
+  "espana": true,
+  "provincia": "Gipuzkoa",
+  "fecha": "2027-04-25"
+ },
  "alpinum-2027": {
   "espana": true,
   "provincia": "Girona",
@@ -1647,6 +1652,11 @@
   "espana": true,
   "provincia": "Bizkaia",
   "fecha": "2026-04-19"
+ },
+ "apnabi-fiesta-de-navidad-2026": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: APNABI - Fiesta de Navidad 2026 (None)"
  },
  "aquatlon-aquopolis-torrevieja": {
   "espana": false,
@@ -3355,6 +3365,11 @@
   "provincia": "Cantabria",
   "fecha": "2026-07-19"
  },
+ "cuota-socio-2027": {
+  "espana": true,
+  "provincia": "A Coruña",
+  "fecha": "2027-12-31"
+ },
  "cursa-de-alba-2026": {
   "espana": true,
   "provincia": "Barcelona",
@@ -4016,6 +4031,11 @@
   "espana": true,
   "provincia": "Bizkaia",
   "fecha": "2026-01-25"
+ },
+ "etxera-trail-2027": {
+  "espana": true,
+  "provincia": "Bizkaia",
+  "fecha": "2027-01-30"
  },
  "etxtrail": {
   "espana": true,
@@ -5424,6 +5444,11 @@
   "provincia": "Huesca",
   "fecha": "2025-11-29"
  },
+ "iv-7-pago-mendi-laskerketa": {
+  "espana": true,
+  "provincia": "Bizkaia",
+  "fecha": "2027-05-22"
+ },
  "iv-atzavares-trail-orba-vall-laguar-9e-circuit-trail-marina-2627": {
   "espana": true,
   "provincia": "Alicante",
@@ -5433,6 +5458,11 @@
   "espana": false,
   "v3": true,
   "motivo": "fuera de España o sin provincia: IV Atzavares Trail, Orba-vall Laguar, Ctm 25/26 (None)"
+ },
+ "iv-carrera-de-la-matanza": {
+  "espana": true,
+  "provincia": "Toledo",
+  "fecha": "2027-02-21"
  },
  "iv-carrera-navidad-de-alerre": {
   "espana": true,
@@ -6077,6 +6107,11 @@
   "espana": true,
   "provincia": "Huesca",
   "fecha": "2026-01-21"
+ },
+ "jugando-contra-el-cancer-2027": {
+  "espana": true,
+  "provincia": "Huesca",
+  "fecha": "2027-01-04"
  },
  "junior-trail2026": {
   "espana": true,
@@ -9454,6 +9489,11 @@
   "espana": false,
   "v3": true,
   "motivo": "fuera de España o sin provincia: Trail Marines Vell 2026 (None)"
+ },
+ "trail-marines-vell-2027": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: Trail Marines Vell 2027 (None)"
  },
  "trail-montgri-2026": {
   "espana": true,
