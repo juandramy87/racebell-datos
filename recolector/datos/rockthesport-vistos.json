@@ -1629,6 +1629,11 @@
   "espana": false,
   "motivo": "no es a pie: Andoaingo Kadeteentzako II. Duatloia"
  },
+ "andoaingo-x-san-silbestrea": {
+  "espana": true,
+  "provincia": "Gipuzkoa",
+  "fecha": "2026-12-31"
+ },
  "andratx-en-marxa-contra-el-cancer": {
   "espana": true,
   "provincia": "Baleares",
@@ -3145,6 +3150,11 @@
   "provincia": "Madrid",
   "fecha": "2026-02-21"
  },
+ "corre-cobo-2027": {
+  "espana": true,
+  "provincia": "Madrid",
+  "fecha": "2027-02-06"
+ },
  "corre-por-una-causa-barcelona-2026": {
   "espana": true,
   "provincia": "Barcelona",
@@ -4083,6 +4093,11 @@
   "espana": true,
   "provincia": "Zaragoza",
   "fecha": "2026-03-07"
+ },
+ "far-west-scott-2027": {
+  "espana": false,
+  "v3": true,
+  "motivo": "circuito o temporada, no una carrera: Sorteo Far West Scott 2027"
  },
  "farinato-race-sevillaumbrete": {
   "espana": true,
@@ -5805,6 +5820,11 @@
   "espana": true,
   "provincia": "Valencia",
   "fecha": "2027-02-14"
+ },
+ "ix-ultratrail-valle-vio-2027": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: IX Ultratrail Valle Vió 2027 (None)"
  },
  "izeta-mendi-lasterketa-solidarioa-2026": {
   "espana": true,
@@ -7944,6 +7964,11 @@
   "v3": true,
   "motivo": "fuera de España o sin provincia: Pyrenees Stage Run 2026 (None)"
  },
+ "pyrenees-stage-run-2027": {
+  "espana": true,
+  "provincia": "Girona",
+  "fecha": "2027-08-28"
+ },
  "quart-de-les-valls-contra-el-cancer-2026": {
   "espana": false,
   "v3": true,
@@ -8449,6 +8474,11 @@
   "espana": true,
   "provincia": "Asturias",
   "fecha": "2026-12-31"
+ },
+ "san-silvestre-de-pilona-2026": {
+  "espana": true,
+  "provincia": "Asturias",
+  "fecha": "2026-12-27"
  },
  "san-silvestre-ejeana-solidaria-2025": {
   "espana": true,
@@ -9005,6 +9035,11 @@
   "provincia": "Navarra",
   "fecha": "2025-12-31"
  },
+ "ssegues": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: XXVI San Silvestre Valle de Egüés -2026 - Eguesibarko Silbestre Deuna (None)"
+ },
  "ssegues25": {
   "espana": false,
   "v3": true,
@@ -9425,6 +9460,11 @@
   "v3": true,
   "motivo": "fuera de España o sin provincia: Trail de Ubiña 2026 (None)"
  },
+ "trail-del-cervol-cursa-solidaria-2027": {
+  "espana": true,
+  "provincia": "Barcelona",
+  "fecha": "2027-04-11"
+ },
  "trail-del-cervol-solidari": {
   "espana": true,
   "provincia": "Barcelona",
@@ -9539,6 +9579,11 @@
   "espana": false,
   "v3": true,
   "motivo": "fuera de España o sin provincia: Trail Sierra Partara 2026 (None)"
+ },
+ "trail-sierra-partara-2027": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: Trail Sierra Partara 2027 (None)"
  },
  "trail-solidari-ciutat-dalcoi-2026": {
   "espana": true,
@@ -9703,6 +9748,11 @@
   "espana": true,
   "provincia": "Girona",
   "fecha": "2026-09-27"
+ },
+ "triathlonweek": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: Triathlonweek (None)"
  },
  "triatlo-club-natacio-castellet-2026": {
   "espana": true,
@@ -10581,6 +10631,11 @@
   "espana": true,
   "provincia": "Alicante",
   "fecha": "2027-01-17"
+ },
+ "viii-avenc-trail-quatretonda": {
+  "espana": true,
+  "provincia": "Valencia",
+  "fecha": "2027-03-07"
  },
  "viii-berrea-trail-race-2026": {
   "espana": true,
@@ -11772,6 +11827,11 @@
   "provincia": "Madrid",
   "fecha": "2025-12-24"
  },
+ "xv-mimamuca-carricola-2027": {
+  "espana": true,
+  "provincia": "Valencia",
+  "fecha": "2027-03-14"
+ },
  "xv-mitja-marato-union-alcoyana": {
   "espana": true,
   "provincia": "Alicante",
@@ -11871,6 +11931,11 @@
   "provincia": "Castellón",
   "fecha": "2025-11-30"
  },
+ "xvi-we-run-corral-": {
+  "espana": true,
+  "provincia": "Toledo",
+  "fecha": "2026-12-31"
+ },
  "xvii-anboto-kilometro-bertikala": {
   "espana": false,
   "v3": true,
@@ -11904,6 +11969,11 @@
   "espana": true,
   "provincia": "Navarra",
   "fecha": "2026-06-07"
+ },
+ "xvii-sant-silvestre-algemesi-2026": {
+  "espana": true,
+  "provincia": "Valencia",
+  "fecha": "2026-12-30"
  },
  "xvii-trail-castellnovo-2026": {
   "espana": true,

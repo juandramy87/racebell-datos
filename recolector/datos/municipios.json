@@ -9,6 +9,11 @@
   "lat": 28.144,
   "lon": -16.4421
  },
+ "abejar soria|soria": {
+  "provincia": "Soria",
+  "lat": 41.8077,
+  "lon": -2.7858
+ },
  "adeje|santa cruz de tenerife": {
   "provincia": "Santa Cruz de Tenerife",
   "lat": 28.1394,
@@ -49,6 +54,11 @@
   "provincia": "Baleares",
   "lat": 39.9337,
   "lon": 4.1398
+ },
+ "alaquas|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.4573,
+  "lon": -0.461
  },
  "alaro|baleares": {
   "provincia": "Baleares",
@@ -443,6 +453,11 @@
   "lat": 38.3461,
   "lon": -0.7692
  },
+ "atapuerca burgos|burgos": {
+  "provincia": "Burgos",
+  "lat": 42.3768,
+  "lon": -3.5074
+ },
  "atapuerca|burgos": {
   "provincia": "Burgos",
   "lat": 42.3768,
@@ -564,6 +579,11 @@
   "provincia": "Granada",
   "lat": 37.4282,
   "lon": -2.8475
+ },
+ "becerril de campos palencia|palencia": {
+  "provincia": "Palencia",
+  "lat": 42.1079,
+  "lon": -4.6398
  },
  "bedia|bizkaia": {
   "provincia": "Bizkaia",
@@ -770,6 +790,11 @@
   "lat": 38.3799,
   "lon": -6.5907
  },
+ "bustarviejo|madrid": {
+  "provincia": "Madrid",
+  "lat": 40.8588,
+  "lon": -3.7098
+ },
  "cabrera de mar|barcelona": {
   "provincia": "Barcelona",
   "lat": 41.5277,
@@ -855,6 +880,11 @@
   "provincia": "Alicante",
   "lat": 38.3576,
   "lon": -0.487
+ },
+ "cantimpalos segovia|segovia": {
+  "provincia": "Segovia",
+  "lat": 41.075,
+  "lon": -4.158
  },
  "cantimpalos|segovia": {
   "provincia": "Segovia",
@@ -1178,6 +1208,11 @@
   "lat": 37.2837,
   "lon": -5.9227
  },
+ "duenas palencia|palencia": {
+  "provincia": "Palencia",
+  "lat": 41.8765,
+  "lon": -4.5463
+ },
  "duenas|palencia": {
   "provincia": "Palencia",
   "lat": 41.8765,
@@ -1284,6 +1319,11 @@
   "provincia": "Valencia",
   "lat": 38.9482,
   "lon": -0.1916
+ },
+ "el royo soria|soria": {
+  "provincia": "Soria",
+  "lat": 41.9079,
+  "lon": -2.6446
  },
  "el royo|soria": {
   "provincia": "Soria",
@@ -2346,6 +2386,11 @@
   "lat": 39.6832,
   "lon": -3.7728
  },
+ "moron de almazan soria|soria": {
+  "provincia": "Soria",
+  "lat": 41.4143,
+  "lon": -2.4127
+ },
  "motril|granada": {
   "provincia": "Granada",
   "lat": 36.7451,
@@ -2552,6 +2597,11 @@
   "lat": 39.5696,
   "lon": 2.6501
  },
+ "palmera|valencia": {
+  "provincia": "Valencia",
+  "lat": 38.9417,
+  "lon": -0.1537
+ },
  "palomares del rio|sevilla": {
   "provincia": "Sevilla",
   "lat": 37.319,
@@ -2645,6 +2695,11 @@
   "lat": 41.6277,
   "lon": 2.6899
  },
+ "pinilla del valle|madrid": {
+  "provincia": "Madrid",
+  "lat": 40.9262,
+  "lon": -3.8185
+ },
  "pizarra|malaga": {
   "provincia": "Málaga",
   "lat": 36.7668,
@@ -2671,6 +2726,11 @@
   "lon": -3.5215
  },
  "plaza de la iglesia de alcutar|granada": null,
+ "plaza de la iglesia de cabo de gata almeria|almeria": {
+  "provincia": "Almería",
+  "lat": 36.7806,
+  "lon": -2.2432
+ },
  "plaza de la iglesia|salamanca": {
   "provincia": "Salamanca",
   "lat": 40.8513,
@@ -2791,6 +2851,11 @@
   "provincia": "Lleida",
   "lat": 41.5436,
   "lon": 0.7334
+ },
+ "pulpi|almeria": {
+  "provincia": "Almería",
+  "lat": 37.4079,
+  "lon": -1.7477
  },
  "quart de les valls|valencia": {
   "provincia": "Valencia",
@@ -3093,6 +3158,11 @@
   "lon": -3.7184
  },
  "santa maraa de cayon|cantabria": null,
+ "santa margalida|baleares": {
+  "provincia": "Baleares",
+  "lat": 39.7034,
+  "lon": 3.1027
+ },
  "santa margarida de montbui|barcelona": {
   "provincia": "Barcelona",
   "lat": 41.5578,
@@ -3102,6 +3172,11 @@
   "provincia": "Cantabria",
   "lat": 43.3098,
   "lon": -3.8555
+ },
+ "santa marta de tormes salamanca|salamanca": {
+  "provincia": "Salamanca",
+  "lat": 40.9492,
+  "lon": -5.6306
  },
  "santa perpetua de mogoda|barcelona": {
   "provincia": "Barcelona",
@@ -3326,6 +3401,11 @@
   "lat": 39.1586,
   "lon": -3.0215
  },
+ "tordesillas valladolid|valladolid": {
+  "provincia": "Valladolid",
+  "lat": 41.5009,
+  "lon": -5.0005
+ },
  "toro zamora|zamora": {
   "provincia": "Zamora",
   "lat": 41.5217,
@@ -3447,6 +3527,11 @@
   "lat": 41.3223,
   "lon": 0.8761
  },
+ "urda|toledo": {
+  "provincia": "Toledo",
+  "lat": 39.3676,
+  "lon": -3.7314
+ },
  "useras useres les|castellon": null,
  "utiel|valencia": {
   "provincia": "Valencia",
@@ -3512,6 +3597,11 @@
   "lat": 36.7818,
   "lon": -4.0988
  },
+ "venta de banos palencia|palencia": {
+  "provincia": "Palencia",
+  "lat": 41.9207,
+  "lon": -4.4932
+ },
  "venta de banos|palencia": {
   "provincia": "Palencia",
   "lat": 41.9207,
@@ -3573,6 +3663,11 @@
   "lon": 1.7256
  },
  "villalba de la sierra|": null,
+ "villalba de la sierra|cuenca": {
+  "provincia": "Cuenca",
+  "lat": 40.2356,
+  "lon": -2.0893
+ },
  "villaluenga del rosario|cadiz": {
   "provincia": "Cádiz",
   "lat": 36.6966,
@@ -3690,6 +3785,11 @@
   "provincia": "Bizkaia",
   "lat": 43.3131,
   "lon": -2.9368
+ },
+ "zalamea la real|huelva": {
+  "provincia": "Huelva",
+  "lat": 37.6794,
+  "lon": -6.6606
  },
  "zaldibar|bizkaia": {
   "provincia": "Bizkaia",

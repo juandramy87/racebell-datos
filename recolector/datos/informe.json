@@ -29,12 +29,16 @@
    "en_plazo": 17
   },
   "cronius": {
-   "leidas": 10,
-   "en_plazo": 10
+   "leidas": 11,
+   "en_plazo": 11
   },
   "inscrik": {
-   "leidas": 22,
-   "en_plazo": 16
+   "leidas": 23,
+   "en_plazo": 17
+  },
+  "deportime": {
+   "leidas": 12,
+   "en_plazo": 12
   },
   "todofondo": {
    "leidas": 7,
@@ -45,20 +49,20 @@
    "en_plazo": 12
   },
   "alcanzatumeta": {
-   "leidas": 48,
-   "en_plazo": 48
+   "leidas": 52,
+   "en_plazo": 52
   },
   "rockthesport": {
-   "leidas": 379,
-   "en_plazo": 379
+   "leidas": 388,
+   "en_plazo": 388
   },
   "rtsmadrid": {
    "leidas": 2,
    "en_plazo": 2
   },
   "mychip": {
-   "leidas": 43,
-   "en_plazo": 43
+   "leidas": 45,
+   "en_plazo": 45
   },
   "cancerpancreas": {
    "leidas": 7,
@@ -69,20 +73,20 @@
    "en_plazo": 25
   },
   "aytos_madrid": {
-   "leidas": 9,
-   "en_plazo": 9
+   "leidas": 12,
+   "en_plazo": 12
   },
   "olarivers": {
-   "leidas": 22,
-   "en_plazo": 22
+   "leidas": 23,
+   "en_plazo": 23
   },
   "montur": {
    "leidas": 8,
    "en_plazo": 8
   },
   "cruzandolameta": {
-   "leidas": 21,
-   "en_plazo": 21
+   "leidas": 22,
+   "en_plazo": 22
   },
   "tucarrera": {
    "leidas": 8,
@@ -101,20 +105,20 @@
    "en_plazo": 5
   },
   "sportmaniacs": {
-   "leidas": 120,
-   "en_plazo": 120
+   "leidas": 122,
+   "en_plazo": 122
   },
   "xipgroc": {
-   "leidas": 47,
-   "en_plazo": 47
+   "leidas": 48,
+   "en_plazo": 48
   },
   "fca": {
    "leidas": 21,
    "en_plazo": 21
   },
   "iter5": {
-   "leidas": 18,
-   "en_plazo": 18
+   "leidas": 19,
+   "en_plazo": 19
   },
   "cursescat": {
    "leidas": 22,
@@ -141,8 +145,8 @@
    "en_plazo": 6
   },
   "crono4sports": {
-   "leidas": 8,
-   "en_plazo": 8
+   "leidas": 9,
+   "en_plazo": 9
   },
   "fdmvalencia": {
    "leidas": 5,
@@ -161,8 +165,8 @@
    "en_plazo": 20
   },
   "cronorunner": {
-   "leidas": 18,
-   "en_plazo": 18
+   "leidas": 19,
+   "en_plazo": 19
   },
   "chiplevante": {
    "leidas": 19,
@@ -181,8 +185,8 @@
    "en_plazo": 8
   },
   "empat": {
-   "leidas": 5,
-   "en_plazo": 5
+   "leidas": 4,
+   "en_plazo": 4
   },
   "logronodeporte": {
    "leidas": 2,
@@ -193,8 +197,8 @@
    "en_plazo": 2
   },
   "holaislascanarias": {
-   "leidas": 11,
-   "en_plazo": 11
+   "leidas": 13,
+   "en_plazo": 13
   },
   "canaryrun": {
    "leidas": 7,
@@ -205,8 +209,8 @@
    "en_plazo": 9
   },
   "fetacyl": {
-   "leidas": 39,
-   "en_plazo": 39
+   "leidas": 63,
+   "en_plazo": 63
   },
   "soriatletismo": {
    "leidas": 14,
@@ -237,8 +241,8 @@
    "en_plazo": 28
   },
   "321go": {
-   "leidas": 9,
-   "en_plazo": 9
+   "leidas": 8,
+   "en_plazo": 8
   },
   "fcatle": {
    "leidas": 122,
@@ -253,8 +257,8 @@
    "en_plazo": 6
   },
   "elitechip": {
-   "leidas": 47,
-   "en_plazo": 47
+   "leidas": 50,
+   "en_plazo": 50
   },
   "faib": {
    "leidas": 940,
@@ -289,9 +293,8 @@
   ],
   "tecnocrono": [
    "circuito o temporada, no una carrera: Copa/liga Sevillana CxM 2027",
-   "circuito o temporada, no una carrera: Copa/liga Sevillana CxM 2026",
-   "circuito o temporada, no una carrera: Circuito Diputación de Cádiz de Senderismo 2026",
    "circuito o temporada, no una carrera: VIII Copa Gaditana CxM",
+   "circuito o temporada, no una carrera: VII Copa de Carreras por Montaña en Edad Escolar Sevilla 2027",
    "circuito o temporada, no una carrera: Toruños Running Series 2027",
    "no es a pie: Renovación y Captación de Socios Club Deportivo Turdetania (Otro)"
   ],
@@ -306,6 +309,7 @@
    "no es a pie: IV Mushing Tierra de Conil",
    "no es a pie: Travesia a Nado Invernal - Torrenueva Costa",
    "no es a pie: III Subida Pedestre y Cicloturista a las Antenas de la Sierra de Lújar",
+   "no es a pie: I Encuentro Interprovincial de Marcha Nórdica Marcha Nórdica y Salud",
    "no es a pie: XI Marcha Integral la Desbandá 2027",
    "no es a pie: Carrera Cicloturística - Picanta Bike"
   ],
@@ -346,8 +350,8 @@
    "fuera de España o sin provincia: Desafío Nocturno la Cumbre Subida Al Agüica Verano ()",
    "no es a pie: travesia santa ana roquetas"
   ],
+  "deportime": [],
   "todofondo": [
-   "no es a pie: Encuentro Interprovincial Senderismo Abrucena (SENDERISMO)",
    "no es a pie: III Jornadas de Senderismo. Sendero Pr-a 328 la Arrodeas – el Pinatar (SENDERISMO)",
    "no es a pie: V Duatlón Crontrareloj por Equipos de el Ejido (DUATLÓN)"
   ],
@@ -362,8 +366,11 @@
    "no es a pie: Carrera Popular LA PARROQUIA EN MARCHA 2026"
   ],
   "rockthesport": [
-   "fuera de España o sin provincia: Trail Marines Vell 2027 (None)",
-   "fuera de España o sin provincia: APNABI - Fiesta de Navidad 2026 (None)"
+   "fuera de España o sin provincia: IX Ultratrail Valle Vió 2027 (None)",
+   "fuera de España o sin provincia: Triathlonweek (None)",
+   "fuera de España o sin provincia: Trail Sierra Partara 2027 (None)",
+   "fuera de España o sin provincia: XXVI San Silvestre Valle de Egüés -2026 - Eguesibarko Silbestre Deuna (None)",
+   "circuito o temporada, no una carrera: Sorteo Far West Scott 2027"
   ],
   "rtsmadrid": [
    "no es de Madrid o no se ubica: 1-prueba-de-xx-copa-de-castilla-y-leon-de-carreras-en-linea-trail-del-tornicho",
@@ -429,13 +436,11 @@
    "no es a pie: HYBRID 4K Casariche (fitness)"
   ],
   "sportmaniacs": [
-   "sin datos de evento: https://sportmaniacs.com/es/races/cross-de-la-constitucion-villaverde-2026",
-   "no es a pie: II Nexum Hybrid Project",
-   "no es a pie: III Travesia la Aldea 2026",
-   "sin datos de evento: https://sportmaniacs.com/es/races/vi-imperial-tarraco-trail",
    "no es a pie: Natural Greatness Wild Race Campeonato Autonomico Mushing Tierra Comunidad Valenciana 2026",
+   "sin datos de evento: https://sportmaniacs.com/es/races/xlviii-cross-de-la-encamisa-y-iii-jornada-liga-de-campo-a-traves",
    "sin datos de evento: https://sportmaniacs.com/es/races/xv-mitja-marato-unin-alcoyana-seguros---mua-2026",
    "no es a pie: LXXIII Travesia de Navidad de Ceuta 2026",
+   "no es a pie: II Papanoelada Cicloturista Concello de Padrón",
    "no es a pie: San Silvestre Onda Marcha Solidaria",
    "no es a pie: XVI Marcha do Cocido",
    "no es a pie: Marcha Solidaria Aquí Nadie Lucha Solo – por Manti",
@@ -458,7 +463,6 @@
    "no es a pie (icono «n»): La Radikal 2K"
   ],
   "fca": [
-   "federada o marcha atlética: Campionat d’Espanya de 10 Km Marxa en ruta Màster",
    "federada o marcha atlética: Campionat d’Europa de Cros",
    "federada o marcha atlética: Campionat del Món Universitari de Cros (FISU)",
    "federada o marcha atlética: Campionat d’Espanya de Cros per Federacions Autonòmiques Sub 16-18 (CSD)",
@@ -486,6 +490,7 @@
    "no es a pie (infantil): Cap Infant Sense Joguina",
    "no es a pie (infantil): 43a Cursa de l'Indiot (Curses Infantils)",
    "no es a pie (no es una carrera): COMPRA IMPERMEABLE - Cursa de l'Indiot",
+   "no es a pie (infantil): Sant Silvestre 2026 Almenar",
    "no es a pie (infantil): Mini San Silvestre de Barbastro (Carreras Infantiles)",
    "no es a pie (no es una carrera): Ekiden Agro-Llobera Sant Blai",
    "no es a pie (marcha): Caminada de la Serra Puigverd de Lleida",
@@ -499,7 +504,9 @@
    "no es a pie (no es una carrera): 4a Guissona Backyard Ultra",
    "no es a pie (no es una carrera): Backyard Guissona (llista d'espera)",
    "no es a pie (no es una carrera): Marató del Montsec",
-   "no es a pie (no es una carrera): Mitja del Montsec"
+   "no es a pie (no es una carrera): Mitja del Montsec",
+   "no es a pie (marcha): Caminada Cursa de Balàfia",
+   "no es a pie (infantil): Curses infantils de Balàfia"
   ],
   "cursescat": [
    "no es a pie o infantil: Marxa Solidària per La Marató de Riudarenes (marxa)",
@@ -509,7 +516,9 @@
    "no es a pie o infantil: Cursa les VETES (marxa ruta)",
    "no es a pie o infantil: Marxa de L'ordi (marxa)"
   ],
-  "cronosports": [],
+  "cronosports": [
+   "sin fecha: Nadal en Moviment 2026"
+  ],
   "athleticevents": [],
   "gesportcat": [],
   "plaestany": [],
@@ -527,7 +536,7 @@
    "no es a pie: VII Marsilvestre Solidaria (Natación)",
    "no es a pie: Travesía de Navidad Alicante 2026 (Natación)",
    "no es a pie: XIII Volta a peu a Daimús - Mem Fco. Javier Fuster Motos (Running)",
-   "no es a pie: CNAB. Primer Bany de l'any solidari 2027 (sin etiqueta)",
+   "no es a pie: CNAB. Primer Bany de l'any solidari 2027 (Natación)",
    "no es a pie: XXV Travessia d'hivern al Port de Gandia (Natación)",
    "no es a pie: Talents Hybrid Games (Híbrido)"
   ],
@@ -554,8 +563,8 @@
    "no es a pie: Caminata por la Salud Elche",
    "no es a pie: Marcha BTT Albacete",
    "no es a pie: Hyrace Crevillente",
-   "no es a pie: Marcha BTT Hellin",
    "no es a pie: Marcha BTT la Nucía",
+   "no es a pie: Marcha BTT Hellin",
    "no es a pie: Marcha BTT Chinchilla"
   ],
   "runatica": [
@@ -612,19 +621,16 @@
    "no es a pie: Triatlón ciudad de Puerto del Rosario",
    "sin día exacto (Diciembre 2026): Carrera de Navidad de Morro Jable",
    "no es a pie: Swim Silvestre: Bajamar - Breña Alta",
-   "sin día exacto (Diciembre 2026): Milla Urbana Light Night",
    "sin día exacto (Enero 2027): Breña Baja Survive Trail",
    "no es a pie: Duatlón Los Cancajos",
    "sin día exacto (Marzo 2027): Milla Breña Baja Mágica",
    "sin día exacto (Enero 2027): San Antonio Trail",
    "sin día exacto (Diciembre 2026): Garafía Navidad Trail",
    "no es a pie: ViñaThlon",
-   "sin día exacto (Diciembre 2026): Cross Popular de Navidad",
    "sin día exacto (Enero 2027): Vertical Calzadas de Mazo",
    "no es a pie: Critérium Lodero",
    "no es a pie: Travesía a Nado de Navidad",
    "sin día exacto (Diciembre 2026): Trail Subida a la Mérica",
-   "sin día exacto (Diciembre 2026): Cross Popular de Navidad",
    "sin día exacto (Febrero 2027): Maratón del Meridiano",
    "sin día exacto (Febrero 2027): Junior meridiano",
    "no es a pie: Magma Bikids"
@@ -632,6 +638,37 @@
   "canaryrun": [],
   "timinglap": [],
   "fetacyl": [
+   "no es carrera popular: Cto. España Clubes sub-20",
+   "no es carrera popular: Cto. España 10 km marcha Ruta Máster",
+   "no es carrera popular: Cto. España Marcha de Invierno de Promoción",
+   "no es carrera popular: Control Autonómico Absoluto (anillo) y Máster (carreras)",
+   "no es carrera popular: Cto. Autonómico 300 mv sub-16",
+   "no es carrera popular: Cto. Autonómico 200 mv Absoluto",
+   "no es carrera popular: Cto. Provincial Short Track",
+   "no es carrera popular: Cto. España Clubes Máster",
+   "no es carrera popular: Cto. Autonómico de Campo a Través Máster",
+   "no es carrera popular: Cto. Autonómico Clubes Mixtos sub-16",
+   "no es carrera popular: Cto. Autonómico Clubes Mixtos Absoluto",
+   "no es carrera popular: Cto. España Clubes sub-16",
+   "no es carrera popular: Cto. España Clubes de Campo a Través",
+   "no es carrera popular: Cto. Autonómico de Marcha de invierno. Individual y clubes",
+   "no es carrera popular: Cto. España Clubes Mixto Máster",
+   "no es carrera popular: Cto. España Clubes sub-20",
+   "no es carrera popular: Cto. Autonómico 10 km Absoluto y Máster",
+   "no es carrera popular: Cto. España de 10.000 ml y Milla Máster",
+   "no es carrera popular: Cto. España de Pentatlón de Lanzamientos Máster",
+   "no es carrera popular: Cto. España de pruebas combinadas Máster",
+   "no es carrera popular: Cto. España Federaciones sub-16",
+   "no es carrera popular: Cto. Autonómico de Milla",
+   "no es carrera popular: Cto. España Clubes sub-14",
+   "no es carrera popular: Cto. España Clubes sub-16",
+   "no es carrera popular: Cto. Autonómico de Pentatlón de Lanzamientos Máster",
+   "no es carrera popular: Cto. España absoluto",
+   "no es carrera popular: Cto. Autonómico Absoluto (excepto 5000 ml, obstáculos, martillo, marcha y combinadas)",
+   "no es carrera popular: Cto. Autonómico Absoluto de relevos 4x100",
+   "no es carrera popular: Cto. España sub-23",
+   "no es carrera popular: Cto. España sub-20",
+   "no es carrera popular: Cto. España Máster",
    "no es carrera popular: Cto. España Federaciones sub-18",
    "no es carrera popular: Cto. España Federaciones Absoluto",
    "no es carrera popular: Cto. Autonómico Clubes sub-12",
@@ -745,6 +782,7 @@
   ],
   "youevent": [
    "no es carrera a pie: Victory -broadway ( / )",
+   "no es carrera a pie: Campeonato Madrileño de Velocidad 2026 Fmm (MONTAÑA / ESCALADA)",
    "no es carrera a pie: Ipanoelada2026 (papanoelada) (MOTOCICLISMO / CONCENTRACIÓN)",
    "no es carrera a pie: Belén Viviente Sábado 19 Diciembre ( / )",
    "no es carrera a pie: Papanoelada Navideña Ruta Solidaria 2026 - Apm Family Riders (MOTOCICLISMO / RUTA MOTERA)",
@@ -812,10 +850,14 @@
    "no es carrera popular: PGTA 2026 – Sesión Técnica Trail Running – Vilagarcía de Arousa",
    "no es carrera popular: Xogade – Cros – ADE As Burgas – Final Comarcal 2026/2027",
    "no es carrera popular: Xogade – Cros – Fase Previa Provincial A Coruña 2026/2027",
+   "no es carrera popular a pie: 5ª Xornada Atletismo Deputacion de Lugo – Modulo – 2026 (Pista Curta)",
    "no es carrera popular a pie: Charlas Psicoloxía do Deporte 2026 – Pontevedra (sin tipo)",
    "no es carrera popular a pie: Campionato Xunta de Galicia de Probas Combinadas Clubs en Pista Curta – Criterium de Combinadas de Inverno 2026 (Pista Curta)",
    "no es carrera popular a pie: Control de Marcas de Inverno CAR 2026 (Pista Curta)",
    "no es carrera popular a pie: Trofeo Solidario do Nadal 2026 (Pista Aire Libre)",
+   "no es carrera popular a pie: FGA Control PC 2026 – 14ª Xornada (Tarde) (Pista Curta)",
+   "no es carrera popular a pie: FGA Control PC 2026 – 15ª Xornada (Mañá) (Pista Curta)",
+   "no es carrera popular a pie: FGA Control PC 2026 – 16ª Xornada (Tarde) (Pista Curta)",
    "no es carrera popular a pie: Trofeo EDUSPORTIA 2026 (Pista Curta)",
    "no es carrera popular a pie: Circuíto Galego de Marcha Atlética 2026 – Xornada Ames (Marcha)",
    "no es carrera popular a pie: VIII Trofeo + Deporte La Región en Pista Curta (Pista Curta)",
@@ -853,7 +895,8 @@
   "321go": [
    "competición escolar: 3º Campo a Través Escolar Zonal de Oviedo - 2026",
    "no es a pie: III Gala Solidaria Pola Salu Mental (Otro)",
-   "no es a pie: Andaina Solidaria de Cuntis (Andaina)"
+   "no es a pie: Andaina Solidaria de Cuntis (Andaina)",
+   "sin provincia: San Silvestre Praviana 2026 (Pravia, España)"
   ],
   "fcatle": [
    "no es carrera popular: II Control Extraordinario FCA",
@@ -1222,14 +1265,13 @@
  },
  "avisos": [
   "faa: 0 carreras. ¿Ha cambiado la web? (se mantienen 0 de la pasada anterior)",
-  "deportime: ERROR No se pudo descargar https://deportime.es/proximas-carreras/: <urlopen error curl: (60) SSL: no alternative certificate subject name matches target hostname 'deportime.es'\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the server and therefore could not\nestablish a secure connection to it. To learn more about this situation and\nhow to fix it, please visit the webpage mentioned above.> (se mantienen 12 de la pasada anterior)",
   "9hsports: ERROR No se pudo descargar https://www.9hsports.cat/ca/inscripcions: HTTP Error 403: Forbidden (se mantienen 0 de la pasada anterior)",
   "fam: ERROR No se pudo descargar https://www.atletismomadrid.com/calendario/carreras-populares?cal_year=2026: HTTP Error 403: Forbidden (se mantienen 0 de la pasada anterior)",
   "dipualba: ERROR No se pudo descargar https://deportes.dipualba.es/deportes/pruebas-carreras-populares: <urlopen error timed out> (se mantienen 0 de la pasada anterior)",
   "kirolbide: ERROR la agenda pide un captcha antirobots (no se salta) (se mantienen 0 de la pasada anterior)"
  ],
  "carteles_aplicados": 0,
- "municipios_completados": 888,
+ "municipios_completados": 929,
  "uniones": [
   "2026-12-05 · VI Solidaria de Guaro UCS [dorsalchip] = VI Solidaria de Guaro UCS [olarivers]",
   "2026-12-06 · XIII CxM Faraján [dorsalchip] = XIII CxM Faraján [olarivers]",
@@ -1247,6 +1289,7 @@
   "2027-01-30 · XI Trail Álora Monte Hacho [dorsalchip] = XI Trail Álora Monte Hacho [olarivers]",
   "2027-01-31 · VIII CxM La Pólvora [dorsalchip] = VIII CxM la Pólvora [olarivers]",
   "2027-02-07 · XXXVII Media Maratón Torremolinos [dorsalchip] = 37ª Media Maraton Torremolinos [tecnocrono] = XXXVII Media Maraton de Torremolinos [rockthesport] = XXXVII Media Maratón Torremolinos 2027 [olarivers]",
+  "2027-02-14 · III Trail Montes de Malaga [dorsalchip] = III Trail Montes de Málaga [olarivers]",
   "2027-04-10 · PREINSCRIPCIÓN Gaucín Backyard Ultra [dorsalchip] = Gaucín Backyard Ultra 2027 [anunciadas]",
   "2027-04-24 · XII Trail Los Alcornocales [dorsalchip] = XII Trail los Alcornocales [olarivers]",
   "2027-04-24 · XII Cross Trail Villa de Teba [dorsalchip] = XII Cross Trail Villa de Teba [olarivers]",
@@ -1268,11 +1311,12 @@
   "2026-12-18 · San Silvestre Ciudad de Motril [inscrik] = San Silvestre Ciudad de Motril [cruzandolameta]",
   "2026-12-19 · XVI San Silvestre Subida Al Castillejo [inscrik] = XVI San Silvestre Subida Al Castillejo [cruzandolameta]",
   "2026-12-19 · Carrera Nocturna San Silvestre Santa Fe 2026 [inscrik] = Carrera Nocturna San Silvestre Santa Fe 2026 [cruzandolameta]",
+  "2026-12-20 · Flamenco Fest Trail 2026 [inscrik] = Flamenco Fest Trail 2026 [cruzandolameta]",
   "2026-12-20 · XXVII Subida Pedestre Al Conjuro [inscrik] = XXVII Subida Pedestre Al Conjuro [cruzandolameta]",
   "2026-12-20 · IV Carrera San Silvestre Atarfe 2026 [inscrik] = IV Carrera San Silvestre Atarfe 2026 [cruzandolameta]",
   "2026-12-26 · San Silvestre Huércal de Almería 2026 [inscrik] = San Silvestre Huércal de Almería 2026 [cruzandolameta]",
-  "2026-12-26 · San Silvestre Roquetas de Mar 2026 [inscrik] = San Silvestre Roquetas de Mar 2026 [cruzandolameta]",
   "2026-12-26 · XXX San Silvestre Bailén [inscrik] = XXX San Silvestre Bailén [cruzandolameta]",
+  "2026-12-26 · San Silvestre Roquetas de Mar 2026 [inscrik] = San Silvestre Roquetas de Mar 2026 [cruzandolameta]",
   "2026-12-27 · XXXIX San Silvestre el Ejido 2026 [inscrik] = XXXIX San Silvestre el Ejido 2026 [cruzandolameta]",
   "2026-12-30 · San Silvestre Vegas del Genil 2026 [inscrik] = San Silvestre Vegas del Genil 2026 [cruzandolameta]",
   "2027-01-10 · Relevos por Equipos ''la Alquería 2027'' [inscrik] = Relevos por Equipos ''la Alquería 2027'' [cruzandolameta]",
@@ -1301,9 +1345,11 @@
   "2027-04-04 · Volta al Terme, Aielo de Malferit 2027, LLiga de Muntanya València Sud, 26/27 [rockthesport] = Volta al Terme, Aielo de Malferit 2027, LLiga de Muntanya València Sud, 26/27 [mychip]",
   "2027-04-02 · Unicaja Ultra Sierra Nevada 2027 [rockthesport] = Unicaja Ultra Sierra Nevada 2027 [anunciadas]",
   "2027-03-21 · VIII Pego Trail, Pego, Ctm 26/27 [rockthesport] = VIII Pego Trail, Pego, Ctm 26/27 [mychip]",
+  "2027-03-14 · XV MIMAMUCA, Carrícola 2027 [rockthesport] = XV MIMAMUCA, Carrícola 2027 [mychip]",
   "2027-03-14 · 10º Onil Trails, 2027 [rockthesport] = 10º Onil Trails, 2027 [mychip]",
   "2027-03-12 · Trail Fuentealta Vilaflor 2027 [rockthesport] = Trail Fuentealta Vilaflor 2027 [canaryrun]",
   "2027-03-07 · XIV Carrera de la Mola, Novelda [rockthesport] = XIV Carrera de la Mola, Novelda [mychip]",
+  "2027-03-07 · VIII Avenc Trail Quatretonda. [rockthesport] = VIII Avenc Trail Quatretonda. [mychip]",
   "2027-02-28 · SPRINT TRAIL& ECO MARCHA COLEGIO SANTA ANA SR Sport & Training, 2027 [rockthesport] = SPRINT TRAIL& ECO MARCHA COLEGIO SANTA ANA SR Sport & Training, 2027 [mychip]",
   "2027-02-28 · 3a Prova de Lliga CxM FEMECV 2027, Banyeres de Mariola [rockthesport] = 3a Prova de Lliga CxM FEMECV 2027, Banyeres de Mariola [mychip]",
   "2027-02-27 · V ATZAVARES TRAIL, ORBA-VALL LAGUAR, 9e. Circuit Trail Marina 26/27 [rockthesport] = V ATZAVARES TRAIL, ORBA-VALL LAGUAR, 9e. Circuit Trail Marina 26/27 [mychip]",
@@ -1322,6 +1368,7 @@
   "2026-12-31 · Sant Silvestre Reus - 2026 - Voluntaris [rockthesport] = Sant Silvestre Reus 2026 [sportmaniacs]",
   "2026-12-31 · San Silvestre de Lerín 2026 [rockthesport] = San Silvestre de Lerín [fnaf]",
   "2026-12-31 · San Silvestre Solidaria Plasencia 2026 [rockthesport] = San Silvestre Solidaria PLASENCIA 2026 [sportmaniacs]",
+  "2026-12-30 · XVII Sant Silvestre Algemesí, 2026 [rockthesport] = XVII Sant Silvestre Algemesí, 2026 [mychip]",
   "2026-12-27 · XIII San Silvestre, Altea 2026 [rockthesport] = XIII San Silvestre, Altea 2026 [mychip]",
   "2026-12-27 · San Silvestre Ejeana Solidaria 2026 [rockthesport] = XVIV San Silvestre Ejeana Solidaria [atletismoaragon]",
   "2026-12-27 · IV Carrera y Marcha Nordica Navideña Vuelta Al Cerrao Andosilla [rockthesport] = IV Edición Vuelta Al Cerrao Carrera y Marcha Nórdica [fnaf]",
@@ -1339,6 +1386,7 @@
   "2026-12-13 · 16a Cursa Trail la Riera de Gaià - 2026 [rockthesport] = 16a Trail la Riera 2026 [sportmaniacs]",
   "2026-12-08 · XLVII Cross de las Peñas de Tafalla 2026 [rockthesport] = XLVII Cross de Las Peñas de Tafalla [fnaf]",
   "2026-12-06 · XXXVII Carrera Popular de la Constitucion Española Distrito de Barajas [rockthesport] = XXXVII Carrera de la Constitucion Distrito de Barajas [sportmaniacs]",
+  "2026-12-06 · XLV Trofeo Akiles [rockthesport] = XV Trofeo Akiles Madrid 2026 [sportmaniacs]",
   "2026-12-06 · XV Carrera por Montaña Sierra de Chiva. [rockthesport] = XV Carrera por Montaña Sierra de Chiva. [mychip]",
   "2026-12-05 · III Trail Nocturno Cabeço D'Or, Busot [rockthesport] = III Trail Nocturno Cabeço D'Or, Busot [mychip]",
   "2026-12-13 · XLIV Carrera Pedestre Popular del Pavo Laguna de Duero [runvasport] = XLIV Carrera Popular Pedestre del Pavo [fetacyl]",
@@ -1395,6 +1443,7 @@
   "2026-12-12 · I Cursa Cami Reial 2026 [elitechip] = Cursa Cami Reial 2026 [faib]",
   "2026-12-12 · XIII Cursa Muntanyes d'Artà. 2026 [elitechip] = XIII Cursa muntanyes d’Artà [faib]",
   "2026-12-13 · III Cursa BOSCO GLOBAL 2026 [elitechip] = III Cursa Bosco Global 2026 [faib]",
+  "2026-12-13 · Cros Illes Malgrats 2026 [elitechip] = Cros Illes Malgrats 2026 – Vita Coco Txalentx Cros Mallorca 26-27 [faib]",
   "2026-12-13 · VI Cursa Memorial Miquel Amengual 2026 [elitechip] = VI Cursa Memorial Miquel Amengual 2026 [faib]",
   "2026-12-26 · X Urban Race Rafa Nadal Club 2026 [elitechip] = Urban Race Rafa Nadal Club [faib]",
   "2026-12-27 · V Sant Silvestre Maó - Illa de Menorca 2026 [elitechip] = V Sant Silvestre Maó – Illa de Menorca 2026 [faib]",
