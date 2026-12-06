@@ -1077,6 +1077,11 @@
   "lat": 37.596,
   "lon": -2.2679
  },
+ "churriana|malaga": {
+  "provincia": "Málaga",
+  "lat": 36.675,
+  "lon": -4.4957
+ },
  "ciempozuelos|madrid": {
   "provincia": "Madrid",
   "lat": 40.158,
