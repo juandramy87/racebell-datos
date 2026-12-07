@@ -4,6 +4,11 @@
   "lat": 43.3455,
   "lon": -8.4139
  },
+ "a rua|ourense": {
+  "provincia": "Ourense",
+  "lat": 42.4165,
+  "lon": -7.1209
+ },
  "abades|santa cruz de tenerife": {
   "provincia": "Santa Cruz de Tenerife",
   "lat": 28.144,
@@ -1945,6 +1950,11 @@
   "provincia": "Granada",
   "lat": 37.1326,
   "lon": -3.6944
+ },
+ "las mesas|cuenca": {
+  "provincia": "Cuenca",
+  "lat": 39.388,
+  "lon": -2.7645
  },
  "las palmas de gran canaria|las palmas": {
   "provincia": "Las Palmas",

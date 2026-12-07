@@ -8525,6 +8525,11 @@
   "provincia": "Madrid",
   "fecha": "2026-12-31"
  },
+ "san-silvestre-orientadora-2026": {
+  "espana": true,
+  "provincia": "Asturias",
+  "fecha": "2026-12-20"
+ },
  "san-silvestre-pamplona-iruna-2025": {
   "espana": true,
   "provincia": "Navarra",
@@ -9468,7 +9473,7 @@
  "trail-del-cervol-cursa-solidaria-2027": {
   "espana": true,
   "provincia": "Barcelona",
-  "fecha": "2027-04-11"
+  "fecha": "2027-04-10"
  },
  "trail-del-cervol-solidari": {
   "espana": true,
@@ -11657,6 +11662,11 @@
   "espana": true,
   "provincia": "Navarra",
   "fecha": "2026-11-14"
+ },
+ "xli-urte-zaharrezko-krosa-villabona-zizurkil": {
+  "espana": true,
+  "provincia": "Gipuzkoa",
+  "fecha": "2026-12-31"
  },
  "xli-villabonako-santiotako-kros-herrikoia": {
   "espana": true,
