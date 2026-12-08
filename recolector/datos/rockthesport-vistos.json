@@ -7793,6 +7793,11 @@
   "provincia": "Valencia",
   "fecha": "2026-09-26"
  },
+ "pirates-party-casas-altas-rincon-de-ademuz": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: Pirates Party Casas Altas (rincon de Ademuz) OCR Carrera de Obtáculos (None)"
+ },
  "pirineos-no-limit": {
   "espana": false,
   "motivo": "circuito o temporada, no una carrera: Reto Pirineos No Limits 2026"
@@ -12354,6 +12359,11 @@
   "espana": false,
   "motivo": "coordenadas fuera del municipio del nombre"
  },
+ "xxxii-edicion-de-la-san-silvestre-de-olite-erri-berri": {
+  "espana": true,
+  "provincia": "Navarra",
+  "fecha": "2026-12-31"
+ },
  "xxxii-san-silvestre-de-llanera": {
   "espana": false,
   "v3": true,
@@ -12467,6 +12477,11 @@
   "espana": true,
   "provincia": "Madrid",
   "fecha": "2026-05-31"
+ },
+ "xxxviii-cross-de-reyes-de-larraga": {
+  "espana": true,
+  "provincia": "Navarra",
+  "fecha": "2027-01-03"
  },
  "xxxx-urte-zaharrezko-krosa-villabona-zizurkil": {
   "espana": true,

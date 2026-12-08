@@ -1365,6 +1365,11 @@
   "lat": 38.479,
   "lon": -0.7957
  },
+ "elgoibar|gipuzkoa": {
+  "provincia": "Gipuzkoa",
+  "lat": 43.2144,
+  "lon": -2.4169
+ },
  "epila|zaragoza": {
   "provincia": "Zaragoza",
   "lat": 41.5985,
@@ -1552,10 +1557,20 @@
   "lat": 43.2316,
   "lon": -2.8439
  },
+ "galvez|toledo": {
+  "provincia": "Toledo",
+  "lat": 39.7006,
+  "lon": -4.2737
+ },
  "gandia|valencia": {
   "provincia": "Valencia",
   "lat": 38.9676,
   "lon": -0.1803
+ },
+ "garcia|tarragona": {
+  "provincia": "Tarragona",
+  "lat": 41.1368,
+  "lon": 0.65
  },
  "garray|soria": {
   "provincia": "Soria",
@@ -1976,6 +1991,11 @@
   "provincia": "Sevilla",
   "lat": 36.9193,
   "lon": -6.0764
+ },
+ "leioa|bizkaia": {
+  "provincia": "Bizkaia",
+  "lat": 43.3271,
+  "lon": -2.9846
  },
  "lekeitio|bizkaia": {
   "provincia": "Bizkaia",
@@ -2472,6 +2492,7 @@
   "lat": 39.2799,
   "lon": -1.7184
  },
+ "navia|asturias": null,
  "nerja|malaga": {
   "provincia": "Málaga",
   "lat": 36.7469,
