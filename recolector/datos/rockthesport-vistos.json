@@ -373,6 +373,11 @@
   "provincia": "Valencia",
   "fecha": "2026-02-21"
  },
+ "11a-cursa-de-la-dona-de-cornella-2027": {
+  "espana": true,
+  "provincia": "Barcelona",
+  "fecha": "2027-02-28"
+ },
  "11a-sosciathlon-2026": {
   "espana": false,
   "v3": true,
@@ -3376,9 +3381,9 @@
   "fecha": "2026-07-19"
  },
  "cuota-socio-2027": {
-  "espana": true,
-  "provincia": "A Coruña",
-  "fecha": "2027-12-31"
+  "espana": false,
+  "v3": true,
+  "motivo": "circuito o temporada, no una carrera: Cuota Socio 2027"
  },
  "cursa-de-alba-2026": {
   "espana": true,
@@ -3921,6 +3926,11 @@
   "espana": true,
   "provincia": "Tarragona",
   "fecha": "2026-05-30"
+ },
+ "entre-cortijos-2027": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: Entre Cortijos 2027 (None)"
  },
  "entrega-de-premios-circuito-brinksport": {
   "espana": true,
@@ -5528,6 +5538,11 @@
   "espana": true,
   "provincia": "Barcelona",
   "fecha": "2026-06-21"
+ },
+ "iv-cxm-mirador-del-lobo": {
+  "espana": true,
+  "provincia": "Málaga",
+  "fecha": "2027-03-07"
  },
  "iv-domusa-teknik-15-mlk-26km-2027": {
   "espana": true,
@@ -8510,6 +8525,11 @@
   "provincia": "Asturias",
   "fecha": "2026-12-26"
  },
+ "san-silvestre-labastida-2026": {
+  "espana": true,
+  "provincia": "Álava",
+  "fecha": "2026-12-31"
+ },
  "san-silvestre-las-regueras-2025": {
   "espana": false,
   "v3": true,
@@ -11014,6 +11034,11 @@
   "provincia": "Guadalajara",
   "fecha": "2027-01-03"
  },
+ "x-san-silvestre-de-cullera": {
+  "espana": true,
+  "provincia": "Valencia",
+  "fecha": "2026-12-27"
+ },
  "x-san-silvestre-de-hortaleza-2025": {
   "espana": false,
   "v3": true,
@@ -11230,6 +11255,11 @@
   "espana": true,
   "provincia": "Valencia",
   "fecha": "2026-11-01"
+ },
+ "xi-trail-solidaria-el-pino-de-binaced": {
+  "espana": true,
+  "provincia": "Huesca",
+  "fecha": "2027-03-14"
  },
  "xi-trail-tres-tossals-gata-de-gorgos-ctm-2526": {
   "espana": true,
@@ -11475,6 +11505,11 @@
   "espana": true,
   "provincia": "Madrid",
   "fecha": "2026-12-19"
+ },
+ "xiii-tradeinn-cursa-girona-en-marxa-contra-el-cancer": {
+  "espana": true,
+  "provincia": "Girona",
+  "fecha": "2027-02-07"
  },
  "xiii-trail-chovar-2026": {
   "espana": true,

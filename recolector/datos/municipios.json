@@ -911,6 +911,11 @@
   "lat": 36.9969,
   "lon": -1.8947
  },
+ "carcaixent|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.121,
+  "lon": -0.4473
+ },
  "cardedeu|barcelona": {
   "provincia": "Barcelona",
   "lat": 41.6385,
@@ -1850,6 +1855,11 @@
   "lat": 38.9365,
   "lon": -0.1536
  },
+ "l arboc|tarragona": {
+  "provincia": "Tarragona",
+  "lat": 41.2677,
+  "lon": 1.6038
+ },
  "l escala|girona": {
   "provincia": "Girona",
   "lat": 42.1135,
@@ -2472,6 +2482,11 @@
   "lat": 43.323,
   "lon": -3.1243
  },
+ "nambroca|toledo": {
+  "provincia": "Toledo",
+  "lat": 39.7978,
+  "lon": -3.9445
+ },
  "navacerrada|madrid": {
   "provincia": "Madrid",
   "lat": 40.7288,
@@ -2509,6 +2524,7 @@
   "lat": 38.3842,
   "lon": -0.7674
  },
+ "nules|castellon": null,
  "o barco de valdeorras|ourense": {
   "provincia": "Ourense",
   "lat": 42.4301,
@@ -2979,6 +2995,11 @@
   "lat": 37.3253,
   "lon": -4.37
  },
+ "sa pobla|baleares": {
+  "provincia": "Baleares",
+  "lat": 39.7697,
+  "lon": 3.0247
+ },
  "sabadell|barcelona": {
   "provincia": "Barcelona",
   "lat": 41.5461,
@@ -3016,6 +3037,7 @@
   "lat": 28.4858,
   "lon": -16.3159
  },
+ "san esteban de gormaz|salamanca": null,
  "san fernando|cadiz": {
   "provincia": "Cádiz",
   "lat": 36.4647,
@@ -3312,6 +3334,11 @@
   "lat": 37.3214,
   "lon": -2.3986
  },
+ "sineu|baleares": {
+  "provincia": "Baleares",
+  "lat": 39.6431,
+  "lon": 3.0116
+ },
  "sitges|barcelona": {
   "provincia": "Barcelona",
   "lat": 41.2354,
@@ -3426,6 +3453,11 @@
   "provincia": "Las Palmas",
   "lat": 28.9623,
   "lon": -13.6638
+ },
+ "tielmes|madrid": {
+  "provincia": "Madrid",
+  "lat": 40.2467,
+  "lon": -3.3138
  },
  "toledo|toledo": {
   "provincia": "Toledo",
@@ -3698,6 +3730,11 @@
   "lat": 41.2242,
   "lon": 1.7256
  },
+ "villacanas|toledo": {
+  "provincia": "Toledo",
+  "lat": 39.6214,
+  "lon": -3.3393
+ },
  "villalba de la sierra|": null,
  "villalba de la sierra|cuenca": {
   "provincia": "Cuenca",
@@ -3713,6 +3750,11 @@
   "provincia": "Cádiz",
   "lat": 36.8592,
   "lon": -5.6435
+ },
+ "villanueva de algaidas|malaga": {
+  "provincia": "Málaga",
+  "lat": 37.1831,
+  "lon": -4.45
  },
  "villanueva de gallego|zaragoza": {
   "provincia": "Zaragoza",
