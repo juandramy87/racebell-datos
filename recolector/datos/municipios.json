@@ -886,6 +886,11 @@
   "lat": 38.3576,
   "lon": -0.487
  },
+ "campos|baleares": {
+  "provincia": "Baleares",
+  "lat": 39.4313,
+  "lon": 3.0198
+ },
  "cantimpalos segovia|segovia": {
   "provincia": "Segovia",
   "lat": 41.075,
@@ -970,6 +975,11 @@
   "provincia": "Málaga",
   "lat": 36.7852,
   "lon": -4.8431
+ },
+ "casariche|sevilla": {
+  "provincia": "Sevilla",
+  "lat": 37.2956,
+  "lon": -4.7588
  },
  "casas del monte|caceres": {
   "provincia": "Cáceres",
@@ -1247,6 +1257,11 @@
   "provincia": "Sevilla",
   "lat": 37.5406,
   "lon": -5.0796
+ },
+ "eivissa|baleares": {
+  "provincia": "Baleares",
+  "lat": 38.9744,
+  "lon": 1.4197
  },
  "ejea de los caballeros|zaragoza": {
   "provincia": "Zaragoza",
@@ -2319,6 +2334,11 @@
   "lat": 36.7877,
   "lon": -6.1708
  },
+ "miajadas|caceres": {
+  "provincia": "Cáceres",
+  "lat": 39.1502,
+  "lon": -5.9091
+ },
  "mieres|asturias": null,
  "mijas|malaga": {
   "provincia": "Málaga",
@@ -3231,6 +3251,11 @@
   "lat": 43.3098,
   "lon": -3.8555
  },
+ "santa maria de martorelles|barcelona": {
+  "provincia": "Barcelona",
+  "lat": 41.5198,
+  "lon": 2.2537
+ },
  "santa marta de tormes salamanca|salamanca": {
   "provincia": "Salamanca",
   "lat": 40.9492,
@@ -3605,6 +3630,11 @@
   "provincia": "Valencia",
   "lat": 39.5681,
   "lon": -1.2052
+ },
+ "valdefresno|leon": {
+  "provincia": "León",
+  "lat": 42.594,
+  "lon": -5.4927
  },
  "valdefuentes|caceres": {
   "provincia": "Cáceres",

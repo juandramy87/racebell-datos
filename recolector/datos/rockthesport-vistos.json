@@ -700,6 +700,11 @@
   "provincia": "Valencia",
   "fecha": "2026-12-22"
  },
+ "1796891444": {
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: (copy) X Marcha Contra el Cáncer en Sariñena 2027"
+ },
  "17narrillos": {
   "espana": false,
   "v3": true,
@@ -2021,6 +2026,11 @@
   "provincia": "Santa Cruz de Tenerife",
   "fecha": "2026-04-18"
  },
+ "binter-nightrun-santa-cruz-de-tenerife-2027": {
+  "espana": true,
+  "provincia": "Santa Cruz de Tenerife",
+  "fecha": "2027-04-17"
+ },
  "bizkaia-kopa-trail-bkt-2025-ispaster": {
   "espana": true,
   "provincia": "Bizkaia",
@@ -2561,6 +2571,11 @@
  "carrera-de-resistencia-enduro-tauste-2026": {
   "espana": false,
   "motivo": "no es a pie: Carrera de Resistencia Enduro - Tauste 2026"
+ },
+ "carrera-de-reyes-5k-san-esteban-2027": {
+  "espana": true,
+  "provincia": "Asturias",
+  "fecha": "2027-01-09"
  },
  "carrera-de-valientes": {
   "espana": true,
@@ -3257,6 +3272,11 @@
   "provincia": "Madrid",
   "fecha": "2027-02-13"
  },
+ "crema-torrons-10k-hyundai-mitja-barcelona-by-brooks": {
+  "espana": true,
+  "provincia": "Barcelona",
+  "fecha": "2027-01-09"
+ },
  "crematorrons-2026": {
   "espana": false,
   "v3": true,
@@ -3664,6 +3684,11 @@
   "espana": true,
   "provincia": "Ciudad Real",
   "fecha": "2026-01-31"
+ },
+ "cursokumiteykataalevininfantiljuvenil": {
+  "espana": true,
+  "provincia": "Navarra",
+  "fecha": "2027-01-09"
  },
  "cxm-alhama-trail-2026": {
   "espana": true,
@@ -5148,6 +5173,11 @@
   "espana": true,
   "provincia": "Guadalajara",
   "fecha": "2026-05-17"
+ },
+ "iii-carrera-nocturna-de-segovia-ciudades-patrimonio-de-la-humanidad": {
+  "espana": true,
+  "provincia": "Segovia",
+  "fecha": "2027-09-11"
  },
  "iii-carrera-popular-el-casar-del-ciego": {
   "espana": false,
@@ -6678,6 +6708,11 @@
   "v3": true,
   "motivo": "fuera de España o sin provincia: Lilaton 2026 (None)"
  },
+ "lilaton-2027": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: Lilaton 2027 (None)"
+ },
  "linyola-mou-te-contra-el-cancer": {
   "espana": true,
   "provincia": "Lleida",
@@ -7440,6 +7475,11 @@
   "provincia": "Albacete",
   "fecha": "2026-04-19"
  },
+ "nivel-2-oficiales-fecantri-2027": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: Nivel 2 Oficiales FECANTRI 2027 (None)"
+ },
  "noche-solidaria-gijon-2026": {
   "espana": true,
   "provincia": "Asturias",
@@ -7562,6 +7602,11 @@
   "espana": true,
   "provincia": "Huesca",
   "fecha": "2026-04-25"
+ },
+ "orbea-monegros-2027": {
+  "espana": true,
+  "provincia": "Huesca",
+  "fecha": "2027-04-24"
  },
  "ordiziako-mendi-lasterketa-2026": {
   "espana": true,
@@ -8242,6 +8287,11 @@
   "provincia": "Valladolid",
   "fecha": "2026-10-16"
  },
+ "rocodromo-alvaro-paredes-izquierdo-semana-1412-al-1912": {
+  "espana": true,
+  "provincia": "Valladolid",
+  "fecha": "2026-12-19"
+ },
  "rocodromo-alvaro-paredes-izquierdo-semana-1512-al-2012": {
   "espana": true,
   "provincia": "Valladolid",
@@ -8480,6 +8530,11 @@
   "provincia": "Navarra",
   "fecha": "2025-12-31"
  },
+ "san-silvestre-cebollana-2026": {
+  "espana": true,
+  "provincia": "Toledo",
+  "fecha": "2026-12-31"
+ },
  "san-silvestre-de-amieva-2026": {
   "espana": true,
   "provincia": "Asturias",
@@ -8548,6 +8603,16 @@
  "san-silvestre-majadahonda-": {
   "espana": true,
   "provincia": "Madrid",
+  "fecha": "2026-12-31"
+ },
+ "san-silvestre-moraleja-2026": {
+  "espana": true,
+  "provincia": "Cáceres",
+  "fecha": "2026-12-27"
+ },
+ "san-silvestre-moscona-2026": {
+  "espana": true,
+  "provincia": "Asturias",
   "fecha": "2026-12-31"
  },
  "san-silvestre-orientadora-2026": {
@@ -9080,6 +9145,11 @@
   "v3": true,
   "motivo": "fuera de España o sin provincia: XXV San Silvestre Valle de Egüés -2025 - Eguesibarko Silbestre Deuna (None)"
  },
+ "ssmirandaarga26": {
+  "espana": true,
+  "provincia": "Navarra",
+  "fecha": "2026-12-31"
+ },
  "st-esteve-run-2026": {
   "espana": true,
   "provincia": "Girona",
@@ -9465,6 +9535,11 @@
   "provincia": "Valencia",
   "fecha": "2026-03-08"
  },
+ "trail-covatelles-2027-oliva-lliga-de-muntanya-valencia-sud-2627": {
+  "espana": true,
+  "provincia": "Valencia",
+  "fecha": "2027-03-07"
+ },
  "trail-de-los-torrollones-2026": {
   "espana": false,
   "v3": true,
@@ -9574,6 +9649,11 @@
   "espana": true,
   "provincia": "Girona",
   "fecha": "2026-04-19"
+ },
+ "trail-montgri-2027": {
+  "espana": true,
+  "provincia": "Girona",
+  "fecha": "2027-04-11"
  },
  "trail-nocturno-san-juan-bautista": {
   "espana": true,
@@ -10925,6 +11005,11 @@
   "provincia": "Zaragoza",
   "fecha": "2026-05-30"
  },
+ "wop-challenge-zaragoza-2027": {
+  "espana": true,
+  "provincia": "Zaragoza",
+  "fecha": "2027-05-29"
+ },
  "x-agoizko-mendi-lasterketa-carrera-de-montana-de-aoiz": {
   "espana": true,
   "provincia": "Navarra",
@@ -11052,6 +11137,11 @@
  "x-san-silvestre-lasarte-oria-2026": {
   "espana": true,
   "provincia": "Gipuzkoa",
+  "fecha": "2026-12-31"
+ },
+ "x-san-silvestre-leturena": {
+  "espana": true,
+  "provincia": "Albacete",
   "fecha": "2026-12-31"
  },
  "x-tomaca-trail": {
@@ -11570,6 +11660,11 @@
   "provincia": "Madrid",
   "fecha": "2027-04-18"
  },
+ "xiv-carrera-por-la-vida-en-fraga-2027": {
+  "espana": true,
+  "provincia": "Huesca",
+  "fecha": "2027-02-28"
+ },
  "xiv-carrera-por_montana-sierra-de-chiva": {
   "espana": true,
   "provincia": "Valencia",
@@ -11902,6 +11997,11 @@
   "provincia": "Madrid",
   "fecha": "2025-12-27"
  },
+ "xv-san-silvestre-pixueta": {
+  "espana": true,
+  "provincia": "Asturias",
+  "fecha": "2026-12-31"
+ },
  "xv-trail-de-moixent": {
   "espana": true,
   "provincia": "Valencia",
@@ -12097,6 +12197,11 @@
   "espana": false,
   "v3": true,
   "motivo": "fuera de España o sin provincia: XVIII Osan Cross Mountain (None)"
+ },
+ "xviii-san-silvestre-pola-de-laviana": {
+  "espana": true,
+  "provincia": "Asturias",
+  "fecha": "2026-12-31"
  },
  "xviii-trail-villa-de-azuebar": {
   "espana": true,
