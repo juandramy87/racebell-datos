@@ -1016,6 +1016,7 @@
   "lat": 41.6469,
   "lon": 0.97
  },
+ "castellnovo|castellon": null,
  "castello d empuries|girona": {
   "provincia": "Girona",
   "lat": 42.2591,
@@ -1172,6 +1173,16 @@
   "provincia": "Las Palmas",
   "lat": 28.9959,
   "lon": -13.4972
+ },
+ "costitx|baleares": {
+  "provincia": "Baleares",
+  "lat": 39.6576,
+  "lon": 2.9497
+ },
+ "co|granada": {
+  "provincia": "Granada",
+  "lat": 37.1735,
+  "lon": -3.5995
  },
  "creixell|tarragona": {
   "provincia": "Tarragona",
@@ -2006,6 +2017,11 @@
   "lat": 40.4933,
   "lon": -3.8758
  },
+ "lastur|gipuzkoa": {
+  "provincia": "Gipuzkoa",
+  "lat": 43.2508,
+  "lon": -2.3335
+ },
  "laudio|alava": null,
  "laujar de andarax|almeria": {
   "provincia": "Almería",
@@ -2604,6 +2620,11 @@
   "lat": 42.9949,
   "lon": -3.0099
  },
+ "orihuela del tremedal|teruel": {
+  "provincia": "Teruel",
+  "lat": 40.5508,
+  "lon": -1.6504
+ },
  "orihuela|alicante": {
   "provincia": "Alicante",
   "lat": 38.0276,
@@ -2852,6 +2873,11 @@
   "provincia": "Baleares",
   "lat": 39.5169,
   "lon": 3.0228
+ },
+ "portas|pontevedra": {
+  "provincia": "Pontevedra",
+  "lat": 42.5639,
+  "lon": -8.6571
  },
  "portugalete|bizkaia": {
   "provincia": "Bizkaia",
@@ -3600,6 +3626,7 @@
   "lat": 39.4606,
   "lon": -5.8817
  },
+ "tudela|navarra": null,
  "tui|pontevedra": {
   "provincia": "Pontevedra",
   "lat": 42.0669,
@@ -3650,6 +3677,11 @@
   "provincia": "Madrid",
   "lat": 40.8625,
   "lon": -3.6622
+ },
+ "valdeolmos alalpardo|madrid": {
+  "provincia": "Madrid",
+  "lat": 40.6385,
+  "lon": -3.4532
  },
  "valdesanz|guadalajara": null,
  "valencia|valencia": {
@@ -3806,6 +3838,11 @@
   "provincia": "Sevilla",
   "lat": 37.3966,
   "lon": -6.1445
+ },
+ "villanueva del rosario|malaga": {
+  "provincia": "Málaga",
+  "lat": 36.9986,
+  "lon": -4.366
  },
  "villanueva del trabuco|malaga": {
   "provincia": "Málaga",

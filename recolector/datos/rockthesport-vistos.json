@@ -1169,6 +1169,11 @@
   "provincia": "Barcelona",
   "fecha": "2026-09-20"
  },
+ "48-san-silvestre-galapagar": {
+  "espana": true,
+  "provincia": "Madrid",
+  "fecha": "2026-12-31"
+ },
  "48e-cros-popular-vila-de-torredembarra-2026": {
   "espana": true,
   "provincia": "Tarragona",
@@ -1731,6 +1736,11 @@
   "provincia": "Navarra",
   "fecha": "2026-06-13"
  },
+ "ardibidepikua-bertikala-2027": {
+  "espana": true,
+  "provincia": "Navarra",
+  "fecha": "2027-06-12"
+ },
  "areatzako-mendi-martxa-xiii": {
   "espana": true,
   "provincia": "Bizkaia",
@@ -2091,6 +2101,11 @@
   "provincia": "Girona",
   "fecha": "2026-10-16"
  },
+ "brava-running-fest-2027": {
+  "espana": true,
+  "provincia": "Sevilla",
+  "fecha": "2027-03-07"
+ },
  "break-fast-run-2026": {
   "espana": true,
   "provincia": "Castellón",
@@ -2205,6 +2220,11 @@
   "espana": true,
   "provincia": "Navarra",
   "fecha": "2026-06-14"
+ },
+ "camille-extreme-2027": {
+  "espana": true,
+  "provincia": "Navarra",
+  "fecha": "2027-06-13"
  },
  "camille-extreme-txiki-2026": {
   "espana": false,
@@ -2483,6 +2503,11 @@
   "espana": true,
   "provincia": "Barcelona",
   "fecha": "2027-01-24"
+ },
+ "cannelle-trail-2027": {
+  "espana": true,
+  "provincia": "Navarra",
+  "fecha": "2027-06-13"
  },
  "caparroso-fitness-fest": {
   "espana": true,
@@ -3306,6 +3331,11 @@
   "espana": true,
   "provincia": "Madrid",
   "fecha": "2026-05-10"
+ },
+ "cross-de-navidad-lodosa-2026": {
+  "espana": true,
+  "provincia": "Navarra",
+  "fecha": "2026-12-26"
  },
  "cross-etxauri-krosa-2026": {
   "espana": true,
@@ -8290,7 +8320,7 @@
  "rocodromo-alvaro-paredes-izquierdo-semana-1412-al-1912": {
   "espana": true,
   "provincia": "Valladolid",
-  "fecha": "2026-12-19"
+  "fecha": "2026-12-18"
  },
  "rocodromo-alvaro-paredes-izquierdo-semana-1512-al-2012": {
   "espana": true,
@@ -8551,6 +8581,11 @@
   "fecha": "2026-12-31"
  },
  "san-silvestre-de-llanes-2026": {
+  "espana": true,
+  "provincia": "Asturias",
+  "fecha": "2026-12-31"
+ },
+ "san-silvestre-de-nava-2026": {
   "espana": true,
   "provincia": "Asturias",
   "fecha": "2026-12-31"
@@ -9735,6 +9770,11 @@
   "v3": true,
   "motivo": "fuera de España o sin provincia: Trail Valle de la Fueva 2026 (None)"
  },
+ "trail-valle-de-la-fueva-2027": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: Trail Valle de la Fueva 2027 (None)"
+ },
  "trail-valle-de-tena-2026": {
   "espana": true,
   "provincia": "Huesca",
@@ -9774,6 +9814,11 @@
   "espana": true,
   "provincia": "Badajoz",
   "fecha": "2026-04-11"
+ },
+ "training-day-family-2026": {
+  "espana": true,
+  "provincia": "Badajoz",
+  "fecha": "2026-12-19"
  },
  "training-day-junio-2026": {
   "espana": true,
@@ -10374,6 +10419,11 @@
   "espana": true,
   "provincia": "Zaragoza",
   "fecha": "2027-02-14"
+ },
+ "v-trail-villa-de-la-sidra-les-praeres-2027": {
+  "espana": true,
+  "provincia": "Asturias",
+  "fecha": "2027-03-14"
  },
  "v-triatlo-platja-de-tavernes": {
   "espana": false,
@@ -11455,6 +11505,11 @@
   "espana": true,
   "provincia": "Alicante",
   "fecha": "2025-12-27"
+ },
+ "xii-san-silvestre-de-gallur-2026": {
+  "espana": true,
+  "provincia": "Zaragoza",
+  "fecha": "2026-12-31"
  },
  "xii-san-silvestre-el-campello-2026": {
   "espana": true,
