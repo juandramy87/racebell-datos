@@ -14,6 +14,16 @@
   "lat": 28.144,
   "lon": -16.4421
  },
+ "abaran|murcia": {
+  "provincia": "Murcia",
+  "lat": 38.2059,
+  "lon": -1.3971
+ },
+ "abegondo|a coruna": {
+  "provincia": "A Coruña",
+  "lat": 43.2138,
+  "lon": -8.2896
+ },
  "abejar soria|soria": {
   "provincia": "Soria",
   "lat": 41.8077,
@@ -1623,6 +1633,11 @@
   "lat": 41.0186,
   "lon": -3.6415
  },
+ "gata de gorgos|alicante": {
+  "provincia": "Alicante",
+  "lat": 38.7696,
+  "lon": 0.0672
+ },
  "gaucin|malaga": {
   "provincia": "Málaga",
   "lat": 36.5192,
@@ -1855,6 +1870,11 @@
   "provincia": "Cádiz",
   "lat": 36.6817,
   "lon": -6.1377
+ },
+ "jesus pobre|alicante": {
+  "provincia": "Alicante",
+  "lat": 38.7986,
+  "lon": 0.0847
  },
  "jimena de la frontera|cadiz": {
   "provincia": "Cádiz",
@@ -2420,6 +2440,11 @@
   "provincia": "Cáceres",
   "lat": 40.0884,
   "lon": -6.3496
+ },
+ "montellano|sevilla": {
+  "provincia": "Sevilla",
+  "lat": 36.9951,
+  "lon": -5.5713
  },
  "montesinos los|alicante": {
   "provincia": "Alicante",

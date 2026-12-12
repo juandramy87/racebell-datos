@@ -7218,6 +7218,11 @@
   "provincia": "Bizkaia",
   "fecha": "2026-10-16"
  },
+ "mm-5k-oliva": {
+  "espana": true,
+  "provincia": "Valencia",
+  "fecha": "2027-05-01"
+ },
  "mmcs2026": {
   "espana": false,
   "v3": true,
@@ -10013,6 +10018,11 @@
   "provincia": "Baleares",
   "fecha": "2026-12-13"
  },
+ "tus-kilometros-nos-dan-vida-mallorca-2027": {
+  "espana": true,
+  "provincia": "Baleares",
+  "fecha": "2027-12-12"
+ },
  "txantrea-krosa-25": {
   "espana": false,
   "v3": true,
@@ -11729,6 +11739,11 @@
   "espana": false,
   "v3": true,
   "motivo": "fuera de España o sin provincia: XIV Cursa per Muntanya les Xosses de Crevillent (None)"
+ },
+ "xiv-desafio-calar-del-rio-mundo-2027": {
+  "espana": true,
+  "provincia": "Albacete",
+  "fecha": "2027-04-03"
  },
  "xiv-dh-larreineta-trapagaran-": {
   "espana": true,
