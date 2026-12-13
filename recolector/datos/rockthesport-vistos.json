@@ -5709,6 +5709,11 @@
   "provincia": "Asturias",
   "fecha": "2026-11-08"
  },
+ "iv-trail-valle-de-quiros-2027": {
+  "espana": true,
+  "provincia": "Asturias",
+  "fecha": "2027-07-31"
+ },
  "iv-zaldu-trail-2026": {
   "espana": true,
   "provincia": "Bizkaia",
@@ -8564,6 +8569,11 @@
   "espana": true,
   "provincia": "Navarra",
   "fecha": "2025-12-31"
+ },
+ "san-silvestre-caparroso-2026": {
+  "espana": true,
+  "provincia": "Navarra",
+  "fecha": "2026-12-31"
  },
  "san-silvestre-cebollana-2026": {
   "espana": true,
