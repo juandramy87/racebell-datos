@@ -1223,6 +1223,11 @@
   "provincia": "Girona",
   "fecha": "2026-06-21"
  },
+ "5a-cursa-popular-camiral": {
+  "espana": true,
+  "provincia": "Girona",
+  "fecha": "2027-02-07"
+ },
  "5k-contra-la-leucemia-04102026": {
   "espana": true,
   "provincia": "Castellón",
@@ -1891,6 +1896,11 @@
   "espana": true,
   "provincia": "Alicante",
   "fecha": "2026-10-04"
+ },
+ "badostrail": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: Badostrail 2027 (None)"
  },
  "baila-contra-el-cancer-olivenza": {
   "espana": true,
@@ -3185,6 +3195,11 @@
   "provincia": "Navarra",
   "fecha": "2025-12-24"
  },
+ "copy-x-millas-peralta-falces-2027": {
+  "espana": true,
+  "provincia": "Navarra",
+  "fecha": "2027-01-31"
+ },
  "copy-xxxvi-lekunberriko-krossa-2025-txikito-de-arruitz-memorian-solidarioa": {
   "espana": true,
   "provincia": "Navarra",
@@ -4462,6 +4477,11 @@
   "provincia": "Las Palmas",
   "fecha": "2026-01-17"
  },
+ "gran-fondo-alberto-contador-2027": {
+  "espana": true,
+  "provincia": "Valencia",
+  "fecha": "2027-09-18"
+ },
  "gran-fondo-calella-2026": {
   "espana": true,
   "provincia": "Barcelona",
@@ -4723,6 +4743,11 @@
   "provincia": "Huelva",
   "fecha": "2026-09-19"
  },
+ "huex-legends-2027": {
+  "espana": true,
+  "provincia": "Huelva",
+  "fecha": "2027-03-13"
+ },
  "hyundai-mitja-marato-barcelona-by-brooks-2027": {
   "espana": true,
   "provincia": "Barcelona",
@@ -4898,6 +4923,11 @@
   "espana": true,
   "provincia": "Gipuzkoa",
   "fecha": "2026-03-15"
+ },
+ "ibarrako-vii-mendi-martxa": {
+  "espana": true,
+  "provincia": "Gipuzkoa",
+  "fecha": "2027-03-21"
  },
  "ibarrako-xvi-mendi-duatloia": {
   "espana": false,
@@ -5462,7 +5492,7 @@
  "inscripcion-lliga-de-clubs-caixa-popular-2027": {
   "espana": true,
   "provincia": "Valencia",
-  "fecha": "2027-12-31"
+  "fecha": "2027-02-10"
  },
  "inscripcionligaregionalfemenina": {
   "espana": false,
@@ -6899,6 +6929,11 @@
   "provincia": "Navarra",
   "fecha": "2026-09-12"
  },
+ "marathon-cup-sant-fruitos-de-bages-uci-c3": {
+  "espana": true,
+  "provincia": "Barcelona",
+  "fecha": "2027-05-08"
+ },
  "marato-bp-castello-10k-facsa-castello-2026": {
   "espana": true,
   "provincia": "Castellón",
@@ -8186,6 +8221,11 @@
   "espana": true,
   "provincia": "Navarra",
   "fecha": "2026-05-16"
+ },
+ "reto-pirineos-no-limits-2027": {
+  "espana": true,
+  "provincia": "Girona",
+  "fecha": "2027-06-05"
  },
  "reto-solidario-badlands-x-alebrijes": {
   "espana": true,
@@ -11274,6 +11314,11 @@
   "provincia": "Valencia",
   "fecha": "2026-09-27"
  },
+ "xi-agoizko-mendi-lasterketa-carrera-de-montana-de-aoiz": {
+  "espana": true,
+  "provincia": "Navarra",
+  "fecha": "2027-04-03"
+ },
  "xi-aquatlon-aquopolis-villanueva26": {
   "espana": false,
   "motivo": "no es a pie: XI Aquatlon Aquopolis Villanueva26"
@@ -11292,6 +11337,11 @@
   "espana": true,
   "provincia": "Alicante",
   "fecha": "2025-11-23"
+ },
+ "xi-carrera-de-los-valientes": {
+  "espana": true,
+  "provincia": "Navarra",
+  "fecha": "2027-02-14"
  },
  "xi-carrera-de-montana-villamalur-sierra": {
   "espana": true,
@@ -12189,6 +12239,11 @@
  "xvii-formentera-to-run-2026": {
   "espana": false,
   "motivo": "circuito o temporada, no una carrera: XVII Formentera to Run 2026"
+ },
+ "xvii-galdaramino-mendi-lasterketa": {
+  "espana": true,
+  "provincia": "Gipuzkoa",
+  "fecha": "2027-05-16"
  },
  "xvii-gegant-de-pedra-ondara-9e-circuit-trail-marina-2627": {
   "espana": true,
