@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generado": "2026-12-16T02:16",
+ "generado": "2026-12-16T17:01",
  "zona": "Europe/Madrid",
  "desde": "2026-12-16",
  "hasta": "2028-01-20",
@@ -149,24 +149,24 @@
    ]
   },
   {
-   "id": "2026-12-18-motril-san-silvestre-ciudad-de-motril",
+   "id": "2026-12-18-plaza-de-la-coronacion-motril-san-silvestre-ciudad-de-motril",
    "nombre": "San Silvestre Ciudad de Motril",
    "fecha": "2026-12-18",
    "hora": "18:00",
-   "poblacion": "Motril",
+   "poblacion": "Plaza de la Coronación Motril",
    "provincia": "Granada",
    "comunidad": "andalucia",
    "coords": [
-    36.7451,
-    -3.5208
+    36.7423,
+    -3.5215
    ],
    "modalidad": "asfalto",
    "distancias_km": [],
    "inscripcion_desde": "2026-12-01T00:00",
-   "inscripcion_hasta": "2026-12-17T23:59",
-   "estado_fuente": "abierta",
-   "url_inscripcion": "https://www.cruzandolameta.es/pruebas/san-silvestre-ciudad-de-motril/",
-   "cartel": "https://www.cruzandolameta.es/media-clm/carteles/san-silvestre-ciudad-de-motril-2a3555dac0.webp",
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://inscrik.com/evento/san-silvestre-ciudad-de-motril/",
+   "cartel": "https://inscrik.com/media/banners/SANSILVESTRES26_-_RRSS_1.jpg",
    "precios": [
     {
      "nombre": "San Silvestre Adultos",
@@ -177,18 +177,25 @@
      "euros": 0.0
     }
    ],
-   "previos": [],
-   "avisos_calidad": [],
-   "estado": "abierta",
-   "calidad": "fuente",
-   "fuentes": [
+   "previos": [
+    "Inscripciones agotadas"
+   ],
+   "avisos_calidad": [
     {
-     "id": "cruzandolameta",
-     "url": "https://www.cruzandolameta.es/pruebas/san-silvestre-ciudad-de-motril/"
-    },
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en la ficha"
+    }
+   ],
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
     {
      "id": "inscrik",
      "url": "https://inscrik.com/evento/san-silvestre-ciudad-de-motril/"
+    },
+    {
+     "id": "cruzandolameta",
+     "url": "https://www.cruzandolameta.es/pruebas/san-silvestre-ciudad-de-motril/"
     }
    ]
   },
@@ -305,7 +312,7 @@
    "modalidad": null,
    "distancias_km": [],
    "inscripcion_desde": "2026-11-12T00:00",
-   "inscripcion_hasta": "2026-12-15T23:59",
+   "inscripcion_hasta": "2026-12-15T14:00",
    "estado_fuente": null,
    "url_inscripcion": "https://web.rockthesport.com/es/event/cena-de-navidad-mapoma-2026",
    "cartel": "https://rtsfiles.blob.core.windows.net/manager/1897/library/root/48a9c635-181a-4c70-a591-d4d220594500.jpg",
@@ -596,7 +603,7 @@
     6.5
    ],
    "inscripcion_desde": "2026-10-19T00:00",
-   "inscripcion_hasta": "2026-12-17T23:59",
+   "inscripcion_hasta": "2026-12-18T23:59",
    "estado_fuente": null,
    "url_inscripcion": "https://www.youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8968",
    "cartel": null,
@@ -749,7 +756,7 @@
    "modalidad": null,
    "distancias_km": [],
    "inscripcion_desde": "2026-12-11T12:00",
-   "inscripcion_hasta": "2026-12-16T23:59",
+   "inscripcion_hasta": "2026-12-17T23:59",
    "estado_fuente": null,
    "url_inscripcion": "https://web.rockthesport.com/es/event/training-day-family-2026",
    "cartel": "https://rtsfiles.blob.core.windows.net/manager/1330/custom/root/78cc10d7-86b4-4048-a840-88d18b607bd3_custom1.jpg",
@@ -811,7 +818,7 @@
    "modalidad": "asfalto",
    "distancias_km": [],
    "inscripcion_desde": "2026-11-18T08:00",
-   "inscripcion_hasta": "2026-12-17T00:00",
+   "inscripcion_hasta": "2026-12-17T20:00",
    "estado_fuente": null,
    "url_inscripcion": "https://web.rockthesport.com/es/event/carrera-de-la-navidad",
    "cartel": "https://rtsfiles.blob.core.windows.net/manager/2893/library/root/05ec2546-0d88-462b-8542-325f5b6eed2c.png",
@@ -842,7 +849,7 @@
    "modalidad": "asfalto",
    "distancias_km": [],
    "inscripcion_desde": "2026-11-19T12:00",
-   "inscripcion_hasta": "2026-12-15T23:59",
+   "inscripcion_hasta": "2026-12-16T23:59",
    "estado_fuente": null,
    "url_inscripcion": "https://inscripciones.croniussport.es/inscripcion/ii-carrera-solidaria-san-silvestre-aljaraque/",
    "cartel": "https://inscripciones.croniussport.es/fileserver.php?name=/images/eventos/rol/9153_evento_31615_cartel.jpg&type=public&v=1795431601",
@@ -858,7 +865,7 @@
    ],
    "previos": [],
    "avisos_calidad": [],
-   "estado": "cerrada",
+   "estado": "abierta",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -1070,7 +1077,7 @@
    "precios": [],
    "previos": [],
    "avisos_calidad": [],
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -1444,42 +1451,6 @@
    ]
   },
   {
-   "id": "2026-12-19-alhendin-pasacalles-andarines-alhendin-no-competitiva",
-   "nombre": "Pasacalles Andarines Alhendin (no Competitiva)",
-   "fecha": "2026-12-19",
-   "hora": "17:00",
-   "poblacion": "Alhendin",
-   "provincia": "Granada",
-   "comunidad": "andalucia",
-   "coords": [
-    37.0608,
-    -3.709
-   ],
-   "modalidad": null,
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.global-tempo.com/carreras.php?id=3326",
-   "cartel": "https://www.global-tempo.com/portadas_carreras/3326San Silvestre 2026 (1) bueno.png",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en la normativa (PDF) de la ficha"
-    }
-   ],
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "globaltempo",
-     "url": "https://www.global-tempo.com/carreras.php?id=3326"
-    }
-   ]
-  },
-  {
    "id": "2026-12-19-santa-fe-carrera-nocturna-san-silvestre-santa-fe-2026",
    "nombre": "Carrera Nocturna San Silvestre Santa Fe 2026",
    "fecha": "2026-12-19",
@@ -1532,42 +1503,6 @@
     {
      "id": "inscrik",
      "url": "https://inscrik.com/evento/carrera-nocturna-san-silvestre-santa-fe-2026/"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-19-alhendin-vii-carrera-san-silveste-alhendin-2026",
-   "nombre": "VII Carrera San Silveste Alhendin 2026",
-   "fecha": "2026-12-19",
-   "hora": "18:00",
-   "poblacion": "Alhendin",
-   "provincia": "Granada",
-   "comunidad": "andalucia",
-   "coords": [
-    37.0608,
-    -3.709
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.global-tempo.com/carreras.php?id=3325",
-   "cartel": "https://www.global-tempo.com/portadas_carreras/3325San Silvestre 2026 (1) bueno.png",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en la normativa (PDF) de la ficha"
-    }
-   ],
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "globaltempo",
-     "url": "https://www.global-tempo.com/carreras.php?id=3325"
     }
    ]
   },
@@ -1626,7 +1561,7 @@
    "modalidad": "asfalto",
    "distancias_km": [],
    "inscripcion_desde": "2026-10-12T00:00",
-   "inscripcion_hasta": "2026-12-17T23:00",
+   "inscripcion_hasta": "2026-12-17T23:59",
    "estado_fuente": null,
    "url_inscripcion": "https://web.rockthesport.com/es/event/ii-carrera-de-navidad-tres-cantos-",
    "cartel": "https://rtsfiles.blob.core.windows.net/manager/1768/library/root/a55b0bcf-4d3c-4cb2-9d6a-85e261e508b4.jpeg",
@@ -1808,6 +1743,37 @@
     {
      "id": "todofondo",
      "url": "https://www.todofondo.net/prueba/ver/carrera-solidaria-navidena-de-garrucha-2026---722/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-19-pajara-carrera-de-navidad-de-morro-jable",
+   "nombre": "Carrera de Navidad de Morro Jable",
+   "fecha": "2026-12-19",
+   "hora": null,
+   "poblacion": "Pájara",
+   "provincia": "Las Palmas",
+   "comunidad": "canarias",
+   "coords": [
+    28.051109,
+    -14.35155
+   ],
+   "modalidad": "asfalto",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://miritmo.es/carreras/canarias/fuerteventura/xxi-carrera-de-navidad-memorial-christian-moreno-lopez-2026",
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "estado": "desconocido",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "holaislascanarias",
+     "url": "https://www.holaislascanarias.com/eventos/fuerteventura/carrera-de-navidad-de-morro-jable/"
     }
    ]
   },
@@ -2274,14 +2240,14 @@
    "modalidad": "asfalto",
    "distancias_km": [],
    "inscripcion_desde": "2026-11-04T00:00",
-   "inscripcion_hasta": "2026-12-16T00:00",
-   "estado_fuente": "cerrada",
+   "inscripcion_hasta": "2026-12-16T23:55",
+   "estado_fuente": "abierta",
    "url_inscripcion": "https://www.dorsalchip.es/carrera/2026/12/19/San_Silvestre_Mijas_Pueblo.aspx",
    "cartel": "https://www.dorsalchip.es/cmsfiles/2026/12/14197/cartel_thumbnail_X200.jpg",
    "precios": [],
    "previos": [],
    "avisos_calidad": [],
-   "estado": "cerrada",
+   "estado": "abierta",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -2591,7 +2557,7 @@
    "precios": [],
    "previos": [],
    "avisos_calidad": [],
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -3707,7 +3673,7 @@
    "precios": [],
    "previos": [],
    "avisos_calidad": [],
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -4315,7 +4281,7 @@
    "precios": [],
    "previos": [],
    "avisos_calidad": [],
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -4459,7 +4425,7 @@
      "euros": 7.0
     },
     {
-     "nombre": "Categorias Menores Carrera Popular de Navidad de el Rubio 2025",
+     "nombre": "Categorias Menores Carrera Popular de Navidad de el Rubio 2026",
      "euros": 0.0
     }
    ],
@@ -4930,13 +4896,13 @@
    "distancias_km": [],
    "inscripcion_desde": "2026-11-24T00:00",
    "inscripcion_hasta": "2026-12-16T14:00",
-   "estado_fuente": "abierta",
+   "estado_fuente": "cerrada",
    "url_inscripcion": "https://www.dorsalchip.es/carrera/2026/12/20/III_Carrera_de_Navidad_de_Fuengirola.aspx",
    "cartel": "https://www.dorsalchip.es/cmsfiles/2026/12/13922/cartel_thumbnail_X200.jpg",
    "precios": [],
    "previos": [],
    "avisos_calidad": [],
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -5885,51 +5851,6 @@
    ]
   },
   {
-   "id": "2026-12-23-pobla-de-vallbona-la-sant-silvestre-la-pobla-de-vallbona-2026",
-   "nombre": "Sant Silvestre la Pobla de Vallbona 2026",
-   "fecha": "2026-12-23",
-   "hora": null,
-   "poblacion": "Pobla de Vallbona (la)",
-   "provincia": "Valencia",
-   "comunidad": "valenciana",
-   "coords": [
-    39.5856,
-    -0.5516
-   ],
-   "modalidad": null,
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://sportmaniacs.com/es/races/sant-silvestre-la-pobla-de-vallbona-2026",
-   "cartel": "https://s3.eu-west-1.amazonaws.com/sm-fotos.sportmaniacs.com/back/resize/1920x410x0_header_6b11c656-93c0-4212-83b6-4f63ac1f0694.png",
-   "precios": [
-    {
-     "nombre": "Inscripción Sant Silvestre la Pobla de Vallbona",
-     "euros": 2.0
-    },
-    {
-     "nombre": "Inscripción Sant Silvestre la Pobla de Vallbona (menores)",
-     "euros": 0.0
-    }
-   ],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción no indicado en la ficha"
-    }
-   ],
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "sportmaniacs",
-     "url": "https://sportmaniacs.com/es/races/sant-silvestre-la-pobla-de-vallbona-2026"
-    }
-   ]
-  },
-  {
    "id": "2026-12-24-polanco-viii-carrera-popular-de-nochebuena-ayuntamiento-de-polanco-memorial-ber",
    "nombre": "VIII Carrera Popular de Nochebuena Ayuntamiento de Polanco – Memorial Bernardo Ayllón ‘Nardo’",
    "fecha": "2026-12-24",
@@ -6831,7 +6752,7 @@
    "precios": [],
    "previos": [],
    "avisos_calidad": [],
-   "estado": "no_abierta",
+   "estado": "abierta",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -6942,7 +6863,7 @@
    "modalidad": "asfalto",
    "distancias_km": [],
    "inscripcion_desde": "2026-10-09T00:00",
-   "inscripcion_hasta": "2026-12-18T15:00",
+   "inscripcion_hasta": "2026-12-16T23:59",
    "estado_fuente": null,
    "url_inscripcion": "https://inscripciones.chronotrackcanarias.com/inscripcion/xiii-san-silvestre-candelaria/",
    "cartel": "https://inscripciones.chronotrackcanarias.com/fileserver.php?name=/images/eventos/rol/8019_evento_31312_cartel.jpg&type=public&v=1791523488",
@@ -8480,6 +8401,44 @@
     {
      "id": "somesport",
      "url": "https://www.somesport.com/sant-silvestre-teulada-moraira"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-ondara-sant-silvestre-ondara",
+   "nombre": "Sant Silvestre Ondara",
+   "fecha": "2026-12-26",
+   "hora": null,
+   "poblacion": "Ondara",
+   "provincia": "Alicante",
+   "comunidad": "valenciana",
+   "coords": [
+    38.8278,
+    0.017
+   ],
+   "modalidad": "asfalto",
+   "distancias_km": [
+    3.5
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.somesport.com/sant-silvestre-ondara/majors-26.php",
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Hora y cierre de inscripción en el reglamento de Som Esport"
+    }
+   ],
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "somesport",
+     "url": "https://www.somesport.com/sant-silvestre-ondara/majors-26.php"
     }
    ]
   },
@@ -11410,7 +11369,7 @@
    "modalidad": "asfalto",
    "distancias_km": [],
    "inscripcion_desde": "2026-11-24T00:00",
-   "inscripcion_hasta": "2026-12-26T18:00",
+   "inscripcion_hasta": "2026-12-26T22:00",
    "estado_fuente": "abierta",
    "url_inscripcion": "https://www.dorsalchip.es/carrera/2026/12/27/IX_Carrera_San_Silvestre_Archidonesa.aspx",
    "cartel": "https://www.dorsalchip.es/cmsfiles/2026/12/14215/cartel_thumbnail_X200.jpg",
@@ -11556,7 +11515,7 @@
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
    "estado_fuente": null,
-   "url_inscripcion": null,
+   "url_inscripcion": "https://www.sansilvestrecorralejo.com/",
    "cartel": null,
    "precios": [],
    "previos": [],
@@ -11572,6 +11531,10 @@
     {
      "id": "cronoline",
      "url": "https://www.cronolinecanarias.com/evento/san-silvestre-corralejo-by-c-c-el-campanario/"
+    },
+    {
+     "id": "holaislascanarias",
+     "url": "https://www.holaislascanarias.com/eventos/fuerteventura/san-silvestre-corralejo/"
     }
    ]
   },
@@ -12394,6 +12357,42 @@
    ]
   },
   {
+   "id": "2026-12-28-alhendin-pasacalles-andarines-alhendin-no-competitiva",
+   "nombre": "Pasacalles Andarines Alhendin (no Competitiva)",
+   "fecha": "2026-12-28",
+   "hora": "17:00",
+   "poblacion": "Alhendin",
+   "provincia": "Granada",
+   "comunidad": "andalucia",
+   "coords": [
+    37.0608,
+    -3.709
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.global-tempo.com/carreras.php?id=3326",
+   "cartel": "https://www.global-tempo.com/portadas_carreras/3326aplzado alhendin.jpeg",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la normativa (PDF) de la ficha"
+    }
+   ],
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "globaltempo",
+     "url": "https://www.global-tempo.com/carreras.php?id=3326"
+    }
+   ]
+  },
+  {
    "id": "2026-12-28-parres-xii-carrera-de-los-inocentes-2026",
    "nombre": "XII Carrera de los Inocentes 2026",
    "fecha": "2026-12-28",
@@ -12421,6 +12420,42 @@
     {
      "id": "rockthesport",
      "url": "https://web.rockthesport.com/es/event/xii-carrera-de-los-inocentes-2026"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-alhendin-vii-carrera-san-silvestre-alhendin-2026",
+   "nombre": "VII Carrera San Silvestre Alhendin 2026",
+   "fecha": "2026-12-28",
+   "hora": "18:00",
+   "poblacion": "Alhendin",
+   "provincia": "Granada",
+   "comunidad": "andalucia",
+   "coords": [
+    37.0608,
+    -3.709
+   ],
+   "modalidad": "asfalto",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.global-tempo.com/carreras.php?id=3325",
+   "cartel": "https://www.global-tempo.com/portadas_carreras/3325aplzado alhendin.jpeg",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la normativa (PDF) de la ficha"
+    }
+   ],
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "globaltempo",
+     "url": "https://www.global-tempo.com/carreras.php?id=3325"
     }
    ]
   },
@@ -14689,7 +14724,7 @@
    "inscripcion_hasta": "2026-12-29T20:00",
    "estado_fuente": null,
    "url_inscripcion": "https://web.rockthesport.com/es/event/xiv-lazkaoko-san-silbestrea",
-   "cartel": "https://rtsfiles.blob.core.windows.net/manager/1367/library/root/8abc0400-d501-4d59-97d2-d31b5809022c.jpg",
+   "cartel": "https://rtsfiles.blob.core.windows.net/manager/1367/custom/root/f78cec50-ee76-4b4f-929d-4fe4a2763f9c_custom2.jpg",
    "precios": [],
    "previos": [],
    "avisos_calidad": [],
@@ -15223,7 +15258,7 @@
    "inscripcion_hasta": null,
    "estado_fuente": "abierta",
    "url_inscripcion": "https://alcanzatumeta.es/xvii-san-silvestre-cieza-2026",
-   "cartel": "https://alcanzatumeta.es/uploads/Cartel/678462af01fce344ed1483abb54efed60bccf10ec0bba635.jpg",
+   "cartel": "https://alcanzatumeta.es/uploads/Cartel/096ff0a7b552327718218506cb55ed9f0b88c59e12388de7.jpg",
    "precios": [],
    "previos": [],
    "avisos_calidad": [],
@@ -16907,6 +16942,39 @@
     {
      "id": "iter5",
      "url": "https://iter5.cat/inscripcions/formCursa.php?id=2158"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-naron-a-trintaeundoce-san-silvestre-naronesa-2026",
+   "nombre": "A Trintaeundoce (San Silvestre Naronesa 2026)",
+   "fecha": "2026-12-31",
+   "hora": null,
+   "poblacion": "Narón",
+   "provincia": "A Coruña",
+   "comunidad": "galicia",
+   "coords": null,
+   "modalidad": "asfalto",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Hora, precio y cierre de inscripción en Carreiras Galegas (enlazada en la ficha de la FGA)"
+    }
+   ],
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "fga",
+     "url": "https://atletismo.gal/competicions/a-trintaeundoce-san-silvestre-naronesa-2026/"
     }
    ]
   },
@@ -22280,7 +22348,7 @@
    "precios": [],
    "previos": [],
    "avisos_calidad": [],
-   "estado": "no_abierta",
+   "estado": "abierta",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -22695,6 +22763,37 @@
    ]
   },
   {
+   "id": "2027-01-16-san-bartolome-de-tirajana-pilancones-tunte-trail",
+   "nombre": "Pilancones Tunte Trail",
+   "fecha": "2027-01-16",
+   "hora": null,
+   "poblacion": "San Bartolomé de Tirajana",
+   "provincia": "Las Palmas",
+   "comunidad": "canarias",
+   "coords": [
+    27.922389,
+    -15.57729
+   ],
+   "modalidad": "trail",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://pilanconestuntetrail.es/",
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "estado": "desconocido",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "holaislascanarias",
+     "url": "https://www.holaislascanarias.com/eventos/gran-canaria/pilancones-tunte-trail/"
+    }
+   ]
+  },
+  {
    "id": "2027-01-16-museros-sant-roquense-2027",
    "nombre": "Sant Roquense 2027",
    "fecha": "2027-01-16",
@@ -22956,6 +23055,39 @@
    ]
   },
   {
+   "id": "2027-01-17-rafelcofer-xi-cursa-popular-rafelcofer",
+   "nombre": "XI Cursa Popular Rafelcofer",
+   "fecha": "2027-01-17",
+   "hora": "09:30",
+   "poblacion": "Rafelcofer",
+   "provincia": "Valencia",
+   "comunidad": "valenciana",
+   "coords": [
+    38.9327,
+    -0.1664
+   ],
+   "modalidad": "asfalto",
+   "distancias_km": [
+    8.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": "2027-01-15T23:59",
+   "estado_fuente": null,
+   "url_inscripcion": "https://crono4sports.com/evento/xi-cursa-popular-rafelcofer",
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "estado": "abierta",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "crono4sports",
+     "url": "https://crono4sports.com/evento/xi-cursa-popular-rafelcofer"
+    }
+   ]
+  },
+  {
    "id": "2027-01-17-torremolinos-i-carrera-solidaria-cofradia-de-los-dolores",
    "nombre": "I Carrera Solidaria Cofradía de Los Dolores",
    "fecha": "2027-01-17",
@@ -23004,7 +23136,7 @@
    "inscripcion_hasta": null,
    "estado_fuente": "abierta",
    "url_inscripcion": "https://alcanzatumeta.es/iv-carrera-popular-la-molineta-2027",
-   "cartel": "https://alcanzatumeta.es/uploads/Cartel/aa06c7eae81ab973b2e70ad674dad64c768e7d7ce771f89b.jpg",
+   "cartel": "https://alcanzatumeta.es/uploads/Cartel/91a89a9b0a579e60aea26720f0d70f9991cbfe5db41257d4.jpg",
    "precios": [],
    "previos": [],
    "avisos_calidad": [],
@@ -25402,6 +25534,10 @@
     {
      "id": "faex",
      "url": "https://www.atletismo-ext.com/es/actividad-1209/xi-10-000-de-pueblonuevo"
+    },
+    {
+     "id": "faex",
+     "url": "https://www.atletismo-ext.com/es/actividad-1244/xi-10-000-de-pueblonuevo"
     }
    ]
   },
@@ -26717,7 +26853,7 @@
    "precios": [],
    "previos": [],
    "avisos_calidad": [],
-   "estado": "no_abierta",
+   "estado": "abierta",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -26912,6 +27048,42 @@
     {
      "id": "faex",
      "url": "https://www.atletismo-ext.com/es/actividad-1216/41c2ba-cross-vuelta-al-baluarte"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-31-badajoz-41-cross-vuelta-al-baluarte",
+   "nombre": "41º Cross Vuelta al Baluarte",
+   "fecha": "2027-01-31",
+   "hora": null,
+   "poblacion": "Badajoz",
+   "provincia": "Badajoz",
+   "comunidad": "extremadura",
+   "coords": [
+    38.8782,
+    -6.9701
+   ],
+   "modalidad": "cross",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Hora y cierre de inscripción en el reglamento de la FAEX"
+    }
+   ],
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "faex",
+     "url": "https://www.atletismo-ext.com/es/actividad-1247/41c2ba-cross-vuelta-al-baluarte"
     }
    ]
   },
@@ -27399,6 +27571,44 @@
    ]
   },
   {
+   "id": "2027-01-31-plasencia-xiii-media-maraton-de-plasencia",
+   "nombre": "XIII Media Maratón de Plasencia",
+   "fecha": "2027-01-31",
+   "hora": null,
+   "poblacion": "Plasencia",
+   "provincia": "Cáceres",
+   "comunidad": "extremadura",
+   "coords": [
+    40.0299,
+    -6.0902
+   ],
+   "modalidad": "asfalto",
+   "distancias_km": [
+    21.097
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Hora y cierre de inscripción en el reglamento de la FAEX"
+    }
+   ],
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "faex",
+     "url": "https://www.atletismo-ext.com/es/actividad-1246/xiii-media-maraton-de-plasencia"
+    }
+   ]
+  },
+  {
    "id": "2027-01-31-sanlucar-la-mayor-xiv-gran-fondo-guadiamar",
    "nombre": "XIV Gran Fondo Guadiamar",
    "fecha": "2027-01-31",
@@ -27574,7 +27784,7 @@
    "inscripcion_hasta": "2027-02-04T19:00",
    "estado_fuente": null,
    "url_inscripcion": "https://web.rockthesport.com/es/event/challenge-torremolinos",
-   "cartel": "https://rtsfiles.blob.core.windows.net/athlete/app/default/card/maraton.jpeg",
+   "cartel": "https://rtsfiles.blob.core.windows.net/manager/15954/library/root/3bd988d1-f8a8-4cde-998e-d8be0202c803.jpeg",
    "precios": [],
    "previos": [],
    "avisos_calidad": [],
@@ -28162,6 +28372,10 @@
     {
      "nombre": "Infantiles",
      "euros": 0.0
+    },
+    {
+     "nombre": "Sub 18",
+     "euros": 10.0
     }
    ],
    "previos": [],
@@ -28575,7 +28789,7 @@
    "inscripcion_hasta": "2027-02-06T00:00",
    "estado_fuente": null,
    "url_inscripcion": "https://web.rockthesport.com/es/event/5a-cursa-popular-camiral",
-   "cartel": "https://rtsfiles.blob.core.windows.net/athlete/app/default/card/maraton.jpeg",
+   "cartel": "https://rtsfiles.blob.core.windows.net/manager/11152/library/root/80dac86b-7770-4790-babe-e5b1ede1944d.jpg",
    "precios": [],
    "previos": [],
    "avisos_calidad": [],
@@ -28639,7 +28853,7 @@
    "inscripcion_hasta": null,
    "estado_fuente": null,
    "url_inscripcion": "https://www.runnink.com/evento/xiii-carrera-solidaria-don-bosco/145",
-   "cartel": "https://www.runnink.com/assets/cartel/proximamente.png",
+   "cartel": "https://www.runnink.com/assets/cartel/carrera-don-bosco-2027.jpg",
    "precios": [],
    "previos": [],
    "avisos_calidad": [
@@ -29501,6 +29715,37 @@
     {
      "id": "sportmaniacs",
      "url": "https://sportmaniacs.com/es/races/athlonx-sierra-magina"
+    }
+   ]
+  },
+  {
+   "id": "2027-02-13-tejeda-cronotrail-almendro-en-flor",
+   "nombre": "Cronotrail Almendro en flor",
+   "fecha": "2027-02-13",
+   "hora": null,
+   "poblacion": "Tejeda",
+   "provincia": "Las Palmas",
+   "comunidad": "canarias",
+   "coords": [
+    27.996223,
+    -15.615228
+   ],
+   "modalidad": "montaña",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://tejedacopatrail.es/cronotrail/",
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "estado": "desconocido",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "holaislascanarias",
+     "url": "https://www.holaislascanarias.com/eventos/gran-canaria/cronotrail-almendro-en-flor/"
     }
    ]
   },
@@ -30449,7 +30694,7 @@
    "inscripcion_desde": "2027-01-18T10:00",
    "inscripcion_hasta": "2027-02-10T23:59",
    "estado_fuente": "no_abierta",
-   "url_inscripcion": "https://inscripciones.mychip.es/es/evento/3a-prova-de-lliga-cxm-femecv-carrera-de-la-dona-2027-la-vall-duixo",
+   "url_inscripcion": "https://inscripciones.mychip.es/es/evento/2a-prova-de-lliga-cxm-femecv-carrera-de-la-dona-2027-la-vall-duixo",
    "cartel": "https://rtsfiles.blob.core.windows.net/manager/2048/library/root/059712d7-10f1-44b1-9d2a-c697d05dd4b7.png",
    "precios": [
     {
@@ -30489,7 +30734,7 @@
    "fuentes": [
     {
      "id": "mychip",
-     "url": "https://inscripciones.mychip.es/es/evento/3a-prova-de-lliga-cxm-femecv-carrera-de-la-dona-2027-la-vall-duixo"
+     "url": "https://inscripciones.mychip.es/es/evento/2a-prova-de-lliga-cxm-femecv-carrera-de-la-dona-2027-la-vall-duixo"
     }
    ]
   },
@@ -30672,22 +30917,15 @@
    "modalidad": "asfalto",
    "distancias_km": [],
    "inscripcion_desde": null,
-   "inscripcion_hasta": null,
+   "inscripcion_hasta": "2027-02-09T14:00",
    "estado_fuente": null,
    "url_inscripcion": "https://gesconchip.es/prueba/informacion/ix-carrera-de-las-empresas-abc-2027",
    "cartel": "https://gesconchip.es/app/files/campusvirtual/pruebas/00000000000000000579/cartel/CARTEL.jpg",
    "precios": [],
-   "previos": [
-    "Cambio de precio el 16/12 a las 10:00"
-   ],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en la ficha de Gesconchip"
-    }
-   ],
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
+   "previos": [],
+   "avisos_calidad": [],
+   "estado": "abierta",
+   "calidad": "fuente",
    "fuentes": [
     {
      "id": "gesconchip",
@@ -33117,7 +33355,7 @@
    "inscripcion_desde": "2026-12-28T10:00",
    "inscripcion_hasta": "2027-02-24T23:59",
    "estado_fuente": null,
-   "url_inscripcion": "https://web.rockthesport.com/es/event/2a-prova-de-lliga-cxm-femecv-2027-banyeres-de-mariola",
+   "url_inscripcion": "https://web.rockthesport.com/es/event/3a-prova-de-lliga-cxm-femecv-2027-banyeres-de-mariola",
    "cartel": "https://rtsfiles.blob.core.windows.net/manager/2048/custom/root/37956fa0-75a8-4238-8020-40fc3ccd8174_custom1.png",
    "precios": [
     {
@@ -33157,11 +33395,11 @@
    "fuentes": [
     {
      "id": "rockthesport",
-     "url": "https://web.rockthesport.com/es/event/2a-prova-de-lliga-cxm-femecv-2027-banyeres-de-mariola"
+     "url": "https://web.rockthesport.com/es/event/3a-prova-de-lliga-cxm-femecv-2027-banyeres-de-mariola"
     },
     {
      "id": "mychip",
-     "url": "https://inscripciones.mychip.es/es/evento/2a-prova-de-lliga-cxm-femecv-2027-banyeres-de-mariola"
+     "url": "https://inscripciones.mychip.es/es/evento/3a-prova-de-lliga-cxm-femecv-2027-banyeres-de-mariola"
     }
    ]
   },
@@ -33196,40 +33434,6 @@
     {
      "id": "runatica",
      "url": "https://www.runatica.com/event/i-4-cimas-trail-utiel-2027"
-    }
-   ]
-  },
-  {
-   "id": "2027-02-28-miramar-i-mitja-marato-i-5k-de-les-platges-del-sud",
-   "nombre": "I Mitja Marató i 5K de les platges del sud",
-   "fecha": "2027-02-28",
-   "hora": "09:00",
-   "poblacion": "Miramar",
-   "provincia": "Valencia",
-   "comunidad": "valenciana",
-   "coords": [
-    38.9505,
-    -0.1415
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    5.0,
-    21.0
-   ],
-   "inscripcion_desde": "2026-07-15T17:00",
-   "inscripcion_hasta": "2027-02-15T23:59",
-   "estado_fuente": null,
-   "url_inscripcion": "https://crono4sports.com/evento/i-mitja-marato-i-5k-de-les-platges-del-sud",
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [],
-   "estado": "abierta",
-   "calidad": "fuente",
-   "fuentes": [
-    {
-     "id": "crono4sports",
-     "url": "https://crono4sports.com/evento/i-mitja-marato-i-5k-de-les-platges-del-sud"
     }
    ]
   },
@@ -35689,6 +35893,41 @@
    ]
   },
   {
+   "id": "2027-03-13-yunquera-xv-pinsapo-trail-yunquera-2027",
+   "nombre": "XV Pinsapo Trail Yunquera 2027",
+   "fecha": "2027-03-13",
+   "hora": "08:30",
+   "poblacion": "Yunquera",
+   "provincia": "Málaga",
+   "comunidad": "andalucia",
+   "coords": [
+    36.7318900647691,
+    -4.9209061903271945
+   ],
+   "modalidad": "trail",
+   "distancias_km": [],
+   "inscripcion_desde": "2027-01-08T20:00",
+   "inscripcion_hasta": "2027-02-18T21:00",
+   "estado_fuente": null,
+   "url_inscripcion": "https://web.rockthesport.com/es/event/pinsapo-trail-yunquera",
+   "cartel": "https://rtsfiles.blob.core.windows.net/manager/16184/library/root/fb789677-83aa-45dc-868a-80c3e094d02a.png",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "estado": "no_abierta",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "rockthesport",
+     "url": "https://web.rockthesport.com/es/event/pinsapo-trail-yunquera"
+    },
+    {
+     "id": "dorsalchip",
+     "url": "https://www.dorsalchip.es/carrera/2027/3/13/XV_PINSAPO_TRAIL.aspx"
+    }
+   ]
+  },
+  {
    "id": "2027-03-13-las-palmas-de-gran-canaria-lpa-trail-2027",
    "nombre": "LPA Trail 2027",
    "fecha": "2027-03-13",
@@ -36155,37 +36394,6 @@
     {
      "id": "fetacyl",
      "url": "https://www.fetacyl.org/xii-trail-castillo-de-iscar-2/"
-    }
-   ]
-  },
-  {
-   "id": "2027-03-13-yunquera-xv-pinsapo-trail",
-   "nombre": "XV Pinsapo Trail",
-   "fecha": "2027-03-13",
-   "hora": null,
-   "poblacion": "Yunquera",
-   "provincia": "Málaga",
-   "comunidad": "andalucia",
-   "coords": [
-    36.7346,
-    -4.9206
-   ],
-   "modalidad": "trail",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": "sin_inscripcion",
-   "url_inscripcion": "https://www.dorsalchip.es/carrera/2027/3/13/XV_PINSAPO_TRAIL.aspx",
-   "cartel": "https://www.dorsalchip.es/cmsfiles/2027/03/14238/cartel_thumbnail_X200.jpg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [],
-   "estado": "sin_inscripcion",
-   "calidad": "fuente",
-   "fuentes": [
-    {
-     "id": "dorsalchip",
-     "url": "https://www.dorsalchip.es/carrera/2027/3/13/XV_PINSAPO_TRAIL.aspx"
     }
    ]
   },
@@ -38289,6 +38497,42 @@
    ]
   },
   {
+   "id": "2027-04-03-san-sebastian-de-los-reyes-mussara-24h-comunidad-de-madrid-2027",
+   "nombre": "Mussara 24H Comunidad de Madrid 2027",
+   "fecha": "2027-04-03",
+   "hora": "12:00",
+   "poblacion": "San Sebastián de los Reyes",
+   "provincia": "Madrid",
+   "comunidad": "madrid",
+   "coords": [
+    40.615988,
+    -3.5840475
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": "2026-12-16T11:00",
+   "inscripcion_hasta": "2027-03-29T18:00",
+   "estado_fuente": null,
+   "url_inscripcion": "https://web.rockthesport.com/es/event/mussara-24h-comunidad-de-madrid-2027",
+   "cartel": "https://rtsfiles.blob.core.windows.net/manager/2352/library/root/07d8e0d3-35d2-4815-bb9a-c23db06c7669.png",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "dudoso",
+     "texto": "La fuente da inicio (03/04 12:00) y fin (04/04 12:00) en días distintos: confirmar el día de la carrera"
+    }
+   ],
+   "estado": "abierta",
+   "calidad": "dudoso",
+   "fuentes": [
+    {
+     "id": "rockthesport",
+     "url": "https://web.rockthesport.com/es/event/mussara-24h-comunidad-de-madrid-2027"
+    }
+   ]
+  },
+  {
    "id": "2027-04-03-salou-10k-salou-2027",
    "nombre": "10K Salou 2027",
    "fecha": "2027-04-03",
@@ -38426,6 +38670,37 @@
    ]
   },
   {
+   "id": "2027-04-03-torralba-del-pinar-i-trail-entrepinares-torrlaba-del-pinar",
+   "nombre": "I Trail Entrepinares-torrlaba del Pinar",
+   "fecha": "2027-04-03",
+   "hora": null,
+   "poblacion": "Torralba del Pinar",
+   "provincia": "Castellón",
+   "comunidad": "valenciana",
+   "coords": [
+    39.9890714,
+    -0.4381511
+   ],
+   "modalidad": "trail",
+   "distancias_km": [],
+   "inscripcion_desde": "2026-12-16T00:00",
+   "inscripcion_hasta": "2027-03-29T23:59",
+   "estado_fuente": null,
+   "url_inscripcion": "https://web.rockthesport.com/es/event/i-trail-entrepinares-torrlaba-del-pinar",
+   "cartel": "https://rtsfiles.blob.core.windows.net/manager/10386/library/root/4411161b-9598-4d06-9c97-a367a91cf5d6.jpeg",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "estado": "abierta",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "rockthesport",
+     "url": "https://web.rockthesport.com/es/event/i-trail-entrepinares-torrlaba-del-pinar"
+    }
+   ]
+  },
+  {
    "id": "2027-04-03-alfarnate-iii-cxm-alfarnatrail",
    "nombre": "III CxM Alfarnatrail",
    "fecha": "2027-04-03",
@@ -38478,10 +38753,6 @@
    "precios": [
     {
      "nombre": "Utrillas Carbon Trail 4k Infantil",
-     "euros": 10.0
-    },
-    {
-     "nombre": "Utrillas Carbon Trail 8k Cadete",
      "euros": 10.0
     },
     {
@@ -42466,6 +42737,37 @@
    ]
   },
   {
+   "id": "2027-04-25-castello-de-la-plana-5-edicion-carrera-de-las-empresas-camara-de-comercio-caste",
+   "nombre": "5ª Edición Carrera de las Empresas-Cámara de Comercio Castellón",
+   "fecha": "2027-04-25",
+   "hora": "09:30",
+   "poblacion": "Castelló de la Plana",
+   "provincia": "Castellón",
+   "comunidad": "valenciana",
+   "coords": [
+    39.9818424,
+    -0.0244971
+   ],
+   "modalidad": "asfalto",
+   "distancias_km": [],
+   "inscripcion_desde": "2026-12-07T00:00",
+   "inscripcion_hasta": "2027-04-09T23:59",
+   "estado_fuente": null,
+   "url_inscripcion": "https://web.rockthesport.com/es/event/5-edicion-carrera-de-las-empresas-camara-de-comercio-castellon",
+   "cartel": "https://rtsfiles.blob.core.windows.net/manager/12678/library/root/210961fa-a3c2-4e7f-9805-989e1431e520.png",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "estado": "abierta",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "rockthesport",
+     "url": "https://web.rockthesport.com/es/event/5-edicion-carrera-de-las-empresas-camara-de-comercio-castellon"
+    }
+   ]
+  },
+  {
    "id": "2027-04-25-onati-alonako-igoera-2027",
    "nombre": "Aloñako Igoera 2027",
    "fecha": "2027-04-25",
@@ -43820,6 +44122,95 @@
    ]
   },
   {
+   "id": "2027-05-08-barbadas-cavernicola-race-mapfre-barbadas-2027",
+   "nombre": "Cavernícola Race Mapfre Barbadás 2027",
+   "fecha": "2027-05-08",
+   "hora": null,
+   "poblacion": "Barbadás",
+   "provincia": "Ourense",
+   "comunidad": "galicia",
+   "coords": [
+    42.3007,
+    -7.8906
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://sportmaniacs.com/es/races/cavernicola-race-mapfre-barbadas-2027",
+   "cartel": "https://s3.eu-west-1.amazonaws.com/sm-fotos.sportmaniacs.com/back/resize/1920x410x0_header_6b227f5e-68c8-46d1-ba9f-45dbac1f1064.png",
+   "precios": [
+    {
+     "nombre": "Cavernícola Kids",
+     "euros": 5.0
+    },
+    {
+     "nombre": "Tanda 1 Tribe Party",
+     "euros": 35.0
+    },
+    {
+     "nombre": "Tanda 2 Tribe Party",
+     "euros": 35.0
+    },
+    {
+     "nombre": "Tanda 3 Warrior Élite",
+     "euros": 30.0
+    },
+    {
+     "nombre": "Tanda 4 Warrior Starter",
+     "euros": 30.0
+    },
+    {
+     "nombre": "Tanda 5 Warrior Starter",
+     "euros": 30.0
+    },
+    {
+     "nombre": "Tanda 6 Adventure",
+     "euros": 35.0
+    },
+    {
+     "nombre": "Tanda 7 Adventure",
+     "euros": 35.0
+    },
+    {
+     "nombre": "Tanda 8 Adventure",
+     "euros": 35.0
+    },
+    {
+     "nombre": "Tanda 9 Adventure",
+     "euros": 35.0
+    },
+    {
+     "nombre": "Tanda 10 Adventure",
+     "euros": 35.0
+    },
+    {
+     "nombre": "Tanda 11 Adventure",
+     "euros": 35.0
+    },
+    {
+     "nombre": "Tanda 12 Adventure",
+     "euros": 35.0
+    }
+   ],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en la ficha"
+    }
+   ],
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "sportmaniacs",
+     "url": "https://sportmaniacs.com/es/races/cavernicola-race-mapfre-barbadas-2027"
+    }
+   ]
+  },
+  {
    "id": "2027-05-08-formentera-formentera-4x10k-per-equips-2027",
    "nombre": "Formentera 4x10K Per Equips 2027",
    "fecha": "2027-05-08",
@@ -44725,11 +45116,11 @@
    ],
    "modalidad": "asfalto",
    "distancias_km": [],
-   "inscripcion_desde": "2026-12-16T14:00",
+   "inscripcion_desde": "2026-12-18T14:00",
    "inscripcion_hasta": "2027-05-10T23:59",
    "estado_fuente": null,
    "url_inscripcion": "https://web.rockthesport.com/es/event/11-canarias7-carrera-de-las-empresas-2027",
-   "cartel": "https://rtsfiles.blob.core.windows.net/athlete/app/default/card/maraton.jpeg",
+   "cartel": "https://rtsfiles.blob.core.windows.net/manager/1115/library/root/24de720f-4a48-47c0-9778-18412052d4f1.jpeg",
    "precios": [],
    "previos": [],
    "avisos_calidad": [],
@@ -47357,6 +47748,48 @@
    ]
   },
   {
+   "id": "2027-06-30-ames-socios-licencias-2027",
+   "nombre": "Socios Licencias 2027",
+   "fecha": "2027-06-30",
+   "hora": null,
+   "poblacion": "Ames",
+   "provincia": "A Coruña",
+   "comunidad": "galicia",
+   "coords": null,
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://sportmaniacs.com/es/races/socios-licencias-2027",
+   "cartel": "https://s3.eu-west-1.amazonaws.com/sm-fotos.sportmaniacs.com/back/resize/1920x410x0_header_6b225ec5-3b70-4c94-9af6-404eac1f1064.png",
+   "precios": [
+    {
+     "nombre": "Solo Socios",
+     "euros": 25.0
+    },
+    {
+     "nombre": "Socios + Licencias",
+     "euros": 71.0
+    }
+   ],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en la ficha"
+    }
+   ],
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "sportmaniacs",
+     "url": "https://sportmaniacs.com/es/races/socios-licencias-2027"
+    }
+   ]
+  },
+  {
    "id": "2027-07-02-torla-ordesa-ultra-trail-torla-ordesa-2027",
    "nombre": "Ultra Trail Torla Ordesa 2027",
    "fecha": "2027-07-02",
@@ -48898,6 +49331,51 @@
     {
      "id": "anunciadas",
      "url": "https://www.maratoncostadelsol.com/"
+    }
+   ]
+  },
+  {
+   "id": "2027-10-10-valencia-22-circuit-de-carreres-caixa-popular-ciutat-de-valencia",
+   "nombre": "22º Circuit de Carreres Caixa Popular Ciutat de València",
+   "fecha": "2027-10-10",
+   "hora": null,
+   "poblacion": "Valencia",
+   "provincia": "Valencia",
+   "comunidad": "valenciana",
+   "coords": [
+    39.4697,
+    -0.3763
+   ],
+   "modalidad": "asfalto",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://sportmaniacs.com/es/races/22ordm-circuit-de-carreres-caixa-popular-ciutat-de-valncia",
+   "cartel": "https://s3.eu-west-1.amazonaws.com/sm-fotos.sportmaniacs.com/back/resize/1920x410x0_6b2270fe-4668-4ff0-9466-4769ac1f0f8b-header_6b194586-b480-4c2c-9dc6-ebe1ac1f12a5.png",
+   "precios": [
+    {
+     "nombre": "Competitiva · Circuit completo",
+     "euros": 11.7
+    },
+    {
+     "nombre": "A tu ritmo · Circuit completo · Donación 100% solidaria · No competitiva",
+     "euros": 10.0
+    }
+   ],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en la ficha"
+    }
+   ],
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "sportmaniacs",
+     "url": "https://sportmaniacs.com/es/races/22ordm-circuit-de-carreres-caixa-popular-ciutat-de-valncia"
     }
    ]
   },

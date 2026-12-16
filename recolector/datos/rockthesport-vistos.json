@@ -913,6 +913,11 @@
   "provincia": "Alicante",
   "fecha": "2027-02-28"
  },
+ "2a-prova-de-lliga-cxm-femecv-carrera-de-la-dona-2027-la-vall-duixo": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: 2a Prova de Lliga CxM FEMECV + Carrera de la Dona 2027 , La Vall D'Uixó (None)"
+ },
  "2carrera-caravana-de-vida": {
   "espana": true,
   "provincia": "Navarra",
@@ -1058,6 +1063,11 @@
   "espana": true,
   "provincia": "Tarragona",
   "fecha": "2026-05-23"
+ },
+ "3a-prova-de-lliga-cxm-femecv-2027-banyeres-de-mariola": {
+  "espana": true,
+  "provincia": "Alicante",
+  "fecha": "2027-02-28"
  },
  "3a-prova-de-lliga-cxm-femecv-carrera-de-la-dona-2027-la-vall-duixo": {
   "espana": false,
@@ -1228,6 +1238,11 @@
   "espana": true,
   "provincia": "Zaragoza",
   "fecha": "2026-09-26"
+ },
+ "5-edicion-carrera-de-las-empresas-camara-de-comercio-castellon": {
+  "espana": true,
+  "provincia": "Castellón",
+  "fecha": "2027-04-25"
  },
  "5-martxan-minbiziaren-aurka-eibarren": {
   "espana": false,
@@ -4934,6 +4949,11 @@
   "espana": false,
   "motivo": "coordenadas fuera del municipio del nombre"
  },
+ "i-trail-entrepinares-torrlaba-del-pinar": {
+  "espana": true,
+  "provincia": "Castellón",
+  "fecha": "2027-04-03"
+ },
  "i-trail-ojos-negros": {
   "espana": true,
   "provincia": "Teruel",
@@ -7550,6 +7570,11 @@
   "provincia": "Madrid",
   "fecha": "2026-07-11"
  },
+ "mussara-24h-comunidad-de-madrid-2027": {
+  "espana": true,
+  "provincia": "Madrid",
+  "fecha": "2027-04-03"
+ },
  "mussara-comunidad-de-madrid-2026": {
   "espana": true,
   "provincia": "Madrid",
@@ -7967,6 +7992,11 @@
   "espana": true,
   "provincia": "A Coruña",
   "fecha": "2026-12-07"
+ },
+ "pinsapo-trail-yunquera": {
+  "espana": true,
+  "provincia": "Málaga",
+  "fecha": "2027-03-13"
  },
  "pirate-race-betera": {
   "espana": true,

@@ -342,6 +342,7 @@
   "lat": 39.1512,
   "lon": -0.4347
  },
+ "ames|a coruna": null,
  "amorebieta etxano|bizkaia": {
   "provincia": "Bizkaia",
   "lat": 43.2159,
@@ -554,6 +555,11 @@
   "provincia": "Bizkaia",
   "lat": 43.2949,
   "lon": -2.9887
+ },
+ "barbadas|ourense": {
+  "provincia": "Ourense",
+  "lat": 42.3007,
+  "lon": -7.8906
  },
  "barbano|badajoz": {
   "provincia": "Badajoz",
@@ -2564,6 +2570,7 @@
   "lat": 39.7978,
   "lon": -3.9445
  },
+ "naron|a coruna": null,
  "navacerrada|madrid": {
   "provincia": "Madrid",
   "lat": 40.7288,
@@ -2649,6 +2656,11 @@
   "provincia": "Almería",
   "lat": 37.356,
   "lon": -2.2966
+ },
+ "ondara|alicante": {
+  "provincia": "Alicante",
+  "lat": 38.8278,
+  "lon": 0.017
  },
  "ondarroa|bizkaia": {
   "provincia": "Bizkaia",
@@ -3012,6 +3024,11 @@
   "provincia": "Valencia",
   "lat": 39.7399,
   "lon": -0.2728
+ },
+ "rafelcofer|valencia": {
+  "provincia": "Valencia",
+  "lat": 38.9327,
+  "lon": -0.1664
  },
  "redovan|alicante": {
   "provincia": "Alicante",
