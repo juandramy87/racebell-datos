@@ -363,6 +363,11 @@
   "provincia": "Castellón",
   "fecha": "2027-02-14"
  },
+ "11-canarias7-carrera-de-las-empresas-2027": {
+  "espana": true,
+  "provincia": "Las Palmas",
+  "fecha": "2027-05-16"
+ },
  "11-trail-el-ventos": {
   "espana": true,
   "provincia": "Alicante",
@@ -533,6 +538,11 @@
   "provincia": "Tarragona",
   "fecha": "2025-12-14"
  },
+ "15k-hortaleza-xvi-carrera-popular-hortaleza": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: 15K Hortaleza - XVI Carrera Popular Hortaleza (None)"
+ },
  "15k-valencia-abierta-al-mar-2027": {
   "espana": true,
   "provincia": "Valencia",
@@ -700,6 +710,11 @@
   "provincia": "Valencia",
   "fecha": "2026-12-22"
  },
+ "1796808066": {
+  "espana": true,
+  "provincia": "Girona",
+  "fecha": "2027-11-14"
+ },
  "1796891444": {
   "espana": false,
   "v3": true,
@@ -832,6 +847,11 @@
   "espana": true,
   "provincia": "Barcelona",
   "fecha": "2025-12-31"
+ },
+ "26-san-silvestre-villaviciosa-2026": {
+  "espana": true,
+  "provincia": "Asturias",
+  "fecha": "2026-12-31"
  },
  "26a-edicio-del-mou-te-per-lesclerosi-multiple-2026": {
   "espana": true,
@@ -2887,6 +2907,11 @@
   "espana": false,
   "motivo": "no es a pie: Challenge Salou Aquathlon Distance"
  },
+ "challenge-torremolinos": {
+  "espana": true,
+  "provincia": "Málaga",
+  "fecha": "2027-02-05"
+ },
  "charla-abierta-sobre-autismo-en-santurtzi": {
   "espana": true,
   "provincia": "Bizkaia",
@@ -4136,9 +4161,19 @@
   "andaluza": true,
   "fecha": "2026-10-31"
  },
+ "eurafrica-trail-cadiz-2027": {
+  "espana": true,
+  "provincia": "Cádiz",
+  "fecha": "2027-11-30"
+ },
  "eurafrica-trail-gran-senda-de-malaga-2026": {
   "andaluza": true,
   "fecha": "2026-10-30"
+ },
+ "eurafrica-trail-gran-senda-de-malaga-2027": {
+  "espana": true,
+  "provincia": "Málaga",
+  "fecha": "2027-11-29"
  },
  "euskal-backyard-ultra-loiu-2026": {
   "espana": true,
@@ -4149,6 +4184,11 @@
   "espana": true,
   "provincia": "Madrid",
   "fecha": "2026-06-28"
+ },
+ "evento-preinscripciones-travesera-traveserina-2027": {
+  "espana": true,
+  "provincia": "Asturias",
+  "fecha": "2027-01-14"
  },
  "expo-trail-ultra-sierra-nevada-2026": {
   "andaluza": true,
@@ -7228,6 +7268,11 @@
   "provincia": "Valencia",
   "fecha": "2025-12-30"
  },
+ "mislata-contra-el-cancer-2026": {
+  "espana": true,
+  "provincia": "Valencia",
+  "fecha": "2026-12-29"
+ },
  "mitja-delta-del-ebre": {
   "espana": false,
   "v3": true,
@@ -9439,10 +9484,20 @@
   "provincia": "Girona",
   "fecha": "2026-04-30"
  },
+ "the-traka-force-2027": {
+  "espana": true,
+  "provincia": "Girona",
+  "fecha": "2027-05-01"
+ },
  "the-traka-force-warm-up-ride": {
   "espana": true,
   "provincia": "Girona",
   "fecha": "2026-02-13"
+ },
+ "the-traka-roots-2027": {
+  "espana": true,
+  "provincia": "Girona",
+  "fecha": "2027-05-01"
  },
  "thegravelscape": {
   "espana": false,
@@ -9614,6 +9669,11 @@
   "espana": true,
   "provincia": "Castellón",
   "fecha": "2026-05-02"
+ },
+ "trail-costa-brava-2027": {
+  "espana": true,
+  "provincia": "Girona",
+  "fecha": "2027-05-30"
  },
  "trail-costabrava": {
   "espana": true,
@@ -10337,6 +10397,11 @@
   "espana": false,
   "v3": true,
   "motivo": "fuera de España o sin provincia: V Congreso de Personas con Cáncer y Familiares en Illes Balears (None)"
+ },
+ "v-cross-de-liskar": {
+  "espana": true,
+  "provincia": "Navarra",
+  "fecha": "2027-02-06"
  },
  "v-cross-del-cordel-de-las-merinas": {
   "espana": true,
@@ -11426,6 +11491,11 @@
   "v3": true,
   "motivo": "fuera de España o sin provincia: XI San Silvestre Artica (None)"
  },
+ "xi-san-silvestre-de-ciempozuelos-2026": {
+  "espana": true,
+  "provincia": "Madrid",
+  "fecha": "2027-01-03"
+ },
  "xi-san-silvestre-de-gallur-2025": {
   "espana": true,
   "provincia": "Zaragoza",
@@ -11878,6 +11948,11 @@
   "espana": false,
   "v3": true,
   "motivo": "fuera de España o sin provincia: XIV Trixàbia IX Memorial Edu Monfort 2026 (None)"
+ },
+ "xix-carrera-solidaria-capitan-duque": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: XIX Carrera Solidaria Capitán Duque (None)"
  },
  "xix-media-maraton-comarca-jadraque": {
   "espana": false,

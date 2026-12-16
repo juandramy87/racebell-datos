@@ -1094,6 +1094,11 @@
   "lon": 2.1406
  },
  "ceuta|ceuta": null,
+ "chelva|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.7487,
+  "lon": -0.9977
+ },
  "chiclana de la frontera|cadiz": {
   "provincia": "Cádiz",
   "lat": 36.4191,
@@ -2871,6 +2876,7 @@
   "lat": 40.8513,
   "lon": -6.6132
  },
+ "plaza del ayuntamiento de tijola|almeria": null,
  "pliego|murcia": {
   "provincia": "Murcia",
   "lat": 37.9885,
@@ -3155,6 +3161,11 @@
   "provincia": "Murcia",
   "lat": 37.9535,
   "lon": -1.1763
+ },
+ "san isidro del guadalete|cadiz": {
+  "provincia": "Cádiz",
+  "lat": 36.6439,
+  "lon": -5.9889
  },
  "san javier|murcia": {
   "provincia": "Murcia",
@@ -3568,6 +3579,11 @@
   "lat": 40.2467,
   "lon": -3.3138
  },
+ "tijola|almeria": {
+  "provincia": "Almería",
+  "lat": 37.4015,
+  "lon": -2.4983
+ },
  "toledo|toledo": {
   "provincia": "Toledo",
   "lat": 39.8559,
@@ -3774,6 +3790,11 @@
   "provincia": "Barcelona",
   "lat": 41.3878,
   "lon": 1.9321
+ },
+ "valmojado|toledo": {
+  "provincia": "Toledo",
+  "lat": 40.216,
+  "lon": -4.1015
  },
  "vandellos i l 039 hospitalet de l 039 infant|tarragona": null,
  "vegas del genil|granada": {
@@ -3994,6 +4015,11 @@
   "provincia": "Toledo",
   "lat": 39.9177,
   "lon": -3.6763
+ },
+ "yunquera|malaga": {
+  "provincia": "Málaga",
+  "lat": 36.7346,
+  "lon": -4.9206
  },
  "zabaloetxe|bizkaia": {
   "provincia": "Bizkaia",
