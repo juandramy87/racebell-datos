@@ -908,6 +908,11 @@
   "provincia": "Lleida",
   "fecha": "2026-08-29"
  },
+ "2a-edicio-cursa-solidaria-cada-pas-un-nom-de-dona-": {
+  "espana": true,
+  "provincia": "Tarragona",
+  "fecha": "2027-04-04"
+ },
  "2a-prova-de-lliga-cxm-femecv-2027-banyeres-de-mariola": {
   "espana": true,
   "provincia": "Alicante",
@@ -3265,6 +3270,11 @@
   "provincia": "Bizkaia",
   "fecha": "2026-02-01"
  },
+ "corre-por-una-causa-bilbao-2027": {
+  "espana": true,
+  "provincia": "Bizkaia",
+  "fecha": "2027-01-31"
+ },
  "corre-por-una-causa-cadiz-2026": {
   "andaluza": true,
   "fecha": "2026-03-15"
@@ -3287,6 +3297,11 @@
   "espana": true,
   "provincia": "León",
   "fecha": "2026-03-07"
+ },
+ "corre-por-una-causa-madrid-2027": {
+  "espana": true,
+  "provincia": "Madrid",
+  "fecha": "2027-02-21"
  },
  "corre-por-una-causa-sevilla-2026": {
   "andaluza": true,
@@ -7813,6 +7828,11 @@
   "v3": true,
   "motivo": "fuera de España o sin provincia: Packs Alojamiento CBBR - AR Diamante (None)"
  },
+ "paddock-anual-shimano-super-cup-massi-copa-cat-biking-point-2027": {
+  "espana": true,
+  "provincia": "Barcelona",
+  "fecha": "2026-12-17"
+ },
  "pagoeta-mendi-lasterketa-21km-eta-mistoa-8km-2026": {
   "espana": true,
   "provincia": "Gipuzkoa",
@@ -8311,6 +8331,11 @@
   "espana": true,
   "provincia": "Bizkaia",
   "fecha": "2026-06-13"
+ },
+ "retooiz2027": {
+  "espana": true,
+  "provincia": "Bizkaia",
+  "fecha": "2027-06-12"
  },
  "reus-prades-reus-2026": {
   "espana": true,
@@ -10782,6 +10807,11 @@
   "provincia": "Tarragona",
   "fecha": "2026-05-23"
  },
+ "vi-quedada-matarrana-autentico": {
+  "espana": true,
+  "provincia": "Zaragoza",
+  "fecha": "2027-01-24"
+ },
  "vi-sopar-benefic-de-lalt-emporda": {
   "espana": true,
   "provincia": "Girona",
@@ -10947,6 +10977,16 @@
   "provincia": "Navarra",
   "fecha": "2026-06-06"
  },
+ "vii-zarautz-mollarri-zarautz": {
+  "espana": true,
+  "provincia": "Gipuzkoa",
+  "fecha": "2027-07-24"
+ },
+ "viii-10k-la-salle-solidaria-alcoi-2027": {
+  "espana": true,
+  "provincia": "Alicante",
+  "fecha": "2027-04-10"
+ },
  "viii-almedia-trail-callosa-den-sarria-9e-circuit-trail-marina-2627": {
   "espana": true,
   "provincia": "Alicante",
@@ -10971,6 +11011,11 @@
   "espana": true,
   "provincia": "Castellón",
   "fecha": "2026-03-22"
+ },
+ "viii-cross-nocturno-salesiano-ciutat-dalcoi-2027": {
+  "espana": true,
+  "provincia": "Alicante",
+  "fecha": "2027-03-12"
  },
  "viii-cursa-i-caminada-km-contra-el-cancer-anoia-deichman": {
   "espana": true,
@@ -11883,7 +11928,7 @@
  "xiv-carrera-popular-stop-sanfilippo": {
   "espana": true,
   "provincia": "Madrid",
-  "fecha": "2027-04-18"
+  "fecha": "2027-04-11"
  },
  "xiv-carrera-por-la-vida-en-fraga-2027": {
   "espana": true,
@@ -12221,6 +12266,11 @@
   "espana": true,
   "provincia": "Alicante",
   "fecha": "2026-12-13"
+ },
+ "xv-san-silvestre-alamena": {
+  "espana": true,
+  "provincia": "Madrid",
+  "fecha": "2026-12-27"
  },
  "xv-san-silvestre-christmas-run-benidorm-2025": {
   "espana": true,

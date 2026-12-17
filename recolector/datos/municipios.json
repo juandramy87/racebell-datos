@@ -636,6 +636,11 @@
   "lat": 42.0811,
   "lon": 3.0944
  },
+ "belmonte|cuenca": {
+  "provincia": "Cuenca",
+  "lat": 39.5593,
+  "lon": -2.7038
+ },
  "benahadux|almeria": {
   "provincia": "Almería",
   "lat": 36.9252,
@@ -2049,6 +2054,11 @@
   "lat": 39.388,
   "lon": -2.7645
  },
+ "las navas de la concepcion|sevilla": {
+  "provincia": "Sevilla",
+  "lat": 37.9329,
+  "lon": -5.4652
+ },
  "las palmas de gran canaria|las palmas": {
   "provincia": "Las Palmas",
   "lat": 28.1289,
@@ -2754,6 +2764,7 @@
   "lat": 37.319,
   "lon": -6.0634
  },
+ "pamplona|navarra": null,
  "paradas|sevilla": {
   "provincia": "Sevilla",
   "lat": 37.2932,
@@ -2781,6 +2792,7 @@
   "lat": 38.093,
   "lon": -3.7807
  },
+ "paseo maritimo de calahonda|granada": null,
  "paterna de rivera|cadiz": {
   "provincia": "Cádiz",
   "lat": 36.523,
@@ -2888,6 +2900,7 @@
   "lat": 40.8513,
   "lon": -6.6132
  },
+ "plaza del ayuntamiento de fines|almeria": null,
  "plaza del ayuntamiento de tijola|almeria": null,
  "pliego|murcia": {
   "provincia": "Murcia",
@@ -3054,6 +3067,11 @@
   "provincia": "Ourense",
   "lat": 42.2876,
   "lon": -8.1427
+ },
+ "ribera de molina|murcia": {
+  "provincia": "Murcia",
+  "lat": 38.0184,
+  "lon": -1.1982
  },
  "ricote|murcia": {
   "provincia": "Murcia",
@@ -3269,6 +3287,11 @@
   "provincia": "Barcelona",
   "lat": 41.4708,
   "lon": 2.0849
+ },
+ "sant feliu de guixols|girona": {
+  "provincia": "Girona",
+  "lat": 41.7839,
+  "lon": 3.0283
  },
  "sant josep de sa talaia|baleares": {
   "provincia": "Baleares",
