@@ -1,0 +1,1788 @@
+{
+ "_leeme": "Circuitos y sus pruebas, leídos del calendario OFICIAL de cada uno («url» / «fuente_url»; «comprobado» = día en que se miró). Una prueba con fecha futura sale en el calendario; una ya corrida sale como «fecha estimada» un año después (mismo día de la semana) hasta que haya fecha oficial. Al salir el calendario nuevo, cambiar las fechas. Los id que empiezan por «_» no se enseñan como circuito.",
+ "circuitos": [
+  {
+   "id": "cordoba-populares",
+   "nombre": "Circuito de Carreras Populares de Córdoba",
+   "organiza": "Diputación de Córdoba",
+   "provincia": "Córdoba",
+   "url": "https://www.carreraspopularescordoba.com",
+   "fuente_url": "https://masatletismo.com/wp-content/uploads/2026/02/reglamento_cartel_calendario_cpcpdc_2026.pdf",
+   "temporada": 2026,
+   "comprobado": "2026-12-18",
+   "pruebas": [
+    {
+     "nombre": "36ª Medio Maratón Villa de Puente Genil",
+     "fecha": "2026-02-01",
+     "poblacion": "Puente Genil",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      21.097
+     ]
+    },
+    {
+     "nombre": "42ª Carrera Popular Santísima Trinidad Memorial Adolfo Rivera",
+     "fecha": "2026-02-15",
+     "poblacion": "Córdoba",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      10.0
+     ]
+    },
+    {
+     "nombre": "3ª Milla Ciudad de Córdoba Culdecor",
+     "fecha": "2026-02-28",
+     "poblacion": "Córdoba",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      1.609
+     ]
+    },
+    {
+     "nombre": "19ª Carrera Popular Villafranca de Córdoba",
+     "fecha": "2026-03-07",
+     "poblacion": "Villafranca de Córdoba",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      5.0
+     ]
+    },
+    {
+     "nombre": "12ª Media Maratón de Lucena",
+     "fecha": "2026-03-08",
+     "poblacion": "Lucena",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      21.097
+     ]
+    },
+    {
+     "nombre": "14º Meeting-cross Baena Ciudad del Olivar y el Aceite",
+     "fecha": "2026-03-14",
+     "poblacion": "Baena",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      11.0
+     ]
+    },
+    {
+     "nombre": "23ª Carrera Popular Puente Romano",
+     "fecha": "2026-03-15",
+     "poblacion": "Córdoba",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      10.0
+     ]
+    },
+    {
+     "nombre": "26ª Media Maratón Espiel-belmez",
+     "fecha": "2026-03-21",
+     "poblacion": "Espiel",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      21.097
+     ]
+    },
+    {
+     "nombre": "15ª Carrera Popular Benéfica Fuente Palmera",
+     "fecha": "2026-03-22",
+     "poblacion": "Fuente Palmera",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      8.0
+     ]
+    },
+    {
+     "nombre": "15ª Carrera Popular Ochavillo del Río",
+     "fecha": "2026-04-18",
+     "poblacion": "Fuente Palmera",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      5.0
+     ]
+    },
+    {
+     "nombre": "37ª Carrera 10K los Califas",
+     "fecha": "2026-04-19",
+     "poblacion": "Córdoba",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      10.0
+     ]
+    },
+    {
+     "nombre": "36º Cross Popular de Primavera",
+     "fecha": "2026-04-25",
+     "poblacion": null,
+     "provincia": "Córdoba",
+     "distancias_km": [
+      6.0
+     ]
+    },
+    {
+     "nombre": "22ª Milla Popular Villa de Nueva Carteya",
+     "fecha": "2026-04-26",
+     "poblacion": "Nueva Carteya",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      1.609
+     ]
+    },
+    {
+     "nombre": "44ª Carrera Popular María Auxiliadora-memorial Kiko Pastor",
+     "fecha": "2026-05-10",
+     "poblacion": null,
+     "provincia": "Córdoba",
+     "distancias_km": [
+      9.0
+     ]
+    },
+    {
+     "nombre": "6ª San Isidro Running de Posadas",
+     "fecha": "2026-05-17",
+     "poblacion": "Posadas",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      8.0
+     ]
+    },
+    {
+     "nombre": "11ª Carrera Popular Villa de Pedro Abad",
+     "fecha": "2026-05-22",
+     "poblacion": "Pedro Abad",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      5.0
+     ]
+    },
+    {
+     "nombre": "23ª Carrera Nocturna Trotacalles",
+     "fecha": "2026-06-06",
+     "poblacion": "Córdoba",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      10.0
+     ]
+    },
+    {
+     "nombre": "12ª Carrera Nocturna Ciudad de Montoro",
+     "fecha": "2026-06-13",
+     "poblacion": "Montoro",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      10.0
+     ]
+    },
+    {
+     "nombre": "14ª Carrera Popular Go Fit Córdoba Memorial Carlos Gallardo",
+     "fecha": "2026-06-14",
+     "poblacion": "Córdoba",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      10.0
+     ]
+    },
+    {
+     "nombre": "19ª Carrera Popular Urbana Villa del Río",
+     "fecha": "2026-06-20",
+     "poblacion": "Villa del Río",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      6.0
+     ]
+    },
+    {
+     "nombre": "17ª Nocturna de Montalbán Memorial Antonio Segovia Parra",
+     "fecha": "2026-06-27",
+     "poblacion": "Montalbán de Córdoba",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      5.0
+     ]
+    },
+    {
+     "nombre": "6ª Carrera Nocturna de Algallarín",
+     "fecha": "2026-07-04",
+     "poblacion": "Adamuz",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      8.0
+     ]
+    },
+    {
+     "nombre": "9ª Pozoblanco Corre de Noche",
+     "fecha": "2026-07-10",
+     "poblacion": "Pozoblanco",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      5.0
+     ]
+    },
+    {
+     "nombre": "Carrera Popular Encinas Reales 2026",
+     "fecha": "2026-07-11",
+     "poblacion": "Encinas Reales",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      8.0
+     ]
+    },
+    {
+     "nombre": "13ª Carrera Popular Antonio Romero el Viso",
+     "fecha": "2026-07-17",
+     "poblacion": "El Viso",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      6.0
+     ]
+    },
+    {
+     "nombre": "37ª Carrera Popular Villa de Belalcázar",
+     "fecha": "2026-08-01",
+     "poblacion": "Belalcázar",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      5.0
+     ]
+    },
+    {
+     "nombre": "48ª Carrera Popular Ciudad de Hinojosa",
+     "fecha": "2026-08-08",
+     "poblacion": "Hinojosa del Duque",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      7.0
+     ]
+    },
+    {
+     "nombre": "Carrera Popular Solidaria Rubén Díaz Valiente de Pedroche",
+     "fecha": "2026-08-14",
+     "poblacion": "Pedroche",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      5.0
+     ]
+    },
+    {
+     "nombre": "24ª Carrera Popular Villa de Adamuz",
+     "fecha": "2026-08-22",
+     "poblacion": "Adamuz",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      5.0
+     ]
+    },
+    {
+     "nombre": "14ª Carrera Nocturna Kilómetros de Historia por Monturque Memorial Raúl A. Llamas López",
+     "fecha": "2026-08-22",
+     "poblacion": "Monturque",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      6.0
+     ]
+    },
+    {
+     "nombre": "11ª Carrera Popular Arquitectura del Sol de Bujalance",
+     "fecha": "2026-08-29",
+     "poblacion": "Bujalance",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      5.0
+     ]
+    },
+    {
+     "nombre": "9ª Carrera Nocturna la Vendimia de Moriles",
+     "fecha": "2026-09-05",
+     "poblacion": "Moriles",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      7.0
+     ]
+    },
+    {
+     "nombre": "23ª Carrera María Auxiliadora de Montilla",
+     "fecha": "2026-09-12",
+     "poblacion": "Montilla",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      10.0
+     ]
+    },
+    {
+     "nombre": "5ª Subida a la Torre de el Carpio",
+     "fecha": "2026-09-12",
+     "poblacion": "El Carpio",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      8.0
+     ]
+    },
+    {
+     "nombre": "14ª Carrera Popular de la Alameda",
+     "fecha": "2026-09-20",
+     "poblacion": null,
+     "provincia": "Córdoba",
+     "distancias_km": [
+      9.0
+     ]
+    },
+    {
+     "nombre": "41ª Carrera Nocturna la Fuensanta",
+     "fecha": "2026-09-26",
+     "poblacion": "Córdoba",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      5.0
+     ]
+    },
+    {
+     "nombre": "40ª Media Maratón Córdoba-almodóvar",
+     "fecha": "2026-09-27",
+     "poblacion": "Córdoba",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      21.097
+     ]
+    },
+    {
+     "nombre": "21ª Carrera de la Mujer por la Igualdad",
+     "fecha": "2026-10-03",
+     "poblacion": "Córdoba",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      6.0
+     ]
+    },
+    {
+     "nombre": "21ª Ruta del Aceite de la Victoria",
+     "fecha": "2026-10-04",
+     "poblacion": "La Victoria",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      10.0
+     ]
+    },
+    {
+     "nombre": "31ª Memorial Joaquín Sánchez la Carlota",
+     "fecha": "2026-10-11",
+     "poblacion": "La Carlota",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      10.0
+     ]
+    },
+    {
+     "nombre": "21ª Legua Villa de Fernán Núñez",
+     "fecha": "2026-10-12",
+     "poblacion": "Fernán-Núñez",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      5.0
+     ]
+    },
+    {
+     "nombre": "27ª Carrera Popular Ruta de la Miel de Hornachuelos",
+     "fecha": "2026-10-18",
+     "poblacion": "Hornachuelos",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      16.5
+     ]
+    },
+    {
+     "nombre": "14ª Carrera Nocturna Running Alcolea",
+     "fecha": "2026-10-24",
+     "poblacion": "Córdoba",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      5.0
+     ]
+    },
+    {
+     "nombre": "27ª Carrera Popular Peñarroya-pueblonuevo y 16º Memorial Juan Gabriel García Guisado",
+     "fecha": "2026-10-25",
+     "poblacion": "Peñarroya-Pueblonuevo",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      10.0
+     ]
+    },
+    {
+     "nombre": "29ª Carrera Popular Ciudad de Aguilar",
+     "fecha": "2026-10-25",
+     "poblacion": "Aguilar de la Frontera",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      10.0
+     ]
+    },
+    {
+     "nombre": "40ª Subida Pedestre Al Santuario Virgen de la Sierra",
+     "fecha": "2026-11-01",
+     "poblacion": "Cabra",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      10.0
+     ]
+    },
+    {
+     "nombre": "3º Cross Mellaria Fuente Obejuna",
+     "fecha": "2026-11-08",
+     "poblacion": "Fuente Obejuna",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      5.0
+     ]
+    },
+    {
+     "nombre": "2ª Carrera Popular 10K Castro del Río Villa Cervantina",
+     "fecha": "2026-11-09",
+     "poblacion": "Castro del Río",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      10.0
+     ]
+    },
+    {
+     "nombre": "17ª Carrera Popular de Torrecampo",
+     "fecha": "2026-11-14",
+     "poblacion": "Torrecampo",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      4.0
+     ]
+    },
+    {
+     "nombre": "10º Lechón Cross de Cardeña",
+     "fecha": "2026-11-15",
+     "poblacion": "Cardeña",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      11.0
+     ]
+    },
+    {
+     "nombre": "Sp Running Series Aje Córdoba",
+     "fecha": "2026-11-15",
+     "poblacion": "Córdoba",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      10.0
+     ]
+    },
+    {
+     "nombre": "35ª Cañada Real Soriana",
+     "fecha": "2026-11-22",
+     "poblacion": null,
+     "provincia": "Córdoba",
+     "distancias_km": [
+      11.0
+     ]
+    },
+    {
+     "nombre": "14ª Carrera el Kilo de Benamejí",
+     "fecha": "2026-11-28",
+     "poblacion": "Benamejí",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      7.0
+     ]
+    },
+    {
+     "nombre": "42ª Carrera Popular Ciudad de Palma del Río",
+     "fecha": "2026-12-06",
+     "poblacion": "Palma del Río",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      10.0
+     ]
+    },
+    {
+     "nombre": "16ª Carrera Popular Rute en Navidad",
+     "fecha": "2026-12-07",
+     "poblacion": "Rute",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      5.5
+     ]
+    },
+    {
+     "nombre": "16º Cross el Hecho de Guadalcázar",
+     "fecha": "2026-12-12",
+     "poblacion": "Guadalcázar",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      6.0
+     ]
+    },
+    {
+     "nombre": "42ª San Silvestre Cordobesa",
+     "fecha": "2026-12-31",
+     "poblacion": "Córdoba",
+     "provincia": "Córdoba",
+     "distancias_km": [
+      10.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "huelva-populares",
+   "nombre": "Circuito de Carreras Populares de Huelva",
+   "organiza": "Diputación de Huelva",
+   "provincia": "Huelva",
+   "url": "https://www.diphuelva.es/deportes/contenidos/Circuitos-Carreras-Atleticas-2026/",
+   "temporada": 2026,
+   "comprobado": "2026-12-18",
+   "pruebas": [
+    {
+     "nombre": "Carrera Nocturna San Antonio Abad",
+     "fecha": "2026-01-17",
+     "poblacion": "Trigueros",
+     "provincia": "Huelva"
+    },
+    {
+     "nombre": "Cross Ciudad de Lepe Memorial Rubén María Gatón Camacho",
+     "fecha": "2026-02-28",
+     "poblacion": "Lepe",
+     "provincia": "Huelva"
+    },
+    {
+     "nombre": "Carrera Berries Lucena del Puerto",
+     "fecha": "2026-03-28",
+     "poblacion": "Lucena del Puerto",
+     "provincia": "Huelva"
+    },
+    {
+     "nombre": "Cross Urbano Puebla de Guzmán",
+     "fecha": "2026-04-11",
+     "poblacion": "Puebla de Guzmán",
+     "provincia": "Huelva"
+    },
+    {
+     "nombre": "Cross San Juan Bautista",
+     "fecha": "2026-04-19",
+     "poblacion": "San Juan del Puerto",
+     "provincia": "Huelva"
+    },
+    {
+     "nombre": "Cross del Agua",
+     "fecha": "2026-05-31",
+     "poblacion": "Galaroza",
+     "provincia": "Huelva"
+    },
+    {
+     "nombre": "10K Huelva Puerto del Descubrimiento",
+     "fecha": "2026-06-06",
+     "poblacion": "Huelva",
+     "provincia": "Huelva"
+    },
+    {
+     "nombre": "Carrera Popular San Walabonso",
+     "fecha": "2026-06-12",
+     "poblacion": "Niebla",
+     "provincia": "Huelva"
+    },
+    {
+     "nombre": "Milla Urbana Ciudad de Punta Umbría",
+     "fecha": "2026-08-09",
+     "poblacion": "Punta Umbría",
+     "provincia": "Huelva"
+    },
+    {
+     "nombre": "Carrera Popular Beas",
+     "fecha": "2026-07-24",
+     "poblacion": "Beas",
+     "provincia": "Huelva"
+    },
+    {
+     "nombre": "Carrera Popular Rociana del Condado",
+     "fecha": "2026-08-22",
+     "poblacion": "Rociana del Condado",
+     "provincia": "Huelva"
+    },
+    {
+     "nombre": "Carrera Nocturna Ciudad del Vino",
+     "fecha": "2026-09-05",
+     "poblacion": "Bollullos Par del Condado",
+     "provincia": "Huelva"
+    },
+    {
+     "nombre": "Carrera Popular Villa de Escacena",
+     "fecha": "2026-10-04",
+     "poblacion": "Escacena del Campo",
+     "provincia": "Huelva"
+    },
+    {
+     "nombre": "Carrera Popular Memorial Manolo Márquez",
+     "fecha": "2026-11-15",
+     "poblacion": "Bonares",
+     "provincia": "Huelva"
+    },
+    {
+     "nombre": "Carrera Fin de Año de Moguer",
+     "fecha": "2026-12-19",
+     "poblacion": "Moguer",
+     "provincia": "Huelva"
+    },
+    {
+     "nombre": "Carrera Popular Villanueva de los Castillejos",
+     "fecha": "2027-01-03",
+     "poblacion": "Villanueva de los Castillejos",
+     "provincia": "Huelva"
+    }
+   ]
+  },
+  {
+   "id": "huelva-cross",
+   "nombre": "Circuito de Campo a Través de Huelva",
+   "organiza": "Diputación de Huelva",
+   "provincia": "Huelva",
+   "url": "https://www.diphuelva.es/deportes/contenidos/Circuitos-Carreras-Atleticas-2026/",
+   "temporada": 2026,
+   "comprobado": "2026-12-18",
+   "pruebas": [
+    {
+     "nombre": "Cross Pinares de Isla Cristina",
+     "fecha": "2026-01-18",
+     "poblacion": "Isla Cristina",
+     "provincia": "Huelva",
+     "modalidad": "cross"
+    },
+    {
+     "nombre": "Cross Manuel Pulido",
+     "fecha": "2026-02-01",
+     "poblacion": "Huelva",
+     "provincia": "Huelva",
+     "modalidad": "cross"
+    },
+    {
+     "nombre": "Cross El Corchito",
+     "fecha": "2026-02-15",
+     "poblacion": "Bonares",
+     "provincia": "Huelva",
+     "modalidad": "cross"
+    },
+    {
+     "nombre": "Cross Paraje Pallares",
+     "fecha": "2026-03-14",
+     "poblacion": "Beas",
+     "provincia": "Huelva",
+     "modalidad": "cross"
+    },
+    {
+     "nombre": "Cross Pantano San Walabonso",
+     "fecha": "2026-03-21",
+     "poblacion": "Niebla",
+     "provincia": "Huelva",
+     "modalidad": "cross"
+    }
+   ]
+  },
+  {
+   "id": "jaen-gran-premio",
+   "nombre": "Gran Premio de Carreras Populares Jaén, paraíso interior",
+   "organiza": "Diputación de Jaén",
+   "provincia": "Jaén",
+   "url": "https://www.dipujaen.es",
+   "fuente_url": "https://www.dipujaen.es/export/sites/default/galerias/galeriaDescargas/diputacion/dipujaen/cultura-deportes/deportes/carreras-populares/CarrerasPopulares2026-diptico.pdf",
+   "temporada": 2026,
+   "comprobado": "2026-12-18",
+   "pruebas": [
+    {
+     "nombre": "XXXVII Carrera Urbana de San José",
+     "fecha": "2026-03-08",
+     "poblacion": "Mancha Real",
+     "provincia": "Jaén",
+     "distancias_km": [
+      5.9
+     ]
+    },
+    {
+     "nombre": "XXXVIII Milla Urbana de Torres",
+     "fecha": "2026-03-14",
+     "poblacion": "Torres",
+     "provincia": "Jaén",
+     "distancias_km": [
+      5.6
+     ]
+    },
+    {
+     "nombre": "XXVI Carrera Urbana de Arjona",
+     "fecha": "2026-03-21",
+     "poblacion": "Arjona",
+     "provincia": "Jaén",
+     "distancias_km": [
+      6.1
+     ]
+    },
+    {
+     "nombre": "XLI Cross Urbano Virgen de la Cabeza",
+     "fecha": "2026-03-28",
+     "poblacion": "Andújar",
+     "provincia": "Jaén",
+     "distancias_km": [
+      5.7
+     ]
+    },
+    {
+     "nombre": "XXVII Carrera Urbana Villa de Beas",
+     "fecha": "2026-04-12",
+     "poblacion": "Beas de Segura",
+     "provincia": "Jaén",
+     "distancias_km": [
+      5.3
+     ]
+    },
+    {
+     "nombre": "XVII Carrera Popular Villa de Vilches",
+     "fecha": "2026-04-18",
+     "poblacion": "Vilches",
+     "provincia": "Jaén",
+     "distancias_km": [
+      5.5
+     ]
+    },
+    {
+     "nombre": "XXII Legua Manuel Pancorbo",
+     "fecha": "2026-04-26",
+     "poblacion": "Torredelcampo",
+     "provincia": "Jaén",
+     "distancias_km": [
+      5.572
+     ]
+    },
+    {
+     "nombre": "XXIV Carrera Urbana Villa de Ibros",
+     "fecha": "2026-05-01",
+     "poblacion": "Ibros",
+     "provincia": "Jaén",
+     "distancias_km": [
+      5.2
+     ]
+    },
+    {
+     "nombre": "XXVIII Carrera Popular de San Isidro",
+     "fecha": "2026-05-09",
+     "poblacion": "Jabalquinto",
+     "provincia": "Jaén",
+     "distancias_km": [
+      5.45
+     ]
+    },
+    {
+     "nombre": "XVIII Carrera Popular Ciudad de Jódar",
+     "fecha": "2026-05-17",
+     "poblacion": "Jódar",
+     "provincia": "Jaén",
+     "distancias_km": [
+      7.0
+     ]
+    },
+    {
+     "nombre": "XV Carrera de Fondo Ciudad de Baeza y XXXIV Cross Andrés de Vandelvira",
+     "fecha": "2026-05-24",
+     "poblacion": "Baeza",
+     "provincia": "Jaén"
+    },
+    {
+     "nombre": "XXXI Carrera Urbana Ciudad de Mengíbar",
+     "fecha": "2026-06-06",
+     "poblacion": "Mengíbar",
+     "provincia": "Jaén",
+     "distancias_km": [
+      5.0
+     ]
+    },
+    {
+     "nombre": "XX Carrera Popular Nocturna de la Luna Llena",
+     "fecha": "2026-06-13",
+     "poblacion": "Marmolejo",
+     "provincia": "Jaén",
+     "distancias_km": [
+      5.0
+     ]
+    },
+    {
+     "nombre": "XXV Cross Santo Domingo de Silos",
+     "fecha": "2026-06-21",
+     "poblacion": "Alcalá la Real",
+     "provincia": "Jaén",
+     "distancias_km": [
+      8.2
+     ]
+    },
+    {
+     "nombre": "XXI Carrera Popular Ruta de los Íberos",
+     "fecha": "2026-07-04",
+     "poblacion": "Huelma",
+     "provincia": "Jaén",
+     "distancias_km": [
+      6.5
+     ]
+    },
+    {
+     "nombre": "XXI Carrera Popular Noche Mágica de Santiago",
+     "fecha": "2026-07-11",
+     "poblacion": "Santiago de Calatrava",
+     "provincia": "Jaén",
+     "distancias_km": [
+      5.0
+     ]
+    },
+    {
+     "nombre": "XIV Carrera Popular de Santiago",
+     "fecha": "2026-07-18",
+     "poblacion": "Villargordo",
+     "provincia": "Jaén",
+     "distancias_km": [
+      6.2
+     ]
+    },
+    {
+     "nombre": "XXII Carrera Urbana Sierra Mágina Villa de Bedmar",
+     "fecha": "2026-08-02",
+     "poblacion": "Bedmar y Garcíez",
+     "provincia": "Jaén",
+     "distancias_km": [
+      5.0
+     ]
+    },
+    {
+     "nombre": "XXIII Carrera Popular San Bartolomé",
+     "fecha": "2026-08-08",
+     "poblacion": "Martos",
+     "provincia": "Jaén",
+     "distancias_km": [
+      5.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "almeria-populares",
+   "nombre": "Circuito de Carreras Populares de Almería",
+   "organiza": "Diputación de Almería",
+   "provincia": "Almería",
+   "url": "https://carreraspopularesalmeria.com/",
+   "temporada": 2026,
+   "comprobado": "2026-12-18",
+   "pruebas": [
+    {
+     "nombre": "Carrera Popular de Enix",
+     "fecha": "2026-03-21",
+     "poblacion": "Enix",
+     "provincia": "Almería",
+     "distancias_km": [
+      8.0,
+      3.7
+     ]
+    },
+    {
+     "nombre": "Carrera Popular de Benahadux",
+     "fecha": "2026-03-28",
+     "poblacion": "Benahadux",
+     "provincia": "Almería",
+     "distancias_km": [
+      7.2
+     ]
+    },
+    {
+     "nombre": "Carrera Popular de Bédar",
+     "fecha": "2026-04-25",
+     "poblacion": "Bédar",
+     "provincia": "Almería",
+     "distancias_km": [
+      9.61
+     ]
+    },
+    {
+     "nombre": "Carrera Popular de Abla",
+     "fecha": "2026-05-02",
+     "poblacion": "Abla",
+     "provincia": "Almería",
+     "distancias_km": [
+      6.8
+     ]
+    },
+    {
+     "nombre": "Carrera Popular de Zurgena",
+     "fecha": "2026-05-16",
+     "poblacion": "Zurgena",
+     "provincia": "Almería",
+     "distancias_km": [
+      8.0
+     ]
+    },
+    {
+     "nombre": "Carrera Popular de Olula del Río",
+     "fecha": "2026-05-23",
+     "poblacion": "Olula del Río",
+     "provincia": "Almería",
+     "distancias_km": [
+      8.9
+     ]
+    },
+    {
+     "nombre": "Carrera Popular de Sorbas",
+     "fecha": "2026-06-06",
+     "poblacion": "Sorbas",
+     "provincia": "Almería",
+     "distancias_km": [
+      8.99
+     ]
+    },
+    {
+     "nombre": "Carrera Popular de María",
+     "fecha": "2026-06-13",
+     "poblacion": "María",
+     "provincia": "Almería",
+     "distancias_km": [
+      10.74,
+      5.37
+     ]
+    },
+    {
+     "nombre": "Carrera Popular de Laujar de Andarax",
+     "fecha": "2026-06-20",
+     "poblacion": "Laujar de Andarax",
+     "provincia": "Almería",
+     "distancias_km": [
+      9.91,
+      5.0
+     ]
+    },
+    {
+     "nombre": "Carrera Popular de Cuevas del Almanzora",
+     "fecha": "2026-07-18",
+     "poblacion": "Cuevas del Almanzora",
+     "provincia": "Almería",
+     "distancias_km": [
+      7.68,
+      3.84
+     ]
+    },
+    {
+     "nombre": "Carrera Popular de Garrucha",
+     "fecha": "2026-08-01",
+     "poblacion": "Garrucha",
+     "provincia": "Almería",
+     "distancias_km": [
+      7.25,
+      3.62
+     ]
+    },
+    {
+     "nombre": "Carrera Popular de Tíjola",
+     "fecha": "2026-08-29",
+     "poblacion": "Tíjola",
+     "provincia": "Almería",
+     "distancias_km": [
+      8.8,
+      4.4
+     ]
+    },
+    {
+     "nombre": "Carrera Popular de Macael",
+     "fecha": "2026-09-05",
+     "poblacion": "Macael",
+     "provincia": "Almería",
+     "distancias_km": [
+      7.5
+     ]
+    },
+    {
+     "nombre": "Carrera Popular de Mojácar",
+     "fecha": "2026-09-20",
+     "poblacion": "Mojácar",
+     "provincia": "Almería",
+     "distancias_km": [
+      8.0
+     ]
+    },
+    {
+     "nombre": "Carrera Popular de Antas",
+     "fecha": "2026-10-03",
+     "poblacion": "Antas",
+     "provincia": "Almería",
+     "distancias_km": [
+      8.86
+     ]
+    },
+    {
+     "nombre": "Carrera Popular de Balanegra",
+     "fecha": "2026-10-10",
+     "poblacion": "Balanegra",
+     "provincia": "Almería",
+     "distancias_km": [
+      8.13,
+      5.42
+     ]
+    },
+    {
+     "nombre": "Carrera Popular de Pulpí",
+     "fecha": "2026-10-24",
+     "poblacion": "Pulpí",
+     "provincia": "Almería",
+     "distancias_km": [
+      7.17
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sevilla10",
+   "nombre": "Circuito #Sevilla10",
+   "organiza": "Instituto Municipal de Deportes de Sevilla",
+   "provincia": "Sevilla",
+   "url": "https://imd.sevilla.org/programas-deportivos/circuito-carreras-sevilla10",
+   "temporada": 2026,
+   "comprobado": "2026-12-18",
+   "pruebas": [
+    {
+     "nombre": "Carrera Triana - Los Remedios",
+     "fecha": "2026-03-15",
+     "poblacion": "Sevilla",
+     "provincia": "Sevilla",
+     "distancias_km": [
+      10,
+      5
+     ],
+     "modalidad": "asfalto"
+    },
+    {
+     "nombre": "Carrera Cerro - Amate",
+     "fecha": "2026-04-12",
+     "poblacion": "Sevilla",
+     "provincia": "Sevilla",
+     "distancias_km": [
+      10,
+      5
+     ],
+     "modalidad": "asfalto"
+    },
+    {
+     "nombre": "Carrera Parque de María Luisa",
+     "fecha": "2026-05-10",
+     "poblacion": "Sevilla",
+     "provincia": "Sevilla",
+     "distancias_km": [
+      10,
+      5
+     ],
+     "modalidad": "asfalto"
+    },
+    {
+     "nombre": "Carrera Nervión San Pablo",
+     "fecha": "2026-10-04",
+     "poblacion": "Sevilla",
+     "provincia": "Sevilla",
+     "distancias_km": [
+      10,
+      5
+     ],
+     "modalidad": "asfalto"
+    },
+    {
+     "nombre": "Carrera Casco Antiguo",
+     "fecha": "2026-10-18",
+     "poblacion": "Sevilla",
+     "provincia": "Sevilla",
+     "distancias_km": [
+      10,
+      5
+     ],
+     "modalidad": "asfalto"
+    }
+   ]
+  },
+  {
+   "id": "sevilla-cross",
+   "nombre": "Circuito de Campo a Través de Sevilla",
+   "organiza": "Diputación de Sevilla",
+   "provincia": "Sevilla",
+   "url": "https://www.dipusevilla.es/temas/deportes/circuitos-deportivos-provinciales/campo-a-traves/",
+   "temporada": 2027,
+   "comprobado": "2026-12-18",
+   "pruebas": [
+    {
+     "nombre": "Circuito Provincial de Campo a Través · Dos Hermanas",
+     "fecha": "2026-11-28",
+     "poblacion": "Dos Hermanas",
+     "provincia": "Sevilla",
+     "modalidad": "cross"
+    },
+    {
+     "nombre": "Circuito Provincial de Campo a Través · Las Cabezas de San Juan",
+     "fecha": "2026-12-12",
+     "poblacion": "Las Cabezas de San Juan",
+     "provincia": "Sevilla",
+     "modalidad": "cross"
+    },
+    {
+     "nombre": "Circuito Provincial de Campo a Través · El Cuervo de Sevilla",
+     "fecha": "2026-12-27",
+     "poblacion": "El Cuervo de Sevilla",
+     "provincia": "Sevilla",
+     "modalidad": "cross"
+    },
+    {
+     "nombre": "Circuito Provincial de Campo a Través · Alcalá de Guadaíra",
+     "fecha": "2027-01-16",
+     "poblacion": "Alcalá de Guadaíra",
+     "provincia": "Sevilla",
+     "modalidad": "cross"
+    }
+   ]
+  },
+  {
+   "id": "copa-andalucia-cxm",
+   "nombre": "Copa de Andalucía de Carreras por Montaña",
+   "organiza": "FADMES",
+   "provincia": null,
+   "pruebas": [
+    {
+     "nombre": "CxM los Molinos del Ciudadeja",
+     "fecha": "2027-01-24",
+     "poblacion": "Las Navas de la Concepción",
+     "provincia": "Sevilla",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "Xtreme - Sierra Sur 2027",
+     "fecha": "2027-02-27",
+     "poblacion": "Alcalá la Real",
+     "provincia": "Jaén",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "100 Millas Sierras del Bandolero Bandolerita",
+     "fecha": "2027-03-06",
+     "poblacion": "Prado del Rey",
+     "provincia": "Cádiz",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "CV Purchena",
+     "fecha": "2027-04-11",
+     "poblacion": "Purchena",
+     "provincia": "Almería",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "V CXM Sierras de Baena",
+     "fecha": "2027-04-18",
+     "poblacion": "Baena",
+     "provincia": "Córdoba",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "XII CV Sierra Durcal",
+     "fecha": "2027-05-08",
+     "poblacion": "Dúrcal",
+     "provincia": "Granada",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "IV Maimon Trail",
+     "fecha": "2027-05-16",
+     "poblacion": "Vélez-Blanco",
+     "provincia": "Almería",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "Ultra Bosques del Sur 2027",
+     "fecha": "2027-05-29",
+     "poblacion": "Cazorla",
+     "provincia": "Jaén",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "XII Chamizo Trail",
+     "fecha": "2027-10-16",
+     "poblacion": "Villanueva del Rosario",
+     "provincia": "Málaga",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "CxM Sierra Cazorla Trails",
+     "fecha": "2027-10-23",
+     "poblacion": "Quesada",
+     "provincia": "Jaén",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "CV Aznaitín",
+     "fecha": "2027-10-30",
+     "poblacion": "Albanchez de Mágina",
+     "provincia": "Jaén",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "XII CxM Mamut de Padul",
+     "fecha": "2027-11-07",
+     "poblacion": "Padul",
+     "provincia": "Granada",
+     "modalidad": "montaña"
+    }
+   ],
+   "url": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027-V2.pdf",
+   "temporada": 2027,
+   "comprobado": "2026-12-18"
+  },
+  {
+   "id": "campeonato-andalucia-cxm",
+   "nombre": "Campeonato de Andalucía de Carreras por Montaña",
+   "organiza": "FADMES",
+   "provincia": null,
+   "pruebas": [
+    {
+     "nombre": "16 Edición Snow Running Sierra Nevada",
+     "fecha": "2027-02-06",
+     "poblacion": "Monachil",
+     "provincia": "Granada",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "Jimera Tres Trails 2027",
+     "fecha": "2027-02-20",
+     "poblacion": "Jimera de Líbar",
+     "provincia": "Málaga",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "CxM Sierra Abuela",
+     "fecha": "2027-03-06",
+     "poblacion": "Villanueva de los Castillejos",
+     "provincia": "Huelva",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "XX CxM Sierra Elvira",
+     "fecha": "2027-03-20",
+     "poblacion": "Atarfe",
+     "provincia": "Granada",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "VI CxM Trabuco Trail",
+     "fecha": "2027-05-01",
+     "poblacion": "Villanueva del Trabuco",
+     "provincia": "Málaga",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "Ultra Bosques del Sur 2027",
+     "fecha": "2027-05-29",
+     "poblacion": "Cazorla",
+     "provincia": "Jaén",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "Santiago-Pontones Trail Weekend",
+     "fecha": "2027-09-18",
+     "poblacion": "Santiago-Pontones",
+     "provincia": "Jaén",
+     "distancias_km": [
+      49.0,
+      75.0
+     ],
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "VI Califa Mountain Festival",
+     "fecha": "2027-10-01",
+     "poblacion": "Córdoba",
+     "provincia": "Córdoba",
+     "modalidad": "montaña"
+    }
+   ],
+   "url": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027-V2.pdf",
+   "temporada": 2027,
+   "comprobado": "2026-12-18"
+  },
+  {
+   "id": "copa-cxm-malaga",
+   "nombre": "Copa Provincial de Carreras por Montaña de Málaga",
+   "organiza": "FADMES",
+   "provincia": "Málaga",
+   "pruebas": [
+    {
+     "nombre": "V CxM el Burgo Turon Trail",
+     "fecha": "2027-02-21",
+     "poblacion": "El Burgo",
+     "provincia": "Málaga",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "X Trail XII Pilares",
+     "fecha": "2027-03-13",
+     "poblacion": "Montecorto",
+     "provincia": "Málaga",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "III Alfarnatrail",
+     "fecha": "2027-04-03",
+     "poblacion": "Alfarnate",
+     "provincia": "Málaga",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "CxM Tolox - Corazón de la Sierra de las Nieves",
+     "fecha": "2027-04-25",
+     "poblacion": "Tolox",
+     "provincia": "Málaga",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "VI CxM Trabuco Trail",
+     "fecha": "2027-05-01",
+     "poblacion": "Villanueva del Trabuco",
+     "provincia": "Málaga",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "III CxM Almargen Memorial Mercedes Guerrero Fontalba",
+     "fecha": "2027-09-11",
+     "poblacion": "Almargen",
+     "provincia": "Málaga",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "CxM Alcaparain Trail",
+     "fecha": "2027-10-10",
+     "poblacion": "Carratraca",
+     "provincia": "Málaga",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "VI Becerro Trail",
+     "fecha": "2027-10-24",
+     "poblacion": "Cuevas del Becerro",
+     "provincia": "Málaga",
+     "modalidad": "montaña"
+    }
+   ],
+   "url": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027-V2.pdf",
+   "temporada": 2027,
+   "comprobado": "2026-12-18"
+  },
+  {
+   "id": "copa-cxm-huelva",
+   "nombre": "Copa Provincial de Carreras por Montaña de Huelva",
+   "organiza": "FADMES",
+   "provincia": "Huelva",
+   "pruebas": [
+    {
+     "nombre": "La Sonrisa de Rafa Vertikal",
+     "fecha": "2027-01-16",
+     "poblacion": "Berrocal",
+     "provincia": "Huelva",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "XIII CxM La Sonrisa de RAFA",
+     "fecha": "2027-01-23",
+     "poblacion": "Berrocal",
+     "provincia": "Huelva",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "X CxM Minera la Zarza-perrunal 2027",
+     "fecha": "2027-04-03",
+     "poblacion": "La Zarza-Perrunal",
+     "provincia": "Huelva",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "V Sierra de Aracena Trail",
+     "fecha": "2027-04-17",
+     "poblacion": "Aracena",
+     "provincia": "Huelva",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "XIII CXM Ciudad de Valverde",
+     "fecha": "2027-10-02",
+     "poblacion": "Valverde del Camino",
+     "provincia": "Huelva",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "IV CxM Embalse de Beas",
+     "fecha": "2027-11-20",
+     "poblacion": "Beas",
+     "provincia": "Huelva",
+     "modalidad": "montaña"
+    }
+   ],
+   "url": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027-V2.pdf",
+   "temporada": 2027,
+   "comprobado": "2026-12-18"
+  },
+  {
+   "id": "liga-cxm-huelva",
+   "nombre": "Liga Provincial de Carreras por Montaña de Huelva",
+   "organiza": "FADMES",
+   "provincia": "Huelva",
+   "pruebas": [
+    {
+     "nombre": "XI CXM El Morante",
+     "fecha": "2027-03-14",
+     "poblacion": "Calañas",
+     "provincia": "Huelva",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "VIII Carrera por Montaña Cumbres Cruceñas",
+     "fecha": "2027-04-18",
+     "poblacion": "Villanueva de las Cruces",
+     "provincia": "Huelva",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "XI CxM Snell el Campillo Un Reto Compartido",
+     "fecha": "2027-10-24",
+     "poblacion": "El Campillo",
+     "provincia": "Huelva",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "III Desafio del Odiel",
+     "fecha": "2027-11-07",
+     "poblacion": "Aljaraque",
+     "provincia": "Huelva",
+     "modalidad": "montaña"
+    }
+   ],
+   "url": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027-V2.pdf",
+   "temporada": 2027,
+   "comprobado": "2026-12-18"
+  },
+  {
+   "id": "liga-verano-cxm-huelva",
+   "nombre": "Liga de Verano de Carreras por Montaña de Huelva",
+   "organiza": "FADMES",
+   "provincia": "Huelva",
+   "pruebas": [
+    {
+     "nombre": "IV Trail Puntademo",
+     "fecha": "2027-05-08",
+     "poblacion": "Punta Umbría",
+     "provincia": "Huelva",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "X CxM la Divisa",
+     "fecha": "2027-06-05",
+     "poblacion": "Puebla de Guzmán",
+     "provincia": "Huelva",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "Milla Vertical Castillo San Marcos y CxM del Guadiana",
+     "fecha": "2027-07-02",
+     "poblacion": "Sanlúcar de Guadiana",
+     "provincia": "Huelva",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "CxM Marismas de Corrales",
+     "fecha": "2027-09-04",
+     "poblacion": "Aljaraque",
+     "provincia": "Huelva",
+     "modalidad": "montaña"
+    }
+   ],
+   "url": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027-V2.pdf",
+   "temporada": 2027,
+   "comprobado": "2026-12-18"
+  },
+  {
+   "id": "copa-cxm-sevilla",
+   "nombre": "Copa Provincial de Carreras por Montaña de Sevilla",
+   "organiza": "FADMES",
+   "provincia": "Sevilla",
+   "pruebas": [
+    {
+     "nombre": "CxM los Molinos del Ciudadeja",
+     "fecha": "2027-01-24",
+     "poblacion": "Las Navas de la Concepción",
+     "provincia": "Sevilla",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "Corbonestrail",
+     "fecha": "2027-02-14",
+     "poblacion": "La Puebla de Cazalla",
+     "provincia": "Sevilla",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "X CxM Subida a la Lima",
+     "fecha": "2027-03-14",
+     "poblacion": "El Pedroso",
+     "provincia": "Sevilla",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "Trail El Calvario del Dragón",
+     "fecha": "2027-04-04",
+     "poblacion": "Osuna",
+     "provincia": "Sevilla",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "IV CxM Trail Irippo",
+     "fecha": "2027-04-25",
+     "poblacion": "Alcalá de Guadaíra",
+     "provincia": "Sevilla",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "CxM Ruta del agua",
+     "fecha": "2027-06-13",
+     "poblacion": "Guillena",
+     "provincia": "Sevilla",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "Night Trail Party la Mocha",
+     "fecha": "2027-07-17",
+     "poblacion": "El Cuervo de Sevilla",
+     "provincia": "Sevilla",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "XVIII Trail Turdetania",
+     "fecha": "2027-10-17",
+     "poblacion": "Castilblanco de los Arroyos",
+     "provincia": "Sevilla",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "V CxM El Ronquillo",
+     "fecha": "2027-10-31",
+     "poblacion": "El Ronquillo",
+     "provincia": "Sevilla",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "VIII Carrera La Huella de Alex",
+     "fecha": "2027-11-14",
+     "poblacion": "Cantillana",
+     "provincia": "Sevilla",
+     "modalidad": "montaña"
+    }
+   ],
+   "url": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027-V2.pdf",
+   "temporada": 2027,
+   "comprobado": "2026-12-18"
+  },
+  {
+   "id": "copa-cxm-cadiz",
+   "nombre": "Copa Provincial de Carreras por Montaña de Cádiz",
+   "organiza": "FADMES",
+   "provincia": "Cádiz",
+   "pruebas": [
+    {
+     "nombre": "Viboras Trail Algodonales",
+     "fecha": "2027-02-06",
+     "poblacion": "Algodonales",
+     "provincia": "Cádiz",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "XIV Edición CXM Sierra de Ubrique",
+     "fecha": "2027-03-13",
+     "poblacion": "Ubrique",
+     "provincia": "Cádiz",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "II CxM Algeciras Capitán Trail",
+     "fecha": "2027-05-02",
+     "poblacion": "Algeciras",
+     "provincia": "Cádiz",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "Alfajor Trail",
+     "fecha": "2027-07-03",
+     "poblacion": "Medina Sidonia",
+     "provincia": "Cádiz",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "IX CxM Venado Trail de Algar",
+     "fecha": "2027-09-26",
+     "poblacion": "Algar",
+     "provincia": "Cádiz",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "XI CxM Trail Pozo de los Moros",
+     "fecha": "2027-10-03",
+     "poblacion": "Bornos",
+     "provincia": "Cádiz",
+     "modalidad": "montaña"
+    }
+   ],
+   "url": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027-V2.pdf",
+   "temporada": 2027,
+   "comprobado": "2026-12-18"
+  },
+  {
+   "id": "liga-cxm-cadiz",
+   "nombre": "Liga Provincial de Carreras por Montaña de Cádiz",
+   "organiza": "FADMES",
+   "provincia": "Cádiz",
+   "pruebas": [
+    {
+     "nombre": "Viboras Trail Algodonales",
+     "fecha": "2027-02-06",
+     "poblacion": "Algodonales",
+     "provincia": "Cádiz",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "100 Millas Sierras del Bandolero Bandoleros",
+     "fecha": "2027-03-05",
+     "poblacion": "Prado del Rey",
+     "provincia": "Cádiz",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "V CxM Trail Pueblos Blancos",
+     "fecha": "2027-10-16",
+     "poblacion": "Olvera",
+     "provincia": "Cádiz",
+     "modalidad": "montaña"
+    }
+   ],
+   "url": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027-V2.pdf",
+   "temporada": 2027,
+   "comprobado": "2026-12-18"
+  },
+  {
+   "id": "_sueltas-fadmes",
+   "nombre": "Calendario FADMES sin circuito",
+   "organiza": "FADMES",
+   "provincia": null,
+   "pruebas": [
+    {
+     "nombre": "XIII CxM Trail Alhaurín de la Torre",
+     "fecha": "2027-01-10",
+     "poblacion": "Alhaurín de la Torre",
+     "provincia": "Málaga",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "XIV CxM Trail Desafío LA CAPITANA",
+     "fecha": "2027-01-17",
+     "poblacion": "Rincón de la Victoria",
+     "provincia": "Málaga",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "CxM Montes Comunales de Adamuz",
+     "fecha": "2027-01-23",
+     "poblacion": "Adamuz",
+     "provincia": "Córdoba",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "CxM La Pólvora",
+     "fecha": "2027-01-31",
+     "poblacion": "Cantoria",
+     "provincia": "Almería",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "X CxM Villa de Zalamea la Real",
+     "fecha": "2027-02-06",
+     "poblacion": "Zalamea la Real",
+     "provincia": "Huelva",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "Carrera vertical Cv Subida a las Cruces",
+     "fecha": "2027-02-07",
+     "poblacion": "Alhaurín el Grande",
+     "provincia": "Málaga",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "Sierra Blanca Trail",
+     "fecha": "2027-02-13",
+     "poblacion": "Marbella",
+     "provincia": "Málaga",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "III Trail Montes de Málaga 2027",
+     "fecha": "2027-02-14",
+     "poblacion": "Málaga",
+     "provincia": "Málaga",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "100 Millas Sierras del Bandolero. Maraton Bandolera",
+     "fecha": "2027-03-06",
+     "poblacion": "Prado del Rey",
+     "provincia": "Cádiz",
+     "distancias_km": [
+      42.195
+     ],
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "IV CxM Cañada del Lobo",
+     "fecha": "2027-03-07",
+     "poblacion": "Torremolinos",
+     "provincia": "Málaga",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "CxM Pinsapo Trail Yunquera",
+     "fecha": "2027-03-13",
+     "poblacion": "Yunquera",
+     "provincia": "Málaga",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "II Trail La Guzmán el Bueno",
+     "fecha": "2027-03-13",
+     "poblacion": "Córdoba",
+     "provincia": "Córdoba",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "V CxM Cerro Verdugo",
+     "fecha": "2027-05-29",
+     "poblacion": "Prado del Rey",
+     "provincia": "Cádiz",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "XI Carrera y Marcha Senderista Benéfica Nocturna Alhaurín a la Luz de la Luna",
+     "fecha": "2027-07-10",
+     "poblacion": "Alhaurín el Grande",
+     "provincia": "Málaga",
+     "modalidad": "montaña"
+    },
+    {
+     "nombre": "III Trail Valle del Guadiaro",
+     "fecha": "2027-11-07",
+     "poblacion": "San Roque",
+     "provincia": "Cádiz",
+     "modalidad": "montaña"
+    }
+   ],
+   "url": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027-V2.pdf",
+   "temporada": 2027,
+   "comprobado": "2026-12-18"
+  }
+ ]
+}

@@ -76,3 +76,19 @@ descartar «carrera y marcha solidaria»; catalán/gallego/euskera en `clasifica
   (sin robots.txt): ~42 carreras de la Safor, la Ribera, la Marina y l'Alcoià (Lliga de Muntanya València Sud, Circuit
   Trail Marina, Lliga CxM de la FEMECV). La respuesta trae campos internos (claves de inscripción en directo): `recortar`
   se queda solo con lo público antes de guardar nada. Copia sus eventos de RockTheSport, así que la mayoría se unen.
+
+## Circuitos, fecha estimada y clasificaciones (18/12/2026)
+
+- `circuitos.json`: 16 circuitos andaluces leídos a mano de su calendario oficial (cada uno lleva su `url`): populares de
+  Córdoba, Huelva, Jaén, Almería y Sevilla10, cross de Huelva y Sevilla y las copas y ligas de montaña (FADMES). Los
+  populares de Granada y Málaga no están: no se encontró un calendario oficial completo. Los id con «_» son pruebas
+  sueltas que no se enseñan como circuito. **Se actualiza a mano** cuando sale el calendario de cada temporada.
+- `nucleo/circuitos.py`: empareja cada prueba con la carrera ya recogida; si no está, la añade (nunca manda sobre una
+  plataforma). De las ya corridas crea la edición siguiente a +364 días con `fecha_estimada: true`; desaparece sola al
+  salir la de verdad (margen de 45 días).
+- `fuentes/carmonapaez.py`: calendario del Club Carmona Páez.
+- `nucleo/resultados.py`: dirección de la clasificación oficial de cada plataforma (`carrera` = directa, `listado` = su
+  lista de clasificaciones). **Solo el enlace: nunca se descargan ni se guardan clasificaciones ni nombres.**
+- `pasadas` en la salida: las corridas en los últimos 60 días, sacadas de la pasada anterior.
+- Sin confirmar en web oficial y por eso fuera: Nerja, Estepona, Cártama, Montilla, Arriate, Alcalá la Real, Cañada
+  Rosal, Posadas, Aguilar, San Fernando (17/01), Alicún, Málaga (24/01) y Arquillos.

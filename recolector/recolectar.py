@@ -14,7 +14,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from fuentes import (anunciadas, rockthesport, alcanzatumeta, cruzandolameta, montur, corredorespopulares, cronius, cronofinisher, deportime, dorsalchip, faa,
+from fuentes import (anunciadas, carmonapaez, rockthesport, alcanzatumeta, cruzandolameta, montur, corredorespopulares, cronius, cronofinisher, deportime, dorsalchip, faa,
                      gesconchip, globaltempo, inscrik, jsonld, olarivers, ruta091, runnink, sesca, sportmaniacs,
                      tecnocrono, time2run, todofondo, tucarrera)
 # Lectores por zonas (17/11/2026)
@@ -27,7 +27,7 @@ from fuentes import (chiplevante, fetacyl, runatica, somesport, soriatletismo, t
 from fuentes import (atletismoaragon, mychip, cronelec, crono4sports, cronorunner, cronosports, cursescat, dipualba, dorsal21, elitechip,
                      facv, faex, faib, fam, fca, fcatle, fdmvalencia, fga, fnaf, gesport, go321, hsports, iter5,
                      kirolprobak, lineadesalida, orycronsport, timingsys, xipgroc, youevent)
-from nucleo import municipios, red
+from nucleo import circuitos, municipios, red
 from nucleo.duplicados import deduplicar
 from nucleo.modelo import Carrera
 
@@ -149,6 +149,7 @@ def recolectar(dias: int, usar_cache: bool) -> dict:
         (atletismoaragon.ID, lambda: atletismoaragon.leer([bajar(u) for u in atletismoaragon.urls(desde)])),
         (faex.ID, lambda: faex.leer(faex.bajar_paginas(bajar, desde))),
         (gesport.ID, lambda: gesport.leer(bajar(gesport.URL), descargar_ficha=bajar)),
+        (carmonapaez.ID, lambda: carmonapaez.leer(bajar(carmonapaez.URL))),
         # Siempre la última: solo rellena lo que ninguna plataforma tiene todavía.
         (anunciadas.ID, lambda: anunciadas.leer(json.loads((Path(__file__).resolve().parent / "anunciadas.json").read_text()),
                                                 hoy=desde)),
@@ -156,7 +157,8 @@ def recolectar(dias: int, usar_cache: bool) -> dict:
     # Si una fuente falla o no da nada, se mantienen sus carreras de la pasada anterior (las que aún no han pasado):
     # un corte de una web no debe vaciar la app.
     ruta_anterior = DATOS / "carreras.json"
-    anteriores = json.loads(ruta_anterior.read_text())["carreras"] if ruta_anterior.exists() else []
+    anterior = json.loads(ruta_anterior.read_text()) if ruta_anterior.exists() else {}
+    anteriores = anterior.get("carreras", [])
 
     def de_la_pasada_anterior(ident: str) -> list[Carrera]:
         quedan = []
@@ -196,13 +198,22 @@ def recolectar(dias: int, usar_cache: bool) -> dict:
         revisar(c)
     unicas, uniones = deduplicar(todas)
     informe["uniones"] = uniones
+    # Circuitos: marca sus pruebas, añade las que faltan y estima la próxima edición de las ya corridas.
+    de_circuitos, lista_circuitos = circuitos.aplicar(
+        unicas, json.loads((Path(__file__).resolve().parent / "circuitos.json").read_text()), desde, hasta)
+    municipios.completar(de_circuitos, bajar)
+    unicas = sorted(unicas + de_circuitos, key=lambda c: (c.fecha, c.hora or "99:99", c.nombre))
+    informe["circuitos"] = {"firmes": sum(not c.fecha_estimada for c in de_circuitos), "estimadas": sum(c.fecha_estimada for c in de_circuitos)}
+    publicadas = [_con_id(c.a_dict(ahora)) for c in unicas]
     salida = {
         "version": 1,
         "generado": ahora.isoformat(timespec="minutes"),
         "zona": "Europe/Madrid",
         "desde": desde.isoformat(),
         "hasta": hasta.isoformat(),
-        "carreras": [_con_id(c.a_dict(ahora)) for c in unicas],
+        "carreras": publicadas,
+        "circuitos": circuitos.publicar(lista_circuitos, {id(c): d["id"] for c, d in zip(unicas, publicadas)}),
+        "pasadas": ya_corridas(anterior, desde),
     }
     DATOS.mkdir(exist_ok=True)
     (DATOS / "carreras.json").write_text(json.dumps(salida, ensure_ascii=False, indent=1))
@@ -270,6 +281,24 @@ def revisar(c: Carrera) -> None:
         c.marcar("El cierre de inscripción es más de 4 meses antes de la carrera: ¿fecha equivocada?")
     if c.inscripcion_desde and c.inscripcion_hasta and c.inscripcion_desde > c.inscripcion_hasta:
         c.marcar("La inscripción abre después de cerrar")
+
+
+DIAS_PASADAS = 60
+_DE_PASADA = ("id", "nombre", "fecha", "hora", "poblacion", "provincia", "comunidad", "modalidad", "distancias_km", "fuentes", "prueba")
+
+
+def ya_corridas(anterior: dict, desde) -> list[dict]:
+    """Las carreras de los últimos 60 días, con lo justo y el enlace a su clasificación oficial (sin tiempos ni nombres).
+    Salen de la pasada anterior: las que ya estaban en «pasadas» y las de «carreras» cuya fecha ya ha llegado a su fin."""
+    from nucleo import resultados
+    limite, hoy = (desde - timedelta(days=DIAS_PASADAS)).isoformat(), desde.isoformat()
+    juntas = {}
+    for d in [*anterior.get("pasadas", []), *anterior.get("carreras", [])]:
+        if limite <= d["fecha"] < hoy and not d.get("fecha_estimada"):
+            corta = {k: d[k] for k in _DE_PASADA if d.get(k)}
+            corta["resultados"] = resultados.enlace([(f["id"], f["url"]) for f in d.get("fuentes", [])])
+            juntas[d["id"]] = corta
+    return sorted(juntas.values(), key=lambda d: (d["fecha"], d["nombre"]), reverse=True)
 
 
 def _con_id(d: dict) -> dict:

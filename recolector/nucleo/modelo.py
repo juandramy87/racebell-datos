@@ -9,7 +9,7 @@ from dataclasses import asdict, dataclass, field
 from datetime import date, datetime
 from typing import Optional
 
-from nucleo import normalizar as nz
+from nucleo import normalizar as nz, resultados
 
 # Estados de la inscripción que ve la app.
 NO_ABIERTA = "no_abierta"
@@ -52,6 +52,8 @@ class Carrera:
     # Cada aviso es (tipo, texto) con tipo DUDOSO o PENDIENTE_CARTEL. La calidad sale de ellos.
     avisos_calidad: list[tuple[str, str]] = field(default_factory=list)
     otras_fuentes: list[Fuente] = field(default_factory=list)
+    fecha_estimada: bool = False  # la fecha sale de la edición anterior (nucleo/circuitos.py), no es oficial
+    prueba: Optional[str] = None  # «circuito:pueblo»: la misma de un año a otro, aunque cambie la fecha
 
     def marcar(self, aviso: str, tipo: str = DUDOSO) -> None:
         if (tipo, aviso) not in self.avisos_calidad:
@@ -91,6 +93,7 @@ class Carrera:
             url_inscripcion=d.get("url_inscripcion"), cartel=d.get("cartel"), precios=list(d.get("precios") or []),
             previos=list(d.get("previos") or []),
             avisos_calidad=[(a["tipo"], a["texto"]) for a in d.get("avisos_calidad") or []],
+            fecha_estimada=bool(d.get("fecha_estimada")),
         )
 
     def a_dict(self, ahora: datetime) -> dict:
@@ -104,4 +107,5 @@ class Carrera:
         d["calidad"] = self.calidad
         d["avisos_calidad"] = [{"tipo": t, "texto": x} for t, x in self.avisos_calidad]
         d["fuentes"] = [d.pop("fuente")] + d.pop("otras_fuentes")
+        d["resultados"] = resultados.enlace([(f["id"], f["url"]) for f in d["fuentes"]])
         return d

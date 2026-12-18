@@ -170,6 +170,15 @@ def distancias_del_nombre(nombre: str) -> list[float]:
 
 
 
+_EDICION = re.compile(r"^(?:(?:[IVXLCDM]+[ªº]?|\d{1,3}\s?[ªºo.]+)\s+)+(?:edici[oó]n\s+(?:de(?:l| la)?\s+)?)?(?=\w{3})")
+
+
+def sin_edicion(nombre: str) -> str:
+    """Quita el número de edición y el año («XII CxM Padul 2027» → «CxM Padul»)."""
+    limpio = re.sub(r"\s+20\d\d\b", "", _EDICION.sub("", nombre)).strip()
+    return limpio[:1].upper() + limpio[1:] if limpio else nombre
+
+
 def provincia_por_cp(cp: Optional[str]) -> Optional[str]:
     return PROVINCIA_POR_CP.get((cp or "").strip()[:2]) if cp and len(cp.strip()) == 5 else None
 

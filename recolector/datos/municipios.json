@@ -29,6 +29,16 @@
   "lat": 41.8077,
   "lon": -2.7858
  },
+ "abla|almeria": {
+  "provincia": "Almería",
+  "lat": 37.1417,
+  "lon": -2.7792
+ },
+ "adamuz|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 38.027,
+  "lon": -4.5245
+ },
  "adeje|santa cruz de tenerife": {
   "provincia": "Santa Cruz de Tenerife",
   "lat": 28.1394,
@@ -90,6 +100,11 @@
   "lat": 39.7029,
   "lon": -0.3372
  },
+ "albanchez de magina|jaen": {
+  "provincia": "Jaén",
+  "lat": 37.792,
+  "lon": -3.4679
+ },
  "albanchez|almeria": {
   "provincia": "Almería",
   "lat": 37.2869,
@@ -149,6 +164,11 @@
   "provincia": "Madrid",
   "lat": 40.482,
   "lon": -3.364
+ },
+ "alcala la real|jaen": {
+  "provincia": "Jaén",
+  "lat": 37.462,
+  "lon": -3.9224
  },
  "alcalali|alicante": {
   "provincia": "Alicante",
@@ -221,6 +241,11 @@
   "lat": 36.7732,
   "lon": -4.0399
  },
+ "algar|cadiz": {
+  "provincia": "Cádiz",
+  "lat": 36.6566,
+  "lon": -5.6564
+ },
  "algeciras|cadiz": {
   "provincia": "Cádiz",
   "lat": 36.1312,
@@ -286,6 +311,11 @@
   "provincia": "Sevilla",
   "lat": 37.8736,
   "lon": -6.0805
+ },
+ "almargen|malaga": {
+  "provincia": "Málaga",
+  "lat": 37.0025,
+  "lon": -5.0218
  },
  "almedijar|castellon": null,
  "almenara de tormes|salamanca": null,
@@ -361,6 +391,11 @@
   "lat": 43.168,
   "lon": -2.6312
  },
+ "andujar|jaen": {
+  "provincia": "Jaén",
+  "lat": 38.0392,
+  "lon": -4.0506
+ },
  "anievas|cantabria": {
   "provincia": "Cantabria",
   "lat": 43.2019,
@@ -432,6 +467,11 @@
   "provincia": "Bizkaia",
   "lat": 43.2356,
   "lon": -2.8905
+ },
+ "arjona|jaen": {
+  "provincia": "Jaén",
+  "lat": 37.9356,
+  "lon": -4.0545
  },
  "armilla|granada": {
   "provincia": "Granada",
@@ -551,6 +591,11 @@
   "lat": 41.7896,
   "lon": 0.8051
  },
+ "balanegra|almeria": {
+  "provincia": "Almería",
+  "lat": 36.7492,
+  "lon": -2.9105
+ },
  "balconete|guadalajara": null,
  "banyoles|girona": {
   "provincia": "Girona",
@@ -612,15 +657,35 @@
   "lat": 37.4282,
   "lon": -2.8475
  },
+ "beas de segura|jaen": {
+  "provincia": "Jaén",
+  "lat": 38.2527,
+  "lon": -2.8909
+ },
+ "beas|huelva": {
+  "provincia": "Huelva",
+  "lat": 37.4255,
+  "lon": -6.7916
+ },
  "becerril de campos palencia|palencia": {
   "provincia": "Palencia",
   "lat": 42.1079,
   "lon": -4.6398
  },
+ "bedar|almeria": {
+  "provincia": "Almería",
+  "lat": 37.191,
+  "lon": -1.9806
+ },
  "bedia|bizkaia": {
   "provincia": "Bizkaia",
   "lat": 43.2084,
   "lon": -2.802
+ },
+ "bedmar y garciez|jaen": {
+  "provincia": "Jaén",
+  "lat": 37.8324,
+  "lon": -3.4235
  },
  "begur|girona": {
   "provincia": "Girona",
@@ -631,6 +696,11 @@
   "provincia": "Salamanca",
   "lat": 40.3866,
   "lon": -5.765
+ },
+ "belalcazar|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 38.5752,
+  "lon": -5.167
  },
  "bellavista|sevilla": {
   "provincia": "Sevilla",
@@ -785,6 +855,11 @@
   "lat": 37.3248,
   "lon": -6.5274
  },
+ "bollullos par del condado|huelva": {
+  "provincia": "Huelva",
+  "lat": 37.3248,
+  "lon": -6.5274
+ },
  "bolnuevo|murcia": {
   "provincia": "Murcia",
   "lat": 37.5657,
@@ -795,6 +870,11 @@
   "lat": 42.4179,
   "lon": 1.8798
  },
+ "bonares|huelva": {
+  "provincia": "Huelva",
+  "lat": 37.3214,
+  "lon": -6.6832
+ },
  "borges del camp les|tarragona": {
   "provincia": "Tarragona",
   "lat": 41.1753,
@@ -804,6 +884,11 @@
   "provincia": "Zaragoza",
   "lat": 41.8348,
   "lon": -1.533
+ },
+ "bornos|cadiz": {
+  "provincia": "Cádiz",
+  "lat": 36.8157,
+  "lon": -5.7435
  },
  "borriol|castellon": null,
  "brihuega|guadalajara": null,
@@ -816,6 +901,11 @@
   "provincia": "Madrid",
   "lat": 40.9953,
   "lon": -3.6351
+ },
+ "bujalance|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 37.895,
+  "lon": -4.381
  },
  "bullas|murcia": {
   "provincia": "Murcia",
@@ -836,6 +926,11 @@
   "provincia": "Madrid",
   "lat": 40.8588,
   "lon": -3.7098
+ },
+ "cabra|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 37.4718,
+  "lon": -4.4336
  },
  "cabrera de mar|barcelona": {
   "provincia": "Barcelona",
@@ -866,6 +961,11 @@
   "provincia": "Cádiz",
   "lat": 36.5297,
   "lon": -6.2929
+ },
+ "calanas|huelva": {
+  "provincia": "Huelva",
+  "lat": 37.6545,
+  "lon": -6.8786
  },
  "calatayud|zaragoza": {
   "provincia": "Zaragoza",
@@ -929,6 +1029,11 @@
   "lon": 3.0198
  },
  "cangas de onis|asturias": null,
+ "cantillana|sevilla": {
+  "provincia": "Sevilla",
+  "lat": 37.6089,
+  "lon": -5.8244
+ },
  "cantimpalos segovia|segovia": {
   "provincia": "Segovia",
   "lat": 41.075,
@@ -964,6 +1069,11 @@
   "lat": 41.6385,
   "lon": 2.3558
  },
+ "cardena|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 38.2703,
+  "lon": -4.3227
+ },
  "carinena|zaragoza": {
   "provincia": "Zaragoza",
   "lat": 41.3382,
@@ -983,6 +1093,11 @@
   "provincia": "Cáceres",
   "lat": 39.6458,
   "lon": -5.2168
+ },
+ "carratraca|malaga": {
+  "provincia": "Málaga",
+  "lat": 36.8539,
+  "lon": -4.8209
  },
  "cartagena|murcia": {
   "provincia": "Murcia",
@@ -1084,6 +1199,11 @@
   "lon": -8.0657
  },
  "castrillon|asturias": null,
+ "castro del rio|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 37.6912,
+  "lon": -4.4827
+ },
  "castro urdiales|cantabria": {
   "provincia": "Cantabria",
   "lat": 43.3843,
@@ -1197,6 +1317,11 @@
   "lat": 37.8846,
   "lon": -4.776
  },
+ "coripe|sevilla": {
+  "provincia": "Sevilla",
+  "lat": 36.9718,
+  "lon": -5.4403
+ },
  "cornella de llobregat|barcelona": {
   "provincia": "Barcelona",
   "lat": 41.3557,
@@ -1251,6 +1376,11 @@
   "provincia": "Almería",
   "lat": 37.2961,
   "lon": -1.8807
+ },
+ "cuevas del becerro|malaga": {
+  "provincia": "Málaga",
+  "lat": 36.8759,
+  "lon": -5.044
  },
  "cullar vega|granada": {
   "provincia": "Granada",
@@ -1357,6 +1487,16 @@
   "lat": 36.7904,
   "lon": -4.9481
  },
+ "el campillo|huelva": {
+  "provincia": "Huelva",
+  "lat": 37.6934,
+  "lon": -6.6292
+ },
+ "el carpio|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 37.9388,
+  "lon": -4.4993
+ },
  "el casar|guadalajara": null,
  "el cuervo de sevilla|sevilla": {
   "provincia": "Sevilla",
@@ -1389,6 +1529,11 @@
   "lat": 37.9391,
   "lon": -1.1635
  },
+ "el pedroso|sevilla": {
+  "provincia": "Sevilla",
+  "lat": 37.8406,
+  "lon": -5.7645
+ },
  "el poble nou de benitatxell|alicante": {
   "provincia": "Alicante",
   "lat": 38.7323,
@@ -1408,6 +1553,11 @@
   "provincia": "Valencia",
   "lat": 38.9482,
   "lon": -0.1916
+ },
+ "el ronquillo|sevilla": {
+  "provincia": "Sevilla",
+  "lat": 37.7261,
+  "lon": -6.1766
  },
  "el royo soria|soria": {
   "provincia": "Soria",
@@ -1429,6 +1579,11 @@
   "lat": 38.8455,
   "lon": 0.0104
  },
+ "el viso|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 38.4833,
+  "lon": -4.9554
+ },
  "elantxobe|bizkaia": {
   "provincia": "Bizkaia",
   "lat": 43.4031,
@@ -1449,6 +1604,16 @@
   "lat": 43.2144,
   "lon": -2.4169
  },
+ "encinas reales|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 37.2746,
+  "lon": -4.4888
+ },
+ "enix|almeria": {
+  "provincia": "Almería",
+  "lat": 36.8769,
+  "lon": -2.6019
+ },
  "epila|zaragoza": {
   "provincia": "Zaragoza",
   "lat": 41.5985,
@@ -1458,6 +1623,11 @@
   "provincia": "Bizkaia",
   "lat": 43.3028,
   "lon": -2.9758
+ },
+ "escacena del campo|huelva": {
+  "provincia": "Huelva",
+  "lat": 37.4088,
+  "lon": -6.3896
  },
  "escorca|baleares": {
   "provincia": "Baleares",
@@ -1478,6 +1648,16 @@
   "provincia": "Badajoz",
   "lat": 38.9442,
   "lon": -6.4362
+ },
+ "espera|cadiz": {
+  "provincia": "Cádiz",
+  "lat": 36.8717,
+  "lon": -5.8061
+ },
+ "espiel|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 38.1886,
+  "lon": -5.019
  },
  "espinardo|murcia": {
   "provincia": "Murcia",
@@ -1534,6 +1714,11 @@
   "lon": -0.2611
  },
  "fene|a coruna": null,
+ "fernan nunez|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 37.6699,
+  "lon": -4.7253
+ },
  "ferreries|baleares": {
   "provincia": "Baleares",
   "lat": 39.9833,
@@ -1615,6 +1800,16 @@
   "lat": 38.5269,
   "lon": -6.4484
  },
+ "fuente obejuna|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 38.2668,
+  "lon": -5.4198
+ },
+ "fuente palmera|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 37.705,
+  "lon": -5.0999
+ },
  "fuentes de andalucia|sevilla": {
   "provincia": "Sevilla",
   "lat": 37.4645,
@@ -1630,6 +1825,11 @@
   "provincia": "Madrid",
   "lat": 40.1185,
   "lon": -3.1603
+ },
+ "galaroza|huelva": {
+  "provincia": "Huelva",
+  "lat": 37.9263,
+  "lon": -6.7087
  },
  "galdakao|bizkaia": {
   "provincia": "Bizkaia",
@@ -1748,6 +1948,11 @@
   "lon": -5.6698
  },
  "guadalajara|guadalajara": null,
+ "guadalcazar|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 37.7579,
+  "lon": -4.9442
+ },
  "guadalix de la sierra|madrid": {
   "provincia": "Madrid",
   "lat": 40.7822,
@@ -1799,15 +2004,30 @@
   "lon": -16.759
  },
  "guijuelo|salamanca": null,
+ "guillena|sevilla": {
+  "provincia": "Sevilla",
+  "lat": 37.5465,
+  "lon": -6.0571
+ },
  "herrera|sevilla": {
   "provincia": "Sevilla",
   "lat": 37.3653,
   "lon": -4.8502
  },
+ "hinojosa del duque|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 38.5004,
+  "lon": -5.1479
+ },
  "hondarribia|gipuzkoa": {
   "provincia": "Gipuzkoa",
   "lat": 43.3624,
   "lon": -1.7914
+ },
+ "hornachuelos|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 37.8341,
+  "lon": -5.249
  },
  "hostalric|girona": {
   "provincia": "Girona",
@@ -1859,6 +2079,11 @@
   "lat": 37.3559,
   "lon": -6.278
  },
+ "ibros|jaen": {
+  "provincia": "Jaén",
+  "lat": 38.0209,
+  "lon": -3.5014
+ },
  "icod de los vinos|santa cruz de tenerife": {
   "provincia": "Santa Cruz de Tenerife",
   "lat": 28.3331,
@@ -1884,10 +2109,20 @@
   "lat": 41.3635,
   "lon": -4.5339
  },
+ "isla cristina|huelva": {
+  "provincia": "Huelva",
+  "lat": 37.2037,
+  "lon": -7.3239
+ },
  "iurreta|bizkaia": {
   "provincia": "Bizkaia",
   "lat": 43.1767,
   "lon": -2.6339
+ },
+ "jabalquinto|jaen": {
+  "provincia": "Jaén",
+  "lat": 38.0196,
+  "lon": -3.7276
  },
  "jaca|huesca": {
   "provincia": "Huesca",
@@ -1918,6 +2153,11 @@
   "provincia": "Cádiz",
   "lat": 36.4327,
   "lon": -5.4527
+ },
+ "jodar|jaen": {
+  "provincia": "Jaén",
+  "lat": 37.8407,
+  "lon": -3.3549
  },
  "jumilla|murcia": {
   "provincia": "Murcia",
@@ -1969,6 +2209,11 @@
   "lat": 40.8652,
   "lon": -3.6125
  },
+ "la carlota|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 37.6746,
+  "lon": -4.9325
+ },
  "la fuente de san esteban|salamanca": {
   "provincia": "Salamanca",
   "lat": 40.8011,
@@ -2018,6 +2263,16 @@
   "provincia": "Murcia",
   "lat": 37.6096,
   "lon": -0.8736
+ },
+ "la victoria|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 37.6813,
+  "lon": -4.8532
+ },
+ "la zarza perrunal|huelva": {
+  "provincia": "Huelva",
+  "lat": 37.715,
+  "lon": -6.856
  },
  "lacara|badajoz": {
   "provincia": "Badajoz",
@@ -2121,6 +2376,11 @@
   "provincia": "León",
   "lat": 42.5935,
   "lon": -5.5616
+ },
+ "lepe|huelva": {
+  "provincia": "Huelva",
+  "lat": 37.2552,
+  "lon": -7.2016
  },
  "lerin|navarra": null,
  "les borges blanques|lleida": {
@@ -2271,6 +2531,11 @@
   "lat": 40.9263,
   "lon": -3.6176
  },
+ "lucena del puerto|huelva": {
+  "provincia": "Huelva",
+  "lat": 37.3036,
+  "lon": -6.7285
+ },
  "lucena|cordoba": {
   "provincia": "Córdoba",
   "lat": 37.4091,
@@ -2285,6 +2550,11 @@
   "provincia": "Salamanca",
   "lat": 40.9365,
   "lon": -6.7204
+ },
+ "macael|almeria": {
+  "provincia": "Almería",
+  "lat": 37.331,
+  "lon": -2.3024
  },
  "macanet de cabrenys|girona": {
   "provincia": "Girona",
@@ -2332,6 +2602,11 @@
   "lat": 43.1262,
   "lon": -2.6633
  },
+ "mancha real|jaen": {
+  "provincia": "Jaén",
+  "lat": 37.7864,
+  "lon": -3.6125
+ },
  "mancor de la vall|baleares": {
   "provincia": "Baleares",
   "lat": 39.7501,
@@ -2372,10 +2647,20 @@
   "lat": 36.5075,
   "lon": -4.8047
  },
+ "maria|almeria": {
+  "provincia": "Almería",
+  "lat": 37.7106,
+  "lon": -2.1645
+ },
  "markina xemein|bizkaia": {
   "provincia": "Bizkaia",
   "lat": 43.2596,
   "lon": -2.4353
+ },
+ "marmolejo|jaen": {
+  "provincia": "Jaén",
+  "lat": 38.0796,
+  "lon": -4.1648
  },
  "marratxi|baleares": {
   "provincia": "Baleares",
@@ -2387,6 +2672,11 @@
   "lat": 41.4744,
   "lon": 1.9307
  },
+ "martos|jaen": {
+  "provincia": "Jaén",
+  "lat": 37.7223,
+  "lon": -3.9703
+ },
  "mataelpino|madrid": {
   "provincia": "Madrid",
   "lat": 40.7358,
@@ -2396,6 +2686,11 @@
   "provincia": "Valladolid",
   "lat": 41.3085,
   "lon": -4.915
+ },
+ "medina sidonia|cadiz": {
+  "provincia": "Cádiz",
+  "lat": 36.4577,
+  "lon": -5.9273
  },
  "melilla|melilla": {
   "provincia": "Melilla",
@@ -2408,6 +2703,11 @@
   "lon": -3.3465
  },
  "mendavia|navarra": null,
+ "mengibar|jaen": {
+  "provincia": "Jaén",
+  "lat": 37.968,
+  "lon": -3.8088
+ },
  "merida|badajoz": {
   "provincia": "Badajoz",
   "lat": 38.9543,
@@ -2439,10 +2739,20 @@
   "lat": 42.2979,
   "lon": -8.7096
  },
+ "moguer|huelva": {
+  "provincia": "Huelva",
+  "lat": 37.2746,
+  "lon": -6.8374
+ },
  "mohedas de granadilla|caceres": {
   "provincia": "Cáceres",
   "lat": 40.2686,
   "lon": -6.2013
+ },
+ "mojacar|almeria": {
+  "provincia": "Almería",
+  "lat": 37.1402,
+  "lon": -1.851
  },
  "molina de segura|murcia": {
   "provincia": "Murcia",
@@ -2479,10 +2789,20 @@
   "lat": 42.2194,
   "lon": -8.4714
  },
+ "montalban de cordoba|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 37.5477,
+  "lon": -4.743
+ },
  "montbrio del camp|tarragona": {
   "provincia": "Tarragona",
   "lat": 41.1201,
   "lon": 1.0057
+ },
+ "montecorto|malaga": {
+  "provincia": "Málaga",
+  "lat": 36.815,
+  "lon": -5.2983
  },
  "montehermoso|caceres": {
   "provincia": "Cáceres",
@@ -2505,10 +2825,20 @@
   "lat": 38.9099,
   "lon": -6.6152
  },
+ "montilla|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 37.5811,
+  "lon": -4.6415
+ },
  "montmelo|barcelona": {
   "provincia": "Barcelona",
   "lat": 41.5515,
   "lon": 2.2481
+ },
+ "montoro|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 38.0216,
+  "lon": -4.3827
  },
  "montserrat|valencia": {
   "provincia": "Valencia",
@@ -2519,6 +2849,11 @@
   "provincia": "Baleares",
   "lat": 39.5672,
   "lon": 2.9813
+ },
+ "monturque|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 37.4733,
+  "lon": -4.5815
  },
  "moraira|alicante": {
   "provincia": "Alicante",
@@ -2541,6 +2876,11 @@
   "lon": -3.7728
  },
  "morella|castellon": null,
+ "moriles|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 37.4354,
+  "lon": -4.6096
+ },
  "moron de almazan soria|soria": {
   "provincia": "Soria",
   "lat": 41.4143,
@@ -2625,6 +2965,11 @@
   "lat": 36.7469,
   "lon": -3.879
  },
+ "niebla|huelva": {
+  "provincia": "Huelva",
+  "lat": 37.361,
+  "lon": -6.6793
+ },
  "nijar|almeria": {
   "provincia": "Almería",
   "lat": 36.9629,
@@ -2635,6 +2980,11 @@
   "provincia": "Alicante",
   "lat": 38.3842,
   "lon": -0.7674
+ },
+ "nueva carteya|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 37.586,
+  "lon": -4.4678
  },
  "nules|castellon": null,
  "o barco de valdeorras|ourense": {
@@ -2684,6 +3034,11 @@
   "lat": 37.356,
   "lon": -2.2966
  },
+ "olvera|cadiz": {
+  "provincia": "Cádiz",
+  "lat": 36.9349,
+  "lon": -5.2601
+ },
  "ondara|alicante": {
   "provincia": "Alicante",
   "lat": 38.8278,
@@ -2713,6 +3068,11 @@
  },
  "oropesa del mar|castellon": null,
  "oroso sigueiro|a coruna": null,
+ "osuna|sevilla": {
+  "provincia": "Sevilla",
+  "lat": 37.2374,
+  "lon": -5.1033
+ },
  "otura|granada": {
   "provincia": "Granada",
   "lat": 37.0713,
@@ -2765,6 +3125,11 @@
   "provincia": "Palencia",
   "lat": 41.9952,
   "lon": -4.5443
+ },
+ "palma del rio|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 37.695,
+  "lon": -5.2804
  },
  "palma|baleares": {
   "provincia": "Baleares",
@@ -2830,6 +3195,16 @@
   "lat": 40.7451,
   "lon": -3.603
  },
+ "pedro abad|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 37.9663,
+  "lon": -4.4553
+ },
+ "pedroche|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 38.4276,
+  "lon": -4.763
+ },
  "pedrola|zaragoza": {
   "provincia": "Zaragoza",
   "lat": 41.7874,
@@ -2844,6 +3219,11 @@
   "provincia": "Granada",
   "lat": 37.2307,
   "lon": -3.628
+ },
+ "penarroya pueblonuevo|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 38.3026,
+  "lon": -5.2715
  },
  "peniscola|castellon": null,
  "perafort|tarragona": {
@@ -2979,10 +3359,20 @@
   "lat": 43.319,
   "lon": -3.0199
  },
+ "posadas|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 37.8017,
+  "lon": -5.107
+ },
  "potes|cantabria": {
   "provincia": "Cantabria",
   "lat": 43.1537,
   "lon": -4.6234
+ },
+ "pozoblanco|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 38.378,
+  "lon": -4.8486
  },
  "prades|tarragona": {
   "provincia": "Tarragona",
@@ -3004,6 +3394,11 @@
   "provincia": "Valencia",
   "lat": 39.6172,
   "lon": -0.3028
+ },
+ "puebla de guzman|huelva": {
+  "provincia": "Huelva",
+  "lat": 37.6129,
+  "lon": -7.2489
  },
  "puebla de la calzada|badajoz": {
   "provincia": "Badajoz",
@@ -3035,6 +3430,11 @@
   "lat": 28.4993,
   "lon": -13.8599
  },
+ "puerto real|cadiz": {
+  "provincia": "Cádiz",
+  "lat": 36.5287,
+  "lon": -6.1902
+ },
  "puerto serrano|cadiz": {
   "provincia": "Cádiz",
   "lat": 36.9213,
@@ -3055,10 +3455,25 @@
   "lat": 37.4079,
   "lon": -1.7477
  },
+ "punta umbria|huelva": {
+  "provincia": "Huelva",
+  "lat": 37.183,
+  "lon": -6.9662
+ },
+ "purchena|almeria": {
+  "provincia": "Almería",
+  "lat": 37.3477,
+  "lon": -2.3608
+ },
  "quart de les valls|valencia": {
   "provincia": "Valencia",
   "lat": 39.7399,
   "lon": -0.2728
+ },
+ "quesada|jaen": {
+  "provincia": "Jaén",
+  "lat": 37.843,
+  "lon": -3.0669
  },
  "rafelcofer|valencia": {
   "provincia": "Valencia",
@@ -3129,6 +3544,11 @@
   "provincia": "Tarragona",
   "lat": 41.1304,
   "lon": 0.9619
+ },
+ "rociana del condado|huelva": {
+  "provincia": "Huelva",
+  "lat": 37.3082,
+  "lon": -6.5979
  },
  "romancos|guadalajara": null,
  "ronda|malaga": {
@@ -3245,6 +3665,11 @@
   "lat": 37.3608,
   "lon": -1.6637
  },
+ "san juan del puerto|huelva": {
+  "provincia": "Huelva",
+  "lat": 37.3142,
+  "lon": -6.8408
+ },
  "san miguel de abona|santa cruz de tenerife": {
   "provincia": "Santa Cruz de Tenerife",
   "lat": 28.0992,
@@ -3279,6 +3704,11 @@
   "provincia": "Madrid",
   "lat": 40.5474,
   "lon": -3.6261
+ },
+ "sanlucar de guadiana|huelva": {
+  "provincia": "Huelva",
+  "lat": 37.4726,
+  "lon": -7.4665
  },
  "sanlucar la mayor|sevilla": {
   "provincia": "Sevilla",
@@ -3452,11 +3882,21 @@
   "lat": 39.3543,
   "lon": 3.1295
  },
+ "santiago de calatrava|jaen": {
+  "provincia": "Jaén",
+  "lat": 37.7535,
+  "lon": -4.1699
+ },
  "santiago de compostela|a coruna": null,
  "santiago del teide|santa cruz de tenerife": {
   "provincia": "Santa Cruz de Tenerife",
   "lat": 28.2707,
   "lon": -16.8165
+ },
+ "santiago pontones|jaen": {
+  "provincia": "Jaén",
+  "lat": 38.0988,
+  "lon": -2.6569
  },
  "santiponce|sevilla": {
   "provincia": "Sevilla",
@@ -3554,6 +3994,11 @@
   "provincia": "Bizkaia",
   "lat": 43.2548,
   "lon": -3.1704
+ },
+ "sorbas|almeria": {
+  "provincia": "Almería",
+  "lat": 37.0982,
+  "lon": -2.124
  },
  "soria|soria": {
   "provincia": "Soria",
@@ -3671,6 +4116,11 @@
   "lat": 39.8559,
   "lon": -4.0243
  },
+ "tolox|malaga": {
+  "provincia": "Málaga",
+  "lat": 36.6874,
+  "lon": -4.9051
+ },
  "tomelloso|ciudad real": {
   "provincia": "Ciudad Real",
   "lat": 39.1586,
@@ -3696,7 +4146,17 @@
   "lat": 37.7847,
   "lon": -0.9668
  },
+ "torrecampo|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 38.4745,
+  "lon": -4.6774
+ },
  "torrecera el torno|cadiz": null,
+ "torredelcampo|jaen": {
+  "provincia": "Jaén",
+  "lat": 37.7702,
+  "lon": -3.8972
+ },
  "torreguil|murcia": {
   "provincia": "Murcia",
   "lat": 37.8869,
@@ -3742,6 +4202,11 @@
   "lat": 38.0354,
   "lon": -3.2883
  },
+ "torres|jaen": {
+  "provincia": "Jaén",
+  "lat": 37.7847,
+  "lon": -3.5082
+ },
  "torrevieja|alicante": {
   "provincia": "Alicante",
   "lat": 37.9775,
@@ -3776,6 +4241,11 @@
   "provincia": "Cádiz",
   "lat": 36.8693,
   "lon": -6.1767
+ },
+ "trigueros|huelva": {
+  "provincia": "Huelva",
+  "lat": 37.3831,
+  "lon": -6.8341
  },
  "trujillo|caceres": {
   "provincia": "Cáceres",
@@ -3878,6 +4348,11 @@
   "lat": 40.216,
   "lon": -4.1015
  },
+ "valverde del camino|huelva": {
+  "provincia": "Huelva",
+  "lat": 37.574,
+  "lon": -6.7544
+ },
  "vandellos i l 039 hospitalet de l 039 infant|tarragona": null,
  "vegas del genil|granada": {
   "provincia": "Granada",
@@ -3888,6 +4363,11 @@
   "provincia": "Cádiz",
   "lat": 36.2519,
   "lon": -5.967
+ },
+ "velez blanco|almeria": {
+  "provincia": "Almería",
+  "lat": 37.6914,
+  "lon": -2.0957
  },
  "velez malaga|malaga": {
   "provincia": "Málaga",
@@ -3959,6 +4439,16 @@
   "lat": 41.2242,
   "lon": 1.7256
  },
+ "vilches|jaen": {
+  "provincia": "Jaén",
+  "lat": 38.2108,
+  "lon": -3.5131
+ },
+ "villa del rio|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 37.9808,
+  "lon": -4.2916
+ },
  "villacanas|toledo": {
   "provincia": "Toledo",
   "lat": 39.6214,
@@ -3968,6 +4458,11 @@
   "provincia": "Jaén",
   "lat": 38.116,
   "lon": -3.0839
+ },
+ "villafranca de cordoba|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 37.9505,
+  "lon": -4.5534
  },
  "villalba de la sierra|": null,
  "villalba de la sierra|cuenca": {
@@ -4006,6 +4501,11 @@
   "lat": 37.6278,
   "lon": -7.0241
  },
+ "villanueva de los castillejos|huelva": {
+  "provincia": "Huelva",
+  "lat": 37.4992,
+  "lon": -7.2725
+ },
  "villanueva del ariscal|sevilla": {
   "provincia": "Sevilla",
   "lat": 37.3966,
@@ -4027,6 +4527,11 @@
   "lon": -3.2739
  },
  "villares de la reina|salamanca": null,
+ "villargordo|jaen": {
+  "provincia": "Jaén",
+  "lat": 37.9411,
+  "lon": -3.7289
+ },
  "villarrubia|cordoba": {
   "provincia": "Córdoba",
   "lat": 37.848,
@@ -4167,5 +4672,10 @@
   "provincia": "Zaragoza",
   "lat": 41.8659,
   "lon": -0.7886
+ },
+ "zurgena|almeria": {
+  "provincia": "Almería",
+  "lat": 37.3422,
+  "lon": -2.0393
  }
 }

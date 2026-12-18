@@ -629,6 +629,29 @@
    "estado_inscripcion": "desconocido",
    "nota": "Circuito Provincial de Campo a Través 2026-27 de la Diputación de Sevilla: circuitos de unos 2 km en entornos naturales, abierto desde los 8 años. Calendario y enlace de inscripción en la web de la Diputación. Incluye la Copa Diputación de CT por Equipos Mixtos y la entrega de trofeos del circuito.",
    "comprobado": "2026-11-22"
+  },
+  {
+   "nombre": "XVII San Silvestre Vélez-Málaga",
+   "fecha": "2026-12-26",
+   "poblacion": "Vélez-Málaga",
+   "provincia": "Málaga",
+   "modalidad": "asfalto",
+   "url_oficial": "https://atletismovelez.es/xvii-san-silvestre-2026/",
+   "url_inscripcion": "https://atletismovelez.es/xvii-san-silvestre-2026/",
+   "estado_inscripcion": "desconocido",
+   "comprobado": "2026-12-18"
+  },
+  {
+   "nombre": "XV Carrera Solidaria San Silvestre Palma-Palmilla",
+   "fecha": "2026-12-31",
+   "hora": "09:00",
+   "poblacion": "Málaga",
+   "provincia": "Málaga",
+   "modalidad": "asfalto",
+   "url_oficial": "https://vivirediciones.es/?p=1160697",
+   "estado_inscripcion": "desconocido",
+   "nota": "Nota del Ayuntamiento de Málaga recogida por Vivir Ediciones. Donativo de 8 €.",
+   "comprobado": "2026-12-18"
   }
  ],
  "sin_fecha": [
