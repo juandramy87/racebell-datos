@@ -91,7 +91,11 @@ descartar «carrera y marcha solidaria»; catalán/gallego/euskera en `clasifica
   lista de clasificaciones). Solo da el enlace.
 - `nucleo/clasificacion.py`: pasa las clasificaciones oficiales públicas a un formato único para la app (decisión de
   Juande, 18/12/2026), categorías infantiles incluidas si la web las publica. **Los archivos con nombres no van a git.**
-  Hay lector de EliteChip y Sesca, probados solo con muestras inventadas y aún sin conectar al recolector.
+  Hay lector de EliteChip y Sesca (sus robots.txt lo permiten; se comprueba en cada pasada).
+- `clasificaciones.py`: las lee a diario y las deja en `datos/clasificaciones/` (fuera de git) para publicarlas en
+  Cloudflare Pages. El paso del workflow está apagado hasta crear la variable del repositorio `CLASIFICACIONES` = `si`.
+  Para quitar a alguien: secreto `CLASIFICACIONES_RETIRADOS` (formato en el propio archivo) y borrar en Cloudflare los
+  despliegues anteriores, que siguen accesibles por su dirección propia.
   Cruzando la Meta queda fuera: su `/resultados/robots.txt` prohíbe `/resultados/api`.
 - `pasadas` en la salida: las corridas en los últimos 60 días, sacadas de la pasada anterior.
 - Sin confirmar en web oficial y por eso fuera: Nerja, Estepona, Cártama, Montilla, Arriate, Alcalá la Real, Cañada

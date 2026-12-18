@@ -3,6 +3,7 @@ Cloudflare y NO se guarda en git: si alguien pide que se quite su resultado, tie
 from __future__ import annotations
 
 import html
+import json
 import re
 from dataclasses import asdict, dataclass
 from typing import Optional
@@ -59,20 +60,60 @@ def nombre_propio(texto: object) -> Optional[str]:
                     for i, p in enumerate(s.lower().split()))
 
 
+def _tiempos_elitechip(x: dict) -> Optional[tuple[int, Optional[int]]]:
+    """La columna del tiempo cambia de una carrera a otra (al lado van parciales, ritmo y diferencia): es la única con la
+    forma «oficial/neto». Con «##» delante, el corredor no terminó. Sin esa columna vale el total en milisegundos."""
+    for clave, valor in x.items():
+        m = re.fullmatch(r"(##)?([\d:]+)/([\d:]+)", str(valor)) if clave.startswith("col") else None
+        if m:
+            oficial = segundos(m[2])
+            return None if m[1] or not oficial else (oficial, segundos(m[3]))
+    if any(str(v).startswith("##") for k, v in x.items() if k.startswith("col")):
+        return None
+    total = int(x.get("totalTiempoTicks") or 0) // 1000
+    # Sin neto ni total: de las casillas con un tiempo suelto (tiempo, ritmo y diferencia) el de carrera es el mayor.
+    total = total or max((segundos(v) or 0 for k, v in x.items() if k.startswith("col") and re.fullmatch(r"[\d:]+:\d{2}", str(v))), default=0)
+    return (total, None) if total else None
+
+
+def km_de(nombre: str, medidos: float) -> Optional[float]:
+    """La distancia del nombre («22K», «Mitja Marató») manda sobre la de los tramos, que a veces está mal puesta."""
+    kms = {float(k.replace(",", ".")) for k in re.findall(r"(?<![\d.,])(\d{1,3}(?:[.,]\d{1,3})?)\s*k(?:m|ms)?\b", nombre, re.I)}
+    if len(kms) == 1:
+        return kms.pop() or None
+    if re.search(r"\b(?:mitja|media|mig|1/2)\s+marat", nombre, re.I):
+        return 21.0975
+    return round(medidos, 3) or None
+
+
 def elitechip(items: list[dict]) -> list[Corredor]:
     salida = []
     for x in items:
-        if x.get("retirado") or x.get("esEquipo") or not x.get("posicion"):
-            continue
-        oficial, _, neto = str(x.get("col11") or "").partition("/")
+        tiempos = _tiempos_elitechip(x)
         nombre = nombre_propio(x.get("col3"))
-        if not nombre:
+        if x.get("retirado") or x.get("esEquipo") or not x.get("posicion") or not tiempos or not nombre:
             continue
         salida.append(Corredor(
-            puesto=int(x["posicion"]), nombre=nombre, tiempo=segundos(oficial), neto=segundos(neto),
+            puesto=int(x["posicion"]), nombre=nombre, tiempo=tiempos[0], neto=tiempos[1],
             dorsal=str(x["dorsal"]) if x.get("dorsal") else None, sexo={1: "M", 2: "F"}.get(x.get("genero")),
-            categoria=limpio(x.get("categoria")), puesto_categoria=x.get("posicionCat") or None, club=nombre_propio(x.get("searchClub"))))
+            categoria=limpio(x.get("categoria")), puesto_categoria=x.get("posicionCat") or None, club=nombre_propio(x.get("col6") or x.get("searchClub"))))
     return sorted(salida, key=lambda c: c.puesto)
+
+
+def recorridos_elitechip(pagina: str) -> list[dict]:
+    """Las distancias de la competición, del estado de Next incluido en la página. Sin las que piden ocultar los
+    nombres, las que no son a pie ni las que van por horas (ganan las vueltas, no el tiempo)."""
+    estado = "".join(json.loads(f'"{x}"') for x in re.findall(r'self\.__next_f\.push\(\[1,"((?:[^"\\]|\\.)*)"\]\)', pagina, re.S))
+    for m in re.finditer(r'"recorridos":(?=\{")', estado):
+        datos = json.JSONDecoder().raw_decode(estado[m.end():])[0]
+        # El mismo nombre lo usa un recuento de inscritos, que no trae la competición.
+        if not any("idCompeticion" in r for r in datos.values()):
+            continue
+        return [{"id": int(k), "competicion": r["idCompeticion"], "nombre": limpio(r.get("detalle")) or "",
+                 "km": km_de(limpio(r.get("detalle")) or "", max((t.get("distanciaAcumulada") or 0 for t in r.get("tramos") or []), default=0) / 1000)}
+                for k, r in datos.items() if r.get("idCompeticion") and not r.get("ocultarNombres") and not r.get("soloEquipos")
+                and not re.search(r"patina|roller|bici|btt|ciclis|\bhor(?:a|as|es)\b", r.get("detalle") or "", re.I)]
+    return []
 
 
 def sesca(pagina: str) -> list[Corredor]:

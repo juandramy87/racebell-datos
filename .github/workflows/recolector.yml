@@ -27,11 +27,20 @@ jobs:
         run: python -m pytest -q
       - name: Recoger carreras
         run: python recolectar.py --dias 400
+      # Clasificaciones completas para la app. APAGADO hasta que exista la variable del repositorio CLASIFICACIONES = si.
+      # Los archivos llevan nombres: van a Cloudflare y nunca a git. Si falla, se para antes de publicar: un despliegue
+      # sin ellos borraría los que ya están.
+      - name: Recoger clasificaciones
+        if: vars.CLASIFICACIONES == 'si'
+        run: python clasificaciones.py
+        env:
+          CLASIFICACIONES_RETIRADOS: ${{ secrets.CLASIFICACIONES_RETIRADOS }}
       # Primero se publica (es lo que ve la app); guardar las tablas en git no debe impedirlo.
       - name: Publicar en Cloudflare Pages
         working-directory: .
         run: |
           mkdir -p sitio && cp recolector/datos/carreras.json publicar/_headers sitio/
+          if [ -d recolector/datos/clasificaciones ]; then cp -R recolector/datos/clasificaciones sitio/; fi
           npx --yes wrangler@4 pages project list | grep -q racebell-datos || npx --yes wrangler@4 pages project create racebell-datos --production-branch main
           npx --yes wrangler@4 pages deploy sitio --project-name racebell-datos --branch main
         env:

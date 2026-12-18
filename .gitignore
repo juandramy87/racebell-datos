@@ -8,3 +8,5 @@ recolector/datos/diario.log
 .DS_Store
 sitio/
 recolector/datos/cobertura-*.md
+# Llevan nombres de corredores: se publican en Cloudflare, nunca en git.
+recolector/datos/clasificaciones/
