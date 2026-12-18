@@ -100,6 +100,11 @@
   "lat": 38.1786,
   "lon": -0.8696
  },
+ "albentosa|teruel": {
+  "provincia": "Teruel",
+  "lat": 40.1032,
+  "lon": -0.769
+ },
  "albolote|granada": {
   "provincia": "Granada",
   "lat": 37.3052,
@@ -350,6 +355,7 @@
  },
  "amurrio|alava": null,
  "andosila|navarra": null,
+ "andosilla|navarra": null,
  "andra mari|bizkaia": {
   "provincia": "Bizkaia",
   "lat": 43.168,
@@ -788,6 +794,11 @@
   "provincia": "Girona",
   "lat": 42.4179,
   "lon": 1.8798
+ },
+ "borges del camp les|tarragona": {
+  "provincia": "Tarragona",
+  "lat": 41.1753,
+  "lon": 1.0312
  },
  "borja|zaragoza": {
   "provincia": "Zaragoza",
@@ -1988,6 +1999,11 @@
   "lat": 38.2856,
   "lon": -1.8088
  },
+ "la parra|badajoz": {
+  "provincia": "Badajoz",
+  "lat": 38.5212,
+  "lon": -6.6229
+ },
  "la pobla de farnals|valencia": {
   "provincia": "Valencia",
   "lat": 39.5778,
@@ -2524,6 +2540,7 @@
   "lat": 39.6832,
   "lon": -3.7728
  },
+ "morella|castellon": null,
  "moron de almazan soria|soria": {
   "provincia": "Soria",
   "lat": 41.4143,
@@ -2927,6 +2944,11 @@
   "lat": 38.6227,
   "lon": -0.1275
  },
+ "pont de suert el|lleida": {
+  "provincia": "Lleida",
+  "lat": 42.408,
+  "lon": 0.7402
+ },
  "pontevedra|pontevedra": {
   "provincia": "Pontevedra",
   "lat": 42.4281,
@@ -3087,6 +3109,11 @@
   "provincia": "Málaga",
   "lat": 36.7162,
   "lon": -4.2794
+ },
+ "riola|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.1974,
+  "lon": -0.3349
  },
  "riotuerto|cantabria": {
   "provincia": "Cantabria",
@@ -3292,6 +3319,11 @@
   "provincia": "Girona",
   "lat": 41.7839,
   "lon": 3.0283
+ },
+ "sant gregori|girona": {
+  "provincia": "Girona",
+  "lat": 41.991,
+  "lon": 2.7565
  },
  "sant josep de sa talaia|baleares": {
   "provincia": "Baleares",
@@ -3518,6 +3550,11 @@
   "lat": 39.6798,
   "lon": -3.9776
  },
+ "sopuerta|bizkaia": {
+  "provincia": "Bizkaia",
+  "lat": 43.2548,
+  "lon": -3.1704
+ },
  "soria|soria": {
   "provincia": "Soria",
   "lat": 41.7634,
@@ -3545,6 +3582,11 @@
   "lon": -16.3977
  },
  "tafalla|navarra": null,
+ "talavera de la reina|toledo": {
+  "provincia": "Toledo",
+  "lat": 39.9522,
+  "lon": -4.8902
+ },
  "talavera la real|badajoz": {
   "provincia": "Badajoz",
   "lat": 38.8767,
@@ -3978,6 +4020,11 @@
   "provincia": "Málaga",
   "lat": 37.0284,
   "lon": -4.338
+ },
+ "villarejo de salvanes|madrid": {
+  "provincia": "Madrid",
+  "lat": 40.1684,
+  "lon": -3.2739
  },
  "villares de la reina|salamanca": null,
  "villarrubia|cordoba": {

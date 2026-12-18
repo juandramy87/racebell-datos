@@ -1472,6 +1472,11 @@
   "provincia": "Lleida",
   "fecha": "2026-02-08"
  },
+ "aitona-mou-te-contra-el-cancer-2027": {
+  "espana": true,
+  "provincia": "Lleida",
+  "fecha": "2027-02-07"
+ },
  "alameda-trail-2026": {
   "espana": false,
   "motivo": "coordenadas fuera del municipio del nombre"
@@ -3207,6 +3212,11 @@
   "v3": true,
   "motivo": "fuera de España o sin provincia: Juez de Línea/silla P. 71 (None)"
  },
+ "copy-juez-de-pista-pickleball-14": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: Juez de Pista Pickleball 14 (None)"
+ },
  "copy-motastro-gastrorider-2026": {
   "espana": false,
   "motivo": "no es a pie: Motastro Gastrorider 2026"
@@ -3293,6 +3303,11 @@
   "provincia": "A Coruña",
   "fecha": "2026-04-19"
  },
+ "corre-por-una-causa-coruna-2027": {
+  "espana": true,
+  "provincia": "A Coruña",
+  "fecha": "2027-04-10"
+ },
  "corre-por-una-causa-leon-2026": {
   "espana": true,
   "provincia": "León",
@@ -3303,9 +3318,19 @@
   "provincia": "Madrid",
   "fecha": "2027-02-21"
  },
+ "corre-por-una-causa-oviedo": {
+  "espana": true,
+  "provincia": "Asturias",
+  "fecha": "2027-05-09"
+ },
  "corre-por-una-causa-sevilla-2026": {
   "andaluza": true,
   "fecha": "2026-02-22"
+ },
+ "corre-por-una-causa-sevilla-2027": {
+  "espana": true,
+  "provincia": "Sevilla",
+  "fecha": "2027-03-14"
  },
  "corre-por-una-causa-valladolid-2026": {
   "espana": false,
@@ -3316,6 +3341,11 @@
   "espana": true,
   "provincia": "Álava",
   "fecha": "2026-03-15"
+ },
+ "corre-por-una-causa-zaragoza-2027": {
+  "espana": true,
+  "provincia": "Zaragoza",
+  "fecha": "2027-02-28"
  },
  "corre-por-unha-causa-santiago": {
   "espana": true,
@@ -5819,6 +5849,11 @@
   "provincia": "Asturias",
   "fecha": "2027-07-31"
  },
+ "iv-xornadas-formativas-a-inclusion-socioeducativa-preparamos-as-aulas": {
+  "espana": true,
+  "provincia": "A Coruña",
+  "fecha": "2027-01-16"
+ },
  "iv-zaldu-trail-2026": {
   "espana": true,
   "provincia": "Bizkaia",
@@ -6242,6 +6277,11 @@
   "espana": false,
   "v3": true,
   "motivo": "fuera de España o sin provincia: Juez Árbitro Pickleball 1 (None)"
+ },
+ "juez-arbitro-pickleball-2": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: Juez Árbitro Pickleball 2 (None)"
  },
  "juez-de-lineasilla-p-66": {
   "espana": false,
@@ -7659,6 +7699,11 @@
   "provincia": "Santa Cruz de Tenerife",
   "fecha": "2026-11-07"
  },
+ "nonstopgravelcantabria": {
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: NonStop Gravel Cantabria"
+ },
  "nova-loop": {
   "espana": true,
   "provincia": "Segovia",
@@ -8720,6 +8765,11 @@
   "provincia": "Toledo",
   "fecha": "2026-12-31"
  },
+ "san-silvestre-ciudad-de-arrecife-2026": {
+  "espana": true,
+  "provincia": "Las Palmas",
+  "fecha": "2026-12-31"
+ },
  "san-silvestre-de-amieva-2026": {
   "espana": true,
   "provincia": "Asturias",
@@ -9098,6 +9148,11 @@
   "espana": true,
   "provincia": "Girona",
   "fecha": "2026-10-18"
+ },
+ "sgrail100-girona-2027": {
+  "espana": true,
+  "provincia": "Girona",
+  "fecha": "2027-10-17"
  },
  "shimano-super-cup-massi-banyoles-2026-hc-": {
   "espana": true,
@@ -9670,6 +9725,11 @@
   "provincia": "Gipuzkoa",
   "fecha": "2027-06-12"
  },
+ "trail-aibar-2027": {
+  "espana": true,
+  "provincia": "Navarra",
+  "fecha": "2027-02-28"
+ },
  "trail-aibar2026": {
   "espana": true,
   "provincia": "Navarra",
@@ -9784,6 +9844,11 @@
   "espana": true,
   "provincia": "Barcelona",
   "fecha": "2026-04-11"
+ },
+ "trail-del-tamburiello-2027": {
+  "espana": true,
+  "provincia": "Asturias",
+  "fecha": "2027-03-20"
  },
  "trail-duende-martinico-mondejar": {
   "espana": true,
@@ -11394,6 +11459,11 @@
   "provincia": "Albacete",
   "fecha": "2026-12-31"
  },
+ "x-segura-zerain-mendi-lasterketa-2027": {
+  "espana": true,
+  "provincia": "Gipuzkoa",
+  "fecha": "2027-05-09"
+ },
  "x-tomaca-trail": {
   "espana": true,
   "provincia": "Valencia",
@@ -11601,6 +11671,11 @@
   "provincia": "Valencia",
   "fecha": "2027-02-20"
  },
+ "xi-trail-bronchales-2027": {
+  "espana": true,
+  "provincia": "Teruel",
+  "fecha": "2027-06-26"
+ },
  "xi-trail-de-bocairent": {
   "espana": true,
   "provincia": "Valencia",
@@ -11650,6 +11725,11 @@
   "espana": true,
   "provincia": "Asturias",
   "fecha": "2026-12-28"
+ },
+ "xii-carrera-de-montana-villamalur-sierra-espadan": {
+  "espana": true,
+  "provincia": "Castellón",
+  "fecha": "2027-04-18"
  },
  "xii-carrera-entre-dinosaurios-villa-de-igea": {
   "espana": true,
@@ -12715,6 +12795,11 @@
   "espana": true,
   "provincia": "Toledo",
   "fecha": "2026-08-29"
+ },
+ "xxvi-petjada-volta-al-terme-de-sant-joan-de-moro-i-ix-mitja-petjada": {
+  "espana": true,
+  "provincia": "Castellón",
+  "fecha": "2027-06-12"
  },
  "xxvi-pujada-al-montcabrer": {
   "espana": true,
