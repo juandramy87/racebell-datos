@@ -88,7 +88,11 @@ descartar «carrera y marcha solidaria»; catalán/gallego/euskera en `clasifica
   salir la de verdad (margen de 45 días).
 - `fuentes/carmonapaez.py`: calendario del Club Carmona Páez.
 - `nucleo/resultados.py`: dirección de la clasificación oficial de cada plataforma (`carrera` = directa, `listado` = su
-  lista de clasificaciones). **Solo el enlace: nunca se descargan ni se guardan clasificaciones ni nombres.**
+  lista de clasificaciones). Solo da el enlace.
+- `nucleo/clasificacion.py`: pasa las clasificaciones oficiales públicas a un formato único para la app (decisión de
+  Juande, 18/12/2026), categorías infantiles incluidas si la web las publica. **Los archivos con nombres no van a git.**
+  Hay lector de EliteChip y Sesca, probados solo con muestras inventadas y aún sin conectar al recolector.
+  Cruzando la Meta queda fuera: su `/resultados/robots.txt` prohíbe `/resultados/api`.
 - `pasadas` en la salida: las corridas en los últimos 60 días, sacadas de la pasada anterior.
 - Sin confirmar en web oficial y por eso fuera: Nerja, Estepona, Cártama, Montilla, Arriate, Alcalá la Real, Cañada
   Rosal, Posadas, Aguilar, San Fernando (17/01), Alicún, Málaga (24/01) y Arquillos.
