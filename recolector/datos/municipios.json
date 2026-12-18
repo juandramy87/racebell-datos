@@ -2870,6 +2870,11 @@
   "lat": 42.5626,
   "lon": -8.5852
  },
+ "moratalla|murcia": {
+  "provincia": "Murcia",
+  "lat": 38.1884,
+  "lon": -1.8909
+ },
  "mora|toledo": {
   "provincia": "Toledo",
   "lat": 39.6832,
@@ -3544,6 +3549,11 @@
   "provincia": "Tarragona",
   "lat": 41.1304,
   "lon": 0.9619
+ },
+ "roche|murcia": {
+  "provincia": "Murcia",
+  "lat": 37.6293,
+  "lon": -0.9178
  },
  "rociana del condado|huelva": {
   "provincia": "Huelva",
@@ -4315,6 +4325,11 @@
   "lon": -3.4532
  },
  "valdesanz|guadalajara": null,
+ "valencia del ventoso|badajoz": {
+  "provincia": "Badajoz",
+  "lat": 38.2493,
+  "lon": -6.4456
+ },
  "valencia|valencia": {
   "provincia": "Valencia",
   "lat": 39.4697,

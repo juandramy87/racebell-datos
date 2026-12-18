@@ -2627,7 +2627,7 @@
  "carrera-de-las-empresas-2027": {
   "espana": true,
   "provincia": "Santa Cruz de Tenerife",
-  "fecha": "2027-04-17"
+  "fecha": "2027-05-08"
  },
  "carrera-de-montana-guia-de-isora-2026": {
   "espana": true,
@@ -3207,10 +3207,20 @@
   "provincia": "Navarra",
   "fecha": "2026-11-21"
  },
+ "copy-juez-arbitro-p29": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: Juez Árbitro P.29 (None)"
+ },
  "copy-juez-de-lineasilla-p-71": {
   "espana": false,
   "v3": true,
   "motivo": "fuera de España o sin provincia: Juez de Línea/silla P. 71 (None)"
+ },
+ "copy-juez-de-lineasilla-p-78": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: Juez de Línea/silla P. 78 (None)"
  },
  "copy-juez-de-pista-pickleball-14": {
   "espana": false,
