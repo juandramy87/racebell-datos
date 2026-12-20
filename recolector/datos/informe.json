@@ -25,8 +25,8 @@
    "en_plazo": 26
   },
   "corredorespopulares": {
-   "leidas": 17,
-   "en_plazo": 17
+   "leidas": 16,
+   "en_plazo": 16
   },
   "cronius": {
    "leidas": 9,
@@ -53,8 +53,8 @@
    "en_plazo": 40
   },
   "rockthesport": {
-   "leidas": 423,
-   "en_plazo": 423
+   "leidas": 355,
+   "en_plazo": 355
   },
   "rtsmadrid": {
    "leidas": 2,
@@ -329,6 +329,7 @@
    "sin fecha: 27 Carrera de Navidad Miguel Ríos",
    "sin fecha: 13 Carrera la Cordobaria en Navidad",
    "sin fecha: I Marcha Papá Noel",
+   "sin fecha: 3ª Carrera Popular de Navidad el Rubio",
    "no es a pie: II Marcha Solidaria Afavi",
    "no es a pie: III Marcha Solidaria Síndrome X-frágil"
   ],
@@ -360,14 +361,85 @@
    "no es a pie: DSC Hybrid Costa Ballena Golf (Carrera Híbrida)"
   ],
   "alcanzatumeta": [
-   "no es a pie: X Caminata Solidaria Contra el Cáncer Cieza 2026",
    "no es a pie: Carrera Popular LA PARROQUIA EN MARCHA 2026",
    "no es a pie: Acho Hybrid 2027"
   ],
-  "rockthesport": [],
+  "rockthesport": [
+   "no es a pie: Sgrail100 Girona 2027 (Triathlon)",
+   "no es a pie: ICAN Triathlon 2027 (Triathlon)",
+   "no es a pie: Tritour Tossa de Mar 2027 (Triathlon)",
+   "no es a pie: Gran Fondo Alberto Contador 2027 (Ciclismo)",
+   "no es a pie: Deltaloops 2027 (Ciclismo)",
+   "no es a pie: VII. Zarautz-mollarri-zarautz (Natacion)",
+   "no es a pie: La Indurain 2027 (Ciclismo)",
+   "no es a pie: Ride Across Girona 2027 (Ciclismo)",
+   "no es a pie: Du-on (Triathlon)",
+   "no es a pie: The Capitals By Pedalma 2027 (Ciclismo)",
+   "no es a pie: Alpinum 2027 (Ciclismo)",
+   "no es a pie: Tritour el Pont de Suert 2027 (Triathlon)",
+   "no es a pie: Colina Triste Uci 2027 (Ciclismo)",
+   "no es a pie: Tritour Cambrils 2027 (Triathlon)",
+   "no es a pie: Tradeinn Zarauzko Triatloia 2027 (Triathlon)",
+   "no es a pie: TradeInn Zarauzko Triatloia 2027 (Aurreinskripzioa) (Triathlon)",
+   "no es a pie: Irati Xtrem 2027. Versión Carretera (Ciclismo)",
+   "no es a pie: Irati Xtrem Txiki 2027 (Ciclismo)",
+   "no es a pie: Reto Oiz Erronka 2027 - Jabi Amorrortu Martxa Zikloturista (Ciclismo)",
+   "no es a pie: Gran fondo Pirineus 2027 (Ciclismo)",
+   "no es a pie: La Cerratada Road (Ciclismo)",
+   "no es a pie: XXIV Sierra Norte Comunidad de Madrid (Ciclismo)",
+   "no es a pie: VI Half Gasteiz 2027 (Triathlon)",
+   "no es a pie: VI Infinitri Burriana Triathlon Festival (Triathlon)",
+   "no es a pie: VIII Vallacuera Extreme Peralta (Ciclismo)",
+   "no es a pie: Gran Fondo La Indomable 2027 (Ciclismo)",
+   "no es a pie: Reto Pirineos No Limits 2027 (Ciclismo)",
+   "no es a pie: 3 Nacions by BWT 2027 (Ciclismo)",
+   "no es a pie: Scott Mediterranean Epic Triathlon 2027 (Triathlon)",
+   "no es a pie: Grava Lybica 2027 (Ciclismo)",
+   "no es a pie: Aitana Tour (Ciclismo)",
+   "no es a pie: Brevet 600km: Madrid To Sta. Coloma de Queralt By Pedalma 2027 (Ciclismo)",
+   "no es a pie: Madrid To Barcelona By Pedalma 2027 (Ciclismo)",
+   "no es a pie: Mussara Salou Costa Daurada 2027 (Ciclismo)",
+   "no es a pie: Sierra Nevada Límite 2027 (Ciclismo)",
+   "no es a pie: Marathon Cup Sant Fruitós de Bages - Uci C3 (Ciclismo)",
+   "no es a pie: Tritour Salou 2027 (Triathlon)",
+   "no es a pie: Madrid 7 Picos by Decathlon 2027 (Ciclismo)",
+   "no es a pie: VII Edicion Segura Extreme Triathlon (Triathlon)",
+   "no es a pie: The Traka Roots 2027 (Ciclismo)",
+   "no es a pie: The Traka Force 2027 (Ciclismo)",
+   "no es a pie: The Traka 2027 (Ciclismo)",
+   "no es a pie: XV International Infinitri 113 Triathlon Peñíscola (Triathlon)",
+   "no es a pie: Orbea Monegros 2027 (Ciclismo)",
+   "no es a pie: Scott Mediterranean Epic Gran Fondo 2027 (Ciclismo)",
+   "no es a pie: Gran Fondo Sierra de Albacete 2027 (Ciclismo)",
+   "no es a pie: Ebro Gold Ride 2027 (Ciclismo)",
+   "no es a pie: Gran fondo Calella 2027 (Ciclismo)",
+   "no es a pie: Sb Hotels la Garba 2027 (Ciclismo)",
+   "no es a pie: 22ª Monte Feliz Powered by Playitas - Desafío La Titánica 2027 (Ciclismo)",
+   "no es a pie: Tritour Deltebre 2027 (Triathlon)",
+   "no es a pie: La Graco 2027 (Ciclismo)",
+   "no es a pie: Mussara 24H Comunidad de Madrid 2027 (Ciclismo)",
+   "no es a pie: El Mito 2027 (Ciclismo)",
+   "no es a pie: Gran fondo Lloret Costa Brava 2027 (Ciclismo)",
+   "no es a pie: IV The Millars Uci Gran Fondo World Series Castellón (Ciclismo)",
+   "no es a pie: Huex Legends 2027 (Ciclismo)",
+   "no es a pie: Super Cup Youth Banyoles 2027 (Ciclismo)",
+   "no es a pie: SHIMANO SUPER CUP MASSI BANYOLES 2027 | HC - Continental Series (Ciclismo)",
+   "no es a pie: Tudela Cycling Solidario 2027 (Ciclismo)",
+   "no es a pie: Inscripción Lliga de Clubs | Caixa Popular 2027 (Triathlon)",
+   "no es a pie: Shimano Super Cup Massi la Nucía 2027 | C1 | (Ciclismo)",
+   "no es a pie: Santa Vall 2027 (Ciclismo)",
+   "no es a pie: La Bescanonina 2027 (Ciclismo)",
+   "no es a pie: Super Cup Youth Sant Fruitós 2027 (Ciclismo)",
+   "no es a pie: Copa Catalana Internacional Biking Point Sant Fruitós 2027 | C2 | (Ciclismo)",
+   "no es a pie: Curso Entrenador Nivel I 15 Promoción (Triathlon)",
+   "no es a pie: Hivernal del Bages 2027 (Ciclismo)",
+   "no es a pie: Gabon Kontxapuzon 2026 Solidario (Natacion)",
+   "no es a pie: IX 100x100 Open Swim | CTOA Alcorcón 2026 (Natacion)"
+  ],
   "rtsmadrid": [
    "no es de Madrid o no se ubica: 1-prueba-de-xx-copa-de-castilla-y-leon-de-carreras-en-linea-trail-del-tornicho",
    "no es de Madrid o no se ubica: campeonato-de-castilla-y-leon-de-carreras-verticales-individual-y-2-prueba-xi-copa-neveros-vertical",
+   "no es a pie: Clásica Otero 26- Villanueva del Pardillo (Ciclismo)",
    "no es de Madrid o no se ubica: copy-3-dias-trail-ibiza-2026",
    "no es de Madrid o no se ubica: copy-ibiza-media-maraton-2026",
    "no es de Madrid o no se ubica: ibiza-media-maraton-2027",
@@ -1325,7 +1397,7 @@
   "kirolbide: ERROR la agenda pide un captcha antirobots (no se salta) (se mantienen 0 de la pasada anterior)"
  ],
  "carteles_aplicados": 0,
- "municipios_completados": 865,
+ "municipios_completados": 864,
  "uniones": [
   "2026-12-20 · XIII Carrera Solidaria de Navidad de Algeciras [dorsalchip] = XIII Carrera Solidaria de Navidad de Algeciras [olarivers]",
   "2026-12-20 · 6 Carrera Navideña San Silvestre Benamargosa [dorsalchip] = VI Carrera Navideña San Silvestre Benamargosa [olarivers]",
@@ -1372,8 +1444,8 @@
   "2026-12-20 · Flamenco Fest Trail 2026 [inscrik] = Flamenco Fest Trail 2026 [cruzandolameta]",
   "2026-12-20 · IV Carrera San Silvestre Atarfe 2026 [inscrik] = IV Carrera San Silvestre Atarfe 2026 [cruzandolameta]",
   "2026-12-26 · San Silvestre Huércal de Almería 2026 [inscrik] = San Silvestre Huércal de Almería 2026 [cruzandolameta]",
-  "2026-12-26 · XXX San Silvestre Bailén [inscrik] = XXX San Silvestre Bailén [cruzandolameta]",
   "2026-12-26 · San Silvestre Roquetas de Mar 2026 [inscrik] = San Silvestre Roquetas de Mar 2026 [cruzandolameta]",
+  "2026-12-26 · XXX San Silvestre Bailén [inscrik] = XXX San Silvestre Bailén [cruzandolameta]",
   "2026-12-27 · XXXIX San Silvestre el Ejido 2026 [inscrik] = XXXIX San Silvestre el Ejido 2026 [cruzandolameta]",
   "2026-12-27 · VII San Silvestre Tíjola 2026 [inscrik] = VII San Silvestre Tíjola 2026 [cruzandolameta]",
   "2026-12-30 · San Silvestre Vegas del Genil 2026 [inscrik] = San Silvestre Vegas del Genil 2026 [cruzandolameta]",
@@ -1448,7 +1520,6 @@
   "2026-12-27 · Alcàsser Contra el Cáncer 2026 [rockthesport] = RunCáncer Alcàsser 2026 [sportmaniacs]",
   "2026-12-20 · X Media Maratón y 10K Ciudad de Trujillo Juan Mateos Broncano [rockthesport] = X Media Maratón Ciudad de Trujillo [faex]",
   "2026-12-20 · Cursa del Gall Riudecanyes - 2026 [rockthesport] = Cursa de s’E [faib]",
-  "2026-12-20 · VII Cross Popular Venta de Baños [runvasport] = XLVI Cross Internacional de Venta de Baños [fetacyl]",
   "2026-12-31 · 42º Cross Rondilla las 12 Uvas [runvasport] = XLII Cross Rondilla Las 12 Uvas [fetacyl]",
   "2027-01-31 · Media Maratón Toro 2027 [runvasport] = Media Maratón de Toro [fetacyl]",
   "2027-01-31 · 27 Media Maratón Ciudad de Getafe 2027 [aytos_madrid] = XXVII Media Maratón Ciudad de Getafe [anunciadas]",
@@ -1512,5 +1583,10 @@
  "circuitos": {
   "firmes": 47,
   "estimadas": 117
+ },
+ "distancias": {
+  "abiertas": 186,
+  "completadas": 267,
+  "sin_distancia": 518
  }
 }

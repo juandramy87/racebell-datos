@@ -184,9 +184,9 @@
   "fecha": "2026-01-11"
  },
  "-xxiv-sierra-norte-comunidad-de-madrid-": {
-  "espana": true,
-  "provincia": "Madrid",
-  "fecha": "2027-06-06"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: XXIV Sierra Norte Comunidad de Madrid (Ciclismo)"
  },
  "-xxix-trail-virgen-del-yugo-2026": {
   "espana": true,
@@ -980,9 +980,9 @@
   "fecha": "2026-06-06"
  },
  "3-nacions-by-bwt-2027": {
-  "espana": true,
-  "provincia": "Girona",
-  "fecha": "2027-06-05"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: 3 Nacions by BWT 2027 (Ciclismo)"
  },
  "3-prueba-copa-castilla-y-leon-de-bloque-open-geko-aventura-memorial-carlos-suarezvalladolid": {
   "espana": true,
@@ -1463,9 +1463,9 @@
   "fecha": "2026-09-19"
  },
  "aitana-tour": {
-  "espana": true,
-  "provincia": "Alicante",
-  "fecha": "2027-05-29"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Aitana Tour (Ciclismo)"
  },
  "aitona-mou-te-contra-el-cancer-2026": {
   "espana": true,
@@ -1606,9 +1606,9 @@
   "fecha": "2027-04-25"
  },
  "alpinum-2027": {
-  "espana": true,
-  "provincia": "Girona",
-  "fecha": "2027-07-03"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Alpinum 2027 (Ciclismo)"
  },
  "alpinum-totalenergies": {
   "espana": true,
@@ -2172,9 +2172,9 @@
   "fecha": "2027-02-13"
  },
  "brevet-madrid-to-st-coloma-de-queralt-by-pedalma-2027": {
-  "espana": true,
-  "provincia": "Madrid",
-  "fecha": "2027-05-28"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Brevet 600km: Madrid To Sta. Coloma de Queralt By Pedalma 2027 (Ciclismo)"
  },
  "brm-1000-rodeando-navarra-nafarroa-inguratuz": {
   "espana": false,
@@ -3043,9 +3043,9 @@
   "fecha": "2026-10-09"
  },
  "colina-triste-uci-2027": {
-  "espana": true,
-  "provincia": "Burgos",
-  "fecha": "2027-06-24"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Colina Triste Uci 2027 (Ciclismo)"
  },
  "color-run-fest": {
   "espana": true,
@@ -3138,9 +3138,9 @@
   "fecha": "2026-01-31"
  },
  "copa-catalana-internacional-biking-point-sant-fruitos-2027-c2-": {
-  "espana": true,
-  "provincia": "Barcelona",
-  "fecha": "2027-01-30"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Copa Catalana Internacional Biking Point Sant Fruitós 2027 | C2 | (Ciclismo)"
  },
  "copa-de-espana-en-linea-y-campeonato-de-espana-para-ciegos-en-linea-de-carreras-por-montana-trail-ri": {
   "espana": false,
@@ -3796,9 +3796,9 @@
   "fecha": "2026-01-17"
  },
  "curso-entrenador-nivel-i-15-promocion": {
-  "espana": true,
-  "provincia": "Madrid",
-  "fecha": "2027-01-23"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Curso Entrenador Nivel I 15 Promoción (Triathlon)"
  },
  "curso-instructor-de-picklelball-abril": {
   "espana": true,
@@ -3861,9 +3861,9 @@
   "fecha": "2026-09-19"
  },
  "deltaloops-2027": {
-  "espana": true,
-  "provincia": "Tarragona",
-  "fecha": "2027-09-18"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Deltaloops 2027 (Ciclismo)"
  },
  "desafio-calar-del-rio-mundo-2025-campeonato-de-espana-ultra-fedme": {
   "espana": true,
@@ -3935,9 +3935,9 @@
   "motivo": "no es a pie: Du Cross Dehesa de Majadahonda26"
  },
  "du-on": {
-  "espana": true,
-  "provincia": "Lleida",
-  "fecha": "2027-07-17"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Du-on (Triathlon)"
  },
  "du-road-navalcarnero-26": {
   "espana": false,
@@ -4003,9 +4003,9 @@
   "motivo": "no es a pie: Durangoko IV. Mendi Duatloia - Smurfit Westrock Saria"
  },
  "ebro-gold-ride-2027": {
-  "espana": true,
-  "provincia": "Burgos",
-  "fecha": "2027-04-17"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Ebro Gold Ride 2027 (Ciclismo)"
  },
  "ebrogoldride26": {
   "espana": true,
@@ -4038,9 +4038,9 @@
   "fecha": "2026-03-28"
  },
  "el-mito-2027": {
-  "espana": true,
-  "provincia": "Málaga",
-  "fecha": "2027-03-20"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: El Mito 2027 (Ciclismo)"
  },
  "el-putu-trail-del-bisaura": {
   "espana": true,
@@ -4370,9 +4370,9 @@
   "fecha": "2025-11-29"
  },
  "gabon-kontxapuzon-2026-solidario": {
-  "espana": true,
-  "provincia": "Gipuzkoa",
-  "fecha": "2026-12-25"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Gabon Kontxapuzon 2026 Solidario (Natacion)"
  },
  "gala-circuit-tral-marina-2026-moli-de-xirles": {
   "espana": false,
@@ -4588,9 +4588,9 @@
   "fecha": "2026-01-17"
  },
  "gran-fondo-alberto-contador-2027": {
-  "espana": true,
-  "provincia": "Valencia",
-  "fecha": "2027-09-18"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Gran Fondo Alberto Contador 2027 (Ciclismo)"
  },
  "gran-fondo-calella-2026": {
   "espana": true,
@@ -4598,9 +4598,9 @@
   "fecha": "2026-03-15"
  },
  "gran-fondo-calella-2027": {
-  "espana": true,
-  "provincia": "Barcelona",
-  "fecha": "2027-04-17"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Gran fondo Calella 2027 (Ciclismo)"
  },
  "gran-fondo-internacional-sierra-de-albacete-2026": {
   "espana": true,
@@ -4608,9 +4608,9 @@
   "fecha": "2026-06-06"
  },
  "gran-fondo-la-indomable-2027": {
-  "espana": true,
-  "provincia": "Almería",
-  "fecha": "2027-06-05"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Gran Fondo La Indomable 2027 (Ciclismo)"
  },
  "gran-fondo-lloret-costa-brava-2026": {
   "espana": true,
@@ -4618,9 +4618,9 @@
   "fecha": "2026-04-18"
  },
  "gran-fondo-lloret-costa-brava-2027": {
-  "espana": true,
-  "provincia": "Girona",
-  "fecha": "2027-03-20"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Gran fondo Lloret Costa Brava 2027 (Ciclismo)"
  },
  "gran-fondo-penedes": {
   "espana": true,
@@ -4642,18 +4642,18 @@
   "fecha": "2026-06-28"
  },
  "gran-fondo-pirineus-2027": {
-  "espana": true,
-  "provincia": "Girona",
-  "fecha": "2027-06-12"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Gran fondo Pirineus 2027 (Ciclismo)"
  },
  "gran-fondo-sierra-cazorla-2026": {
   "andaluza": true,
   "fecha": "2026-09-26"
  },
  "gran-fondo-sierra-de-albacete-2027": {
-  "espana": true,
-  "provincia": "Albacete",
-  "fecha": "2027-04-17"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Gran Fondo Sierra de Albacete 2027 (Ciclismo)"
  },
  "gran-gala-de-fin-de-circuito-de-carreras-populares-de-la-rioja-y-navarra-2025": {
   "espana": false,
@@ -4695,9 +4695,9 @@
   "fecha": "2026-07-17"
  },
  "grava_lybica_2027": {
-  "espana": true,
-  "provincia": "Girona",
-  "fecha": "2027-05-29"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Grava Lybica 2027 (Ciclismo)"
  },
  "gravel-trail-challenge-costa-brava": {
   "espana": false,
@@ -4824,9 +4824,9 @@
   "fecha": "2026-01-11"
  },
  "hivernal-del-bages-2027": {
-  "espana": true,
-  "provincia": "Barcelona",
-  "fecha": "2027-01-10"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Hivernal del Bages 2027 (Ciclismo)"
  },
  "hodeilargi-batten-cln6": {
   "espana": false,
@@ -4854,9 +4854,9 @@
   "fecha": "2026-09-19"
  },
  "huex-legends-2027": {
-  "espana": true,
-  "provincia": "Huelva",
-  "fecha": "2027-03-13"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Huex Legends 2027 (Ciclismo)"
  },
  "hyundai-mitja-marato-barcelona-by-brooks-2027": {
   "espana": true,
@@ -4882,6 +4882,11 @@
   "espana": true,
   "provincia": "Cantabria",
   "fecha": "2026-05-15"
+ },
+ "i-carrera-de-viudas-de-vallecas": {
+  "espana": true,
+  "provincia": "Madrid",
+  "fecha": "2026-12-31"
  },
  "i-carrera-donacion-de-organos-alicante": {
   "espana": true,
@@ -5084,9 +5089,9 @@
   "fecha": "2026-10-17"
  },
  "ican-triathlon-2027": {
-  "espana": true,
-  "provincia": "Valencia",
-  "fecha": "2027-10-16"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: ICAN Triathlon 2027 (Triathlon)"
  },
  "idiazabalgo-ii-mendi-duatloia": {
   "espana": false,
@@ -5490,6 +5495,11 @@
   "provincia": "La Rioja",
   "fecha": "2026-01-17"
  },
+ "iii-picu-la-senda-bezanes-trail-2027": {
+  "espana": true,
+  "provincia": "Asturias",
+  "fecha": "2027-04-10"
+ },
  "iii-san-silvestre-montearaguena": {
   "espana": true,
   "provincia": "Toledo",
@@ -5605,9 +5615,9 @@
   "fecha": "2026-05-24"
  },
  "inscripcion-lliga-de-clubs-caixa-popular-2027": {
-  "espana": true,
-  "provincia": "Valencia",
-  "fecha": "2027-02-10"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Inscripción Lliga de Clubs | Caixa Popular 2027 (Triathlon)"
  },
  "inscripcionligaregionalfemenina": {
   "espana": false,
@@ -5635,9 +5645,9 @@
   "fecha": "2026-06-13"
  },
  "irati-xtrem-2027-version-carretera": {
-  "espana": true,
-  "provincia": "Navarra",
-  "fecha": "2027-06-12"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Irati Xtrem 2027. Versión Carretera (Ciclismo)"
  },
  "irati-xtrem-txiki-2026": {
   "espana": true,
@@ -5645,9 +5655,9 @@
   "fecha": "2026-06-13"
  },
  "irati-xtrem-txiki-2027": {
-  "espana": true,
-  "provincia": "Navarra",
-  "fecha": "2027-06-12"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Irati Xtrem Txiki 2027 (Ciclismo)"
  },
  "irixoa-comida-20-junio-2026": {
   "espana": false,
@@ -5810,9 +5820,9 @@
   "fecha": "2026-12-26"
  },
  "iv-the-millars-uci-gran-fondo-world-series-castellon": {
-  "espana": true,
-  "provincia": "Castellón",
-  "fecha": "2027-03-14"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: IV The Millars Uci Gran Fondo World Series Castellón (Ciclismo)"
  },
  "iv-torneo-de-ajedrez-menina-de-alcobendas": {
   "espana": true,
@@ -6471,9 +6481,9 @@
   "fecha": "2026-02-08"
  },
  "la-bescanonina-2027": {
-  "espana": true,
-  "provincia": "Girona",
-  "fecha": "2027-01-31"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: La Bescanonina 2027 (Ciclismo)"
  },
  "la-carrera-i-campeonato-navarro-universitario-de-running": {
   "espana": true,
@@ -6481,9 +6491,9 @@
   "fecha": "2026-09-26"
  },
  "la-cerratada-road": {
-  "espana": true,
-  "provincia": "Palencia",
-  "fecha": "2027-06-06"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: La Cerratada Road (Ciclismo)"
  },
  "la-conquista-del-castillo-2026": {
   "espana": false,
@@ -6520,9 +6530,9 @@
   "fecha": "2026-04-12"
  },
  "la-graco-2027": {
-  "espana": true,
-  "provincia": "La Rioja",
-  "fecha": "2027-04-04"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: La Graco 2027 (Ciclismo)"
  },
  "la-gracotxiki-2026": {
   "espana": true,
@@ -6664,9 +6674,9 @@
   "fecha": "2026-07-25"
  },
  "laindurain27": {
-  "espana": true,
-  "provincia": "Navarra",
-  "fecha": "2027-07-24"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: La Indurain 2027 (Ciclismo)"
  },
  "lakuntza-aralar-mendi-lasterketa-2026": {
   "espana": true,
@@ -7011,9 +7021,9 @@
   "fecha": "2026-05-09"
  },
  "madrid-7-picos-by-decathlon-2027": {
-  "espana": true,
-  "provincia": "Madrid",
-  "fecha": "2027-05-08"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Madrid 7 Picos by Decathlon 2027 (Ciclismo)"
  },
  "madrid-to-barcelona-by-pedalma-2026": {
   "espana": true,
@@ -7021,9 +7031,9 @@
   "fecha": "2026-05-29"
  },
  "madrid-to-barcelona-by-pedalma-2027": {
-  "espana": true,
-  "provincia": "Madrid",
-  "fecha": "2027-05-28"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Madrid To Barcelona By Pedalma 2027 (Ciclismo)"
  },
  "madrid-vintage-run-by-totalenergies-2026": {
   "espana": true,
@@ -7055,9 +7065,9 @@
   "fecha": "2026-09-12"
  },
  "marathon-cup-sant-fruitos-de-bages-uci-c3": {
-  "espana": true,
-  "provincia": "Barcelona",
-  "fecha": "2027-05-08"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Marathon Cup Sant Fruitós de Bages - Uci C3 (Ciclismo)"
  },
  "marato-bp-castello-10k-facsa-castello-2026": {
   "espana": true,
@@ -7419,9 +7429,9 @@
   "fecha": "2026-04-11"
  },
  "monte-feliz-powered-by-playitas-desafio-la-titanica-2027": {
-  "espana": true,
-  "provincia": "Las Palmas",
-  "fecha": "2027-04-10"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: 22ª Monte Feliz Powered by Playitas - Desafío La Titánica 2027 (Ciclismo)"
  },
  "montlude-skyrace-2026": {
   "espana": true,
@@ -7636,9 +7646,9 @@
   "fecha": "2026-07-11"
  },
  "mussara-24h-comunidad-de-madrid-2027": {
-  "espana": true,
-  "provincia": "Madrid",
-  "fecha": "2027-04-03"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Mussara 24H Comunidad de Madrid 2027 (Ciclismo)"
  },
  "mussara-comunidad-de-madrid-2026": {
   "espana": true,
@@ -7651,9 +7661,9 @@
   "fecha": "2026-05-17"
  },
  "mussara-salou-costa-daurada-2027": {
-  "espana": true,
-  "provincia": "Tarragona",
-  "fecha": "2027-05-16"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Mussara Salou Costa Daurada 2027 (Ciclismo)"
  },
  "mutrikuko-kadeteentzako-ii-triatloia-2026": {
   "espana": true,
@@ -7795,9 +7805,9 @@
   "fecha": "2025-12-21"
  },
  "openswim2026": {
-  "espana": true,
-  "provincia": "Madrid",
-  "fecha": "2026-12-20"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: IX 100x100 Open Swim | CTOA Alcorcón 2026 (Natacion)"
  },
  "openwater-nadarbien26": {
   "espana": false,
@@ -7819,9 +7829,9 @@
   "fecha": "2026-04-25"
  },
  "orbea-monegros-2027": {
-  "espana": true,
-  "provincia": "Huesca",
-  "fecha": "2027-04-24"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Orbea Monegros 2027 (Ciclismo)"
  },
  "ordiziako-mendi-lasterketa-2026": {
   "espana": true,
@@ -8373,9 +8383,9 @@
   "fecha": "2026-05-16"
  },
  "reto-pirineos-no-limits-2027": {
-  "espana": true,
-  "provincia": "Girona",
-  "fecha": "2027-06-05"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Reto Pirineos No Limits 2027 (Ciclismo)"
  },
  "reto-solidario-badlands-x-alebrijes": {
   "espana": true,
@@ -8388,9 +8398,9 @@
   "fecha": "2026-06-13"
  },
  "retooiz2027": {
-  "espana": true,
-  "provincia": "Bizkaia",
-  "fecha": "2027-06-12"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Reto Oiz Erronka 2027 - Jabi Amorrortu Martxa Zikloturista (Ciclismo)"
  },
  "reus-prades-reus-2026": {
   "espana": true,
@@ -8423,9 +8433,9 @@
   "fecha": "2026-08-29"
  },
  "ride-across-girona-2027": {
-  "espana": true,
-  "provincia": "Girona",
-  "fecha": "2027-07-24"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Ride Across Girona 2027 (Ciclismo)"
  },
  "rocafort-contra-el-cancer-2026": {
   "espana": true,
@@ -9046,9 +9056,9 @@
   "fecha": "2026-02-14"
  },
  "santa-vall-2027": {
-  "espana": true,
-  "provincia": "Girona",
-  "fecha": "2027-02-05"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Santa Vall 2027 (Ciclismo)"
  },
  "santacara-gladius-race-2026": {
   "espana": true,
@@ -9090,19 +9100,19 @@
   "fecha": "2026-03-27"
  },
  "sb-hotels-la-garba-2027": {
-  "espana": true,
-  "provincia": "Tarragona",
-  "fecha": "2027-04-16"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Sb Hotels la Garba 2027 (Ciclismo)"
  },
  "scott-mediterranean-epic-gran-fondo-2027": {
-  "espana": true,
-  "provincia": "Castellón",
-  "fecha": "2027-04-24"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Scott Mediterranean Epic Gran Fondo 2027 (Ciclismo)"
  },
  "scott-mediterranean-epic-triathlon-2027": {
-  "espana": true,
-  "provincia": "Castellón",
-  "fecha": "2027-05-29"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Scott Mediterranean Epic Triathlon 2027 (Triathlon)"
  },
  "sds-edp-desafio-somiedo-2026": {
   "espana": true,
@@ -9160,9 +9170,9 @@
   "fecha": "2026-10-18"
  },
  "sgrail100-girona-2027": {
-  "espana": true,
-  "provincia": "Girona",
-  "fecha": "2027-10-17"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Sgrail100 Girona 2027 (Triathlon)"
  },
  "shimano-super-cup-massi-banyoles-2026-hc-": {
   "espana": true,
@@ -9170,9 +9180,9 @@
   "fecha": "2026-02-21"
  },
  "shimano-super-cup-massi-banyoles-2027-hc-": {
-  "espana": true,
-  "provincia": "Girona",
-  "fecha": "2027-02-20"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: SHIMANO SUPER CUP MASSI BANYOLES 2027 | HC - Continental Series (Ciclismo)"
  },
  "shimano-super-cup-massi-la-nucia-2026-c1-": {
   "espana": true,
@@ -9180,9 +9190,9 @@
   "fecha": "2026-02-07"
  },
  "shimano-super-cup-massi-la-nucia-2027-c1-": {
-  "espana": true,
-  "provincia": "Alicante",
-  "fecha": "2027-02-06"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Shimano Super Cup Massi la Nucía 2027 | C1 | (Ciclismo)"
  },
  "shimano-super-cup-massi-sabinanigo-2026-c1-": {
   "espana": true,
@@ -9218,9 +9228,9 @@
   "fecha": "2026-05-23"
  },
  "sierra-nevada-limite-2027": {
-  "espana": true,
-  "provincia": "Granada",
-  "fecha": "2027-05-15"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Sierra Nevada Límite 2027 (Ciclismo)"
  },
  "sierra-nevada-skyrunning": {
   "andaluza": true,
@@ -9445,9 +9455,9 @@
   "fecha": "2026-02-21"
  },
  "super-cup-youth-banyoles-2027": {
-  "espana": true,
-  "provincia": "Girona",
-  "fecha": "2027-02-20"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Super Cup Youth Banyoles 2027 (Ciclismo)"
  },
  "super-cup-youth-la-molina-2026": {
   "espana": false,
@@ -9460,9 +9470,9 @@
   "fecha": "2026-01-31"
  },
  "super-cup-youth-sant-fruitos-2027": {
-  "espana": true,
-  "provincia": "Barcelona",
-  "fecha": "2027-01-30"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Super Cup Youth Sant Fruitós 2027 (Ciclismo)"
  },
  "super-cup-youth-santa-susanna-2026": {
   "espana": true,
@@ -9575,9 +9585,9 @@
   "motivo": "circuito o temporada, no una carrera: The Capitals By Pedalma 2026"
  },
  "the-capitals-by-pedalma-2027": {
-  "espana": true,
-  "provincia": "Girona",
-  "fecha": "2027-07-04"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: The Capitals By Pedalma 2027 (Ciclismo)"
  },
  "the-great-run-carihuela": {
   "espana": true,
@@ -9605,9 +9615,9 @@
   "fecha": "2026-04-30"
  },
  "the-traka-force-2027": {
-  "espana": true,
-  "provincia": "Girona",
-  "fecha": "2027-05-01"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: The Traka Force 2027 (Ciclismo)"
  },
  "the-traka-force-warm-up-ride": {
   "espana": true,
@@ -9615,18 +9625,18 @@
   "fecha": "2026-02-13"
  },
  "the-traka-roots-2027": {
-  "espana": true,
-  "provincia": "Girona",
-  "fecha": "2027-05-01"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: The Traka Roots 2027 (Ciclismo)"
  },
  "thegravelscape": {
   "espana": false,
   "motivo": "no es a pie: The Gravelscape"
  },
  "thetraka-2027": {
-  "espana": true,
-  "provincia": "Girona",
-  "fecha": "2027-04-30"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: The Traka 2027 (Ciclismo)"
  },
  "thetrakaforce": {
   "espana": true,
@@ -9726,14 +9736,14 @@
   "fecha": "2026-06-13"
  },
  "tradeinn-zarauzko-triatloia-2027": {
-  "espana": true,
-  "provincia": "Gipuzkoa",
-  "fecha": "2027-06-12"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Tradeinn Zarauzko Triatloia 2027 (Triathlon)"
  },
  "tradeinn-zarauzko-triatloia-2027-aurre-izenematea": {
-  "espana": true,
-  "provincia": "Gipuzkoa",
-  "fecha": "2027-06-12"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: TradeInn Zarauzko Triatloia 2027 (Aurreinskripzioa) (Triathlon)"
  },
  "trail-aibar-2027": {
   "espana": true,
@@ -10194,9 +10204,9 @@
   "fecha": "2026-06-14"
  },
  "tritour-cambrils-2027": {
-  "espana": true,
-  "provincia": "Tarragona",
-  "fecha": "2027-06-13"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Tritour Cambrils 2027 (Triathlon)"
  },
  "tritour-deltebre-2026": {
   "espana": true,
@@ -10204,9 +10214,9 @@
   "fecha": "2026-04-11"
  },
  "tritour-deltebre-2027": {
-  "espana": true,
-  "provincia": "Tarragona",
-  "fecha": "2027-04-10"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Tritour Deltebre 2027 (Triathlon)"
  },
  "tritour-el-pont-de-suert-2026": {
   "espana": true,
@@ -10214,14 +10224,14 @@
   "fecha": "2026-07-05"
  },
  "tritour-el-pont-de-suert-2027": {
-  "espana": true,
-  "provincia": "Lleida",
-  "fecha": "2027-06-27"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Tritour el Pont de Suert 2027 (Triathlon)"
  },
  "tritour-salou-2027": {
-  "espana": true,
-  "provincia": "Tarragona",
-  "fecha": "2027-05-08"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Tritour Salou 2027 (Triathlon)"
  },
  "tritour-tossa-de-mar-2026": {
   "espana": true,
@@ -10229,9 +10239,9 @@
   "fecha": "2026-09-12"
  },
  "tritour-tossa-de-mar-2027": {
-  "espana": true,
-  "provincia": "Girona",
-  "fecha": "2027-09-18"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Tritour Tossa de Mar 2027 (Triathlon)"
  },
  "trobada-autonomica-de-voluntariat": {
   "espana": true,
@@ -10239,9 +10249,9 @@
   "fecha": "2025-11-29"
  },
  "tudela-cycling-solidario-2027": {
-  "espana": true,
-  "provincia": "Navarra",
-  "fecha": "2027-02-13"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Tudela Cycling Solidario 2027 (Ciclismo)"
  },
  "tuejar-contra-el-cancer-2026": {
   "espana": true,
@@ -10858,9 +10868,9 @@
   "fecha": "2026-06-06"
  },
  "vi-half-gasteiz-2027": {
-  "espana": true,
-  "provincia": "Álava",
-  "fecha": "2027-06-05"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: VI Half Gasteiz 2027 (Triathlon)"
  },
  "vi-imperial-tarraco-trail-tarragona-2026": {
   "espana": false,
@@ -10868,9 +10878,9 @@
   "motivo": "fuera de España o sin provincia: VI Imperial Tàrraco Trail - Tarragona 2026 (None)"
  },
  "vi-infinitri-burriana-triathlon-festival": {
-  "espana": true,
-  "provincia": "Castellón",
-  "fecha": "2027-06-05"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: VI Infinitri Burriana Triathlon Festival (Triathlon)"
  },
  "vi-kos-xtreme-triathlon": {
   "espana": false,
@@ -11003,9 +11013,9 @@
   "fecha": "2026-10-10"
  },
  "vii-edicion-segura-xtreme-triathlon": {
-  "espana": true,
-  "provincia": "Gipuzkoa",
-  "fecha": "2027-05-08"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: VII Edicion Segura Extreme Triathlon (Triathlon)"
  },
  "vii-legua-cifontina": {
   "espana": true,
@@ -11053,9 +11063,9 @@
   "fecha": "2026-06-06"
  },
  "vii-zarautz-mollarri-zarautz": {
-  "espana": true,
-  "provincia": "Gipuzkoa",
-  "fecha": "2027-07-24"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: VII. Zarautz-mollarri-zarautz (Natacion)"
  },
  "viii-10k-la-salle-solidaria-alcoi-2027": {
   "espana": true,
@@ -11153,9 +11163,9 @@
   "motivo": "fuera de España o sin provincia: VIII Ultratrail Graderas Valle Vió 2026 (None)"
  },
  "viii-vallacuera-extreme-peralta": {
-  "espana": true,
-  "provincia": "Navarra",
-  "fecha": "2027-06-05"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: VIII Vallacuera Extreme Peralta (Ciclismo)"
  },
  "vilamarxant-contra-el-cancer-2026": {
   "espana": true,
@@ -12343,9 +12353,9 @@
   "fecha": "2026-05-09"
  },
  "xv-international-infinitri-113-triathlon-peniscola": {
-  "espana": true,
-  "provincia": "Castellón",
-  "fecha": "2027-04-25"
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: XV International Infinitri 113 Triathlon Peñíscola (Triathlon)"
  },
  "xv-legua-de-perales": {
   "espana": true,
