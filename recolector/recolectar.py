@@ -27,7 +27,7 @@ from fuentes import (chiplevante, fetacyl, runatica, somesport, soriatletismo, t
 from fuentes import (atletismoaragon, mychip, cronelec, crono4sports, cronorunner, cronosports, cursescat, dipualba, dorsal21, elitechip,
                      facv, faex, faib, fam, fca, fcatle, fdmvalencia, fga, fnaf, gesport, go321, hsports, iter5,
                      kirolprobak, lineadesalida, orycronsport, timingsys, xipgroc, youevent)
-from nucleo import circuitos, municipios, red
+from nucleo import circuitos, completar_distancias, municipios, red
 from nucleo.duplicados import deduplicar
 from nucleo.modelo import Carrera
 
@@ -204,6 +204,7 @@ def recolectar(dias: int, usar_cache: bool) -> dict:
     municipios.completar(de_circuitos, bajar)
     unicas = sorted(unicas + de_circuitos, key=lambda c: (c.fecha, c.hora or "99:99", c.nombre))
     informe["circuitos"] = {"firmes": sum(not c.fecha_estimada for c in de_circuitos), "estimadas": sum(c.fecha_estimada for c in de_circuitos)}
+    informe["distancias"] = completar_distancias.completar(unicas, desde)
     publicadas = [_con_id(c.a_dict(ahora)) for c in unicas]
     salida = {
         "version": 1,

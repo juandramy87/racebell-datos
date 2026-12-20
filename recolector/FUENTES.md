@@ -100,3 +100,11 @@ descartar «carrera y marcha solidaria»; catalán/gallego/euskera en `clasifica
 - `pasadas` en la salida: las corridas en los últimos 60 días, sacadas de la pasada anterior.
 - Sin confirmar en web oficial y por eso fuera: Nerja, Estepona, Cártama, Montilla, Arriate, Alcalá la Real, Cañada
   Rosal, Posadas, Aguilar, San Fernando (17/01), Alicún, Málaga (24/01) y Arquillos.
+
+## Distancias (20/12/2026)
+- RockTheSport y Sportmaniacs publican la distancia fuera del JSON-LD: la lee `nucleo/distancias.py`. RockTheSport dice
+  también el deporte: lo que es ciclismo, triatlón, natación o esquí sale del calendario.
+- A las demás carreras sin distancia se les abre su propia ficha (`nucleo/completar_distancias.py`), si el robots.txt lo
+  permite, y se recuerda en `datos/distancias-fichas.json`. Solo se guardan los kilómetros.
+- No la escriben en la ficha (cartel o PDF): Fetacyl, FGA, FAIB, Cronorunner, FAEX y casi toda Gesconchip y Dorsalchip.
+- Medido: de 439 de 1.606 carreras con distancia a 933 de 1.534 (sin los 72 eventos de otros deportes).

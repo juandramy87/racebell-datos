@@ -160,7 +160,7 @@ def km_desde_metros(metros: Optional[str]) -> list[float]:
 
 def distancias_del_nombre(nombre: str) -> list[float]:
     """«5Km y 10Km …» → [5, 10]; «Media Maratón» → [21.097]; «Maratón» → [42.195]."""
-    t = clave(nombre)
+    t = re.sub(r"\b(per|por|a favor de?) la marato\b|\bmarato (de )?(tv ?3|3 ?cat)\b", "", clave(nombre))  # la colecta de TV3
     kms = [float(x.replace(",", ".")) for x in re.findall(r"\b(\d{1,3}(?:[.,]\d)?) ?km?\b", t)]
     if re.search(r"\b(media|medio|mitja|mitja) maraton|\bmitja marato\b|\bmeia maratona\b", t):
         kms.append(21.097)

@@ -7,7 +7,7 @@ import re
 from datetime import datetime
 from typing import Optional
 
-from nucleo import normalizar as nz
+from nucleo import distancias, normalizar as nz
 from nucleo.modelo import Carrera, Fuente
 
 
@@ -24,11 +24,12 @@ def eventos(html: str) -> list[dict]:
 
 
 def recortar(datos: bytes) -> bytes:
-    """Deja de una ficha solo los bloques JSON-LD y el og:title: lo único que se lee. Así ni la caché
+    """Deja de una ficha solo los bloques JSON-LD, el og:title y las distancias que publica: lo único que se lee. Así ni la caché
     ni las muestras guardan nada más de la página (listas de inscritos, comentarios…)."""
     html = datos.decode("utf-8", "replace")
     trozos = re.findall(r'<script[^>]*type="application/ld\+json"[^>]*>.*?</script>', html, re.S)
     trozos += re.findall(r'<meta[^>]*property="og:title"[^>]*>', html)
+    trozos += [t for t in [distancias.etiqueta(html)] if t]
     return ("<html><head>\n" + "\n".join(trozos) + "\n</head></html>\n").encode()
 
 
@@ -49,6 +50,9 @@ def leer_ficha(contenido: bytes | str, url: str, fuente_id: str, provincia_si_fa
     a_pie, modalidad = nz.clasificar(nombre, ev.get("sport") or "")
     if not a_pie:
         return None, f"no es a pie: {nombre}"
+    extra = distancias.de_ficha(html)
+    if distancias.otro_deporte(extra["deporte"], nombre):
+        return None, f"no es a pie: {nombre} ({', '.join(extra['deporte'])})"
     lugar = ev.get("location") or {}
     lugar = lugar[0] if isinstance(lugar, list) else lugar
     direccion = lugar.get("address") or {}
@@ -70,7 +74,7 @@ def leer_ficha(contenido: bytes | str, url: str, fuente_id: str, provincia_si_fa
         poblacion=municipio[0] if municipio else nz.poblacion(direccion.get("addressLocality")),
         provincia=provincia,
         modalidad=modalidad,
-        distancias_km=nz.distancias_del_nombre(nombre),
+        distancias_km=distancias.juntar(nz.distancias_del_nombre(nombre), extra["km"]),
         url_inscripcion=url,
     )
     imagen = ev.get("image")

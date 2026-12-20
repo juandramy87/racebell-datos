@@ -50,7 +50,7 @@ jobs:
         run: |
           git config user.name "racebell-bot"
           git config user.email "racebell-bot@users.noreply.github.com"
-          git add datos/municipios.json datos/rockthesport-vistos.json datos/sportmaniacs-provincias.json datos/carreras.json datos/informe.json
+          git add datos/municipios.json datos/rockthesport-vistos.json datos/sportmaniacs-provincias.json datos/distancias-fichas.json datos/carreras.json datos/informe.json
           if ! git diff --cached --quiet; then
             git commit -m "Recolector: datos del $(date +%F)"
             # Si entretanto alguien ha subido código, se coloca encima y se reintenta.
