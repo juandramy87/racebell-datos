@@ -216,6 +216,11 @@
   "lat": 39.8532,
   "lon": 3.1213
  },
+ "aleixar l 039|tarragona": {
+  "provincia": "Tarragona",
+  "lat": 41.201,
+  "lon": 1.0452
+ },
  "alella|barcelona": {
   "provincia": "Barcelona",
   "lat": 41.4956,
@@ -2880,6 +2885,7 @@
   "lat": 39.6832,
   "lon": -3.7728
  },
+ "morcin|asturias": null,
  "morella|castellon": null,
  "moriles|cordoba": {
   "provincia": "Córdoba",
@@ -3425,6 +3431,7 @@
   "lat": 37.3874,
   "lon": -4.7716
  },
+ "puente la reina|navarra": null,
  "puerto de la cruz|santa cruz de tenerife": {
   "provincia": "Santa Cruz de Tenerife",
   "lat": 28.4159,
@@ -3549,6 +3556,11 @@
   "provincia": "Tarragona",
   "lat": 41.1304,
   "lon": 0.9619
+ },
+ "riudecols|tarragona": {
+  "provincia": "Tarragona",
+  "lat": 41.1681,
+  "lon": 0.9746
  },
  "roche|murcia": {
   "provincia": "Murcia",
