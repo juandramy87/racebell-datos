@@ -467,6 +467,11 @@
   "lat": 43.1214,
   "lon": -2.7694
  },
+ "arenas|malaga": {
+  "provincia": "Málaga",
+  "lat": 36.816,
+  "lon": -4.0442
+ },
  "arguisuelas|cuenca": null,
  "arizgoiti|bizkaia": {
   "provincia": "Bizkaia",
@@ -716,6 +721,11 @@
   "provincia": "Girona",
   "lat": 42.0811,
   "lon": 3.0944
+ },
+ "belmez|cordoba": {
+  "provincia": "Córdoba",
+  "lat": 38.2724,
+  "lon": -5.2079
  },
  "belmonte|cuenca": {
   "provincia": "Cuenca",
@@ -1032,6 +1042,11 @@
   "provincia": "Baleares",
   "lat": 39.4313,
   "lon": 3.0198
+ },
+ "canada rosal|sevilla": {
+  "provincia": "Sevilla",
+  "lat": 37.5977,
+  "lon": -5.2104
  },
  "cangas de onis|asturias": null,
  "cantillana|sevilla": {
@@ -2259,6 +2274,11 @@
   "lat": 39.5778,
   "lon": -0.3264
  },
+ "la puebla de los infantes|sevilla": {
+  "provincia": "Sevilla",
+  "lat": 37.7807,
+  "lon": -5.3894
+ },
  "la rinconada|sevilla": {
   "provincia": "Sevilla",
   "lat": 37.4867,
@@ -3231,6 +3251,11 @@
   "lat": 37.2307,
   "lon": -3.628
  },
+ "penaflor|sevilla": {
+  "provincia": "Sevilla",
+  "lat": 37.7084,
+  "lon": -5.3457
+ },
  "penarroya pueblonuevo|cordoba": {
   "provincia": "Córdoba",
   "lat": 38.3026,
@@ -3726,6 +3751,11 @@
   "provincia": "Madrid",
   "lat": 40.5474,
   "lon": -3.6261
+ },
+ "san sebastian|gipuzkoa": {
+  "provincia": "Gipuzkoa",
+  "lat": 43.3224,
+  "lon": -1.9839
  },
  "sanlucar de guadiana|huelva": {
   "provincia": "Huelva",

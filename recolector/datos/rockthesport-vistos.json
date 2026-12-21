@@ -10576,6 +10576,11 @@
   "andaluza": true,
   "fecha": "2025-11-30"
  },
+ "v-funcional-games-los-pinos": {
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: V Funcional Games Los Pinos"
+ },
  "v-gran-fondo-jaen-paraiso-interior-2027": {
   "espana": false,
   "v3": true,
