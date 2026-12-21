@@ -51,7 +51,7 @@ def _orden(c: Carrera) -> tuple:
     prioridad = PRIORIDAD.index(c.fuente.id) if c.fuente.id in PRIORIDAD else len(PRIORIDAD)
     # Las anunciadas (apuntadas a mano desde la web oficial) nunca mandan sobre una plataforma.
     # Las de un calendario de club (carmonapaez), tampoco: no son la inscripción.
-    return ({"anunciadas": 1, "carmonapaez": 2}.get(c.fuente.id, 0), c.inscripcion_hasta is None, c.poblacion is None, prioridad)
+    return ({"anunciadas": 1, "carmonapaez": 2, "gotrail": 3}.get(c.fuente.id, 0), c.inscripcion_hasta is None, c.poblacion is None, prioridad)
 
 
 def unir(grupo: list[Carrera]) -> Carrera:

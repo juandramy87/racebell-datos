@@ -108,3 +108,15 @@ descartar «carrera y marcha solidaria»; catalán/gallego/euskera en `clasifica
   permite, y se recuerda en `datos/distancias-fichas.json`. Solo se guardan los kilómetros.
 - No la escriben en la ficha (cartel o PDF): Fetacyl, FGA, FAIB, Cronorunner, FAEX y casi toda Gesconchip y Dorsalchip.
 - Medido: de 439 de 1.606 carreras con distancia a 933 de 1.534 (sin los 72 eventos de otros deportes).
+
+## Carreras que faltaban frente a otro calendario (21/12/2026)
+Se midió qué carreras salían en otro calendario y no en Racebell (solo como pista: no se copia nada de él). Lectores nuevos:
+
+| Fuente | Zona | Listado | Notas |
+|---|---|---|---|
+| **Masatletismo Inscripciones** (`masatletismo`) | Córdoba, Sevilla | `masatletismoinscripciones.com/carreras` + ficha de cada prueba (Fecha, Hora, Provincia, Localidad, Distancia). robots prohíbe /admin/, /api/, /pago/, /mi-cuenta/ | Fuera senderismo, nordic, dorsal 0, menores e híbridas. ~20 pruebas |
+| **Atletismo Vélez** (`atletismovelez`) | Vélez-Málaga, Torre del Mar, Arenas | `atletismovelez.es/carreras/` (pestaña «Próximas», fecha en el extracto) + cabecera de la ficha (hora, km) | 4 carreras del club |
+| **GoTrail** (`gotrail`) | Toda España (trail, montaña, cross, alguna urbana) | `gotrail.run/calendario-montana/espana?page=N`: JSON-LD `ItemList` (fecha, localidad, coordenadas, distancias en la descripción). Provincia por el municipio del INE | Es un calendario-agregador: en `duplicados.py` pierde frente a cualquier otra fuente. Se descartan las localidades con nombre castellanizado que no casan con el INE (Yurre, Mieres…) |
+
+Descartadas: **FAA Live** (`web.faalive.com`) sigue siendo una app Blazor que solo lee la API interna de `manager.faalive.com`
+(nada en el HTML). `masatletismo.com` (blog) y `clubcarmonapaez`, `cruzandolameta`, `deportime`, `time2run` ya estaban.

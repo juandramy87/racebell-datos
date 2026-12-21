@@ -27,6 +27,7 @@ from fuentes import (chiplevante, fetacyl, runatica, somesport, soriatletismo, t
 from fuentes import (atletismoaragon, mychip, cronelec, crono4sports, cronorunner, cronosports, cursescat, dipualba, dorsal21, elitechip,
                      facv, faex, faib, fam, fca, fcatle, fdmvalencia, fga, fnaf, gesport, go321, hsports, iter5,
                      kirolprobak, lineadesalida, orycronsport, timingsys, xipgroc, youevent)
+from fuentes import (atletismovelez, gotrail, masatletismo)  # carreras que faltaban (21/12/2026)
 from nucleo import circuitos, completar_distancias, municipios, red
 from nucleo.duplicados import deduplicar
 from nucleo.modelo import Carrera
@@ -75,6 +76,10 @@ def recolectar(dias: int, usar_cache: bool) -> dict:
                                                         u, usar_cache=usar_cache, recortar=r))),
         (olarivers.ID, lambda: olarivers.leer(bajar(olarivers.URL))),
         (montur.ID, lambda: montur.leer(bajar(montur.URL))),
+        (masatletismo.ID, lambda: masatletismo.leer(bajar(masatletismo.URL), descargar_ficha=bajar)),
+        (atletismovelez.ID, lambda: atletismovelez.leer(bajar(atletismovelez.URL), descargar_ficha=bajar)),
+        (gotrail.ID, lambda: gotrail.leer(lambda u: red.descargar(u, usar_cache=usar_cache, recortar=jsonld.recortar),
+                                          hasta=hasta)),
         (cruzandolameta.ID, lambda: cruzandolameta.leer(bajar(cruzandolameta.URL))),
         (tucarrera.ID, lambda: tucarrera.leer(bajar(tucarrera.URL))),
         (ruta091.ID, lambda: ruta091.leer(bajar(ruta091.URL))),
@@ -254,6 +259,10 @@ def aplicar_carteles(carreras: list[Carrera]) -> int:
     for c in carreras:
         dato = carteles.get(c.cartel or "")
         if not dato:
+            continue
+        if set(dato) == {"distancias_km"}:  # del cartel solo se ha leído la distancia: lo demás no se toca
+            c.distancias_km = [float(x) for x in dato["distancias_km"]]
+            aplicados += 1
             continue
         for campo in ("nombre", "poblacion", "provincia", "hora", "modalidad", "url_inscripcion", "estado_fuente"):
             if dato.get(campo):

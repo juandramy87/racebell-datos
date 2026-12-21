@@ -652,6 +652,78 @@
    "estado_inscripcion": "desconocido",
    "nota": "Nota del Ayuntamiento de Málaga recogida por Vivir Ediciones. Donativo de 8 €.",
    "comprobado": "2026-12-18"
+  },
+  {
+   "nombre": "TotalEnergies Maratón Murcia Costa Cálida 2027",
+   "fecha": "2027-02-07",
+   "poblacion": "Murcia",
+   "provincia": "Murcia",
+   "distancias_km": [
+    42.195,
+    21.097,
+    5
+   ],
+   "modalidad": "asfalto",
+   "url_oficial": "https://www.maratonmurcia.com/",
+   "estado_inscripcion": "desconocido",
+   "nota": "Web oficial: «07-FEB-2027»; maratón, media maratón y 5K popular.",
+   "comprobado": "2026-12-21"
+  },
+  {
+   "nombre": "Medio Maratón de Madrid 2027",
+   "fecha": "2027-04-04",
+   "poblacion": "Madrid",
+   "provincia": "Madrid",
+   "distancias_km": [
+    21.097
+   ],
+   "modalidad": "asfalto",
+   "url_oficial": "https://www.mediomaratonmadrid.es/",
+   "estado_inscripcion": "desconocido",
+   "nota": "Web oficial: «04 · 04 · 2027».",
+   "comprobado": "2026-12-21"
+  },
+  {
+   "nombre": "Medio Maratón Valencia 2027",
+   "fecha": "2027-10-24",
+   "poblacion": "Valencia",
+   "provincia": "Valencia",
+   "distancias_km": [
+    21.097
+   ],
+   "modalidad": "asfalto",
+   "url_oficial": "https://www.valenciaciudaddelrunning.com/medio/",
+   "estado_inscripcion": "desconocido",
+   "nota": "Web oficial: cabecera «24-OCT-2027».",
+   "comprobado": "2026-12-21"
+  },
+  {
+   "nombre": "62 Behobia-San Sebastián 2027",
+   "fecha": "2027-11-14",
+   "poblacion": "San Sebastián",
+   "provincia": "Gipuzkoa",
+   "distancias_km": [
+    20
+   ],
+   "modalidad": "asfalto",
+   "url_oficial": "https://www.behobia-sansebastian.com/",
+   "estado_inscripcion": "desconocido",
+   "nota": "Web oficial: «62 2027.11.14» junto a la cuenta atrás. Sale de Behobia (Irun) y llega a San Sebastián.",
+   "comprobado": "2026-12-21"
+  },
+  {
+   "nombre": "Maratón Valencia 2027",
+   "fecha": "2027-12-05",
+   "poblacion": "Valencia",
+   "provincia": "Valencia",
+   "distancias_km": [
+    42.195
+   ],
+   "modalidad": "asfalto",
+   "url_oficial": "https://www.valenciaciudaddelrunning.com/maraton/",
+   "estado_inscripcion": "desconocido",
+   "nota": "Web oficial: «5-DIC-2027», «se celebrará el 5 de diciembre».",
+   "comprobado": "2026-12-21"
   }
  ],
  "sin_fecha": [

@@ -131,3 +131,126 @@ def sesca(pagina: str) -> list[Corredor]:
             puesto=int(celdas[0]), nombre=nombre, tiempo=segundos(celdas[con_tiempo]), dorsal=celdas[con_tiempo - 1],
             puesto_categoria=int(celdas[1]) if (celdas[1] or "").isdigit() else None, club=nombre_propio(celdas[4])))
     return sorted(salida, key=lambda c: c.puesto)
+
+
+def _tiempo_estricto(texto: object) -> Optional[int]:
+    """Solo «HH:MM:SS» o «MM:SS» (con centésimas o no): basura como «5124095576030:05:55.21» no vale."""
+    s = str(texto or "").strip()
+    return segundos(s) if re.fullmatch(r"(?:\d{1,2}:)?\d{1,2}:\d{2}(?:[.,]\d+)?", s) else None
+
+
+def _sexo(texto: object) -> Optional[str]:
+    s = str(texto or "").strip().casefold()
+    return {"1": "M", "m": "M", "masculino": "M", "hombre": "M", "2": "F", "f": "F", "femenino": "F", "mujer": "F"}.get(s)
+
+
+def metas_dorsalchip(pagina: str) -> list[str]:
+    """Rutas de los JSON de meta de la ficha de Dorsalchip (sin los filtrados por categoría ni los puntos intermedios)."""
+    rutas = []
+    for a in re.findall(r"<a\b[^>]*class='VerControlDePaso'[^>]*>", pagina):
+        ruta = re.search(r"ruta='([^']+)'", a)
+        if ruta and re.search(r"nombrepunto='META'", a) and ruta[1] not in rutas:
+            rutas.append(ruta[1].replace("\\", "/"))
+    return rutas
+
+
+# Categorías infantiles: si una carrera de Dorsalchip mezcla todas las distancias en un solo listado sin decir la
+# distancia, los niños (que corren mucho menos) se quitan para que el puesto de los adultos tenga sentido.
+_MENORES = re.compile(r"\b(?:chupete|biber[oó]n|mini|pre-?benjam[ií]n|benjam[ií]n|alev[ií]n|infantil|sub-?(?:6|8|10|12|14))\b", re.I)
+
+
+def dorsalchip(filas: list[dict]) -> list[Modalidad]:
+    """JSON de meta de Dorsalchip. Todas las distancias van en una sola lista ordenada por tiempo; la distancia va al
+    principio de «prueba» («10KM SENIOR Masculino»). Se separa por distancia y se numera el puesto dentro de cada una."""
+    grupos: dict[str, list[tuple[int, dict]]] = {}
+    for x in filas:
+        prueba = limpio(x.get("prueba")) or ""
+        m = re.match(r"(\d{1,3}(?:[.,]\d{1,3})?\s*K(?:M|MS)?)\b\s*(.*)", prueba, re.I)
+        distancia, resto = (m[1].upper().replace(" ", ""), m[2]) if m else ("", prueba)
+        if not distancia and _MENORES.search(resto):
+            continue
+        if not str(x.get("posicion") or "").isdigit() or str(x.get("penalizacion") or "").strip():
+            continue
+        grupos.setdefault(distancia, []).append((int(x["posicion"]), x))
+    salida = []
+    for distancia, lista in grupos.items():
+        corredores = []
+        for _, x in sorted(lista, key=lambda t: t[0]):
+            tiempo, nombre = _tiempo_estricto(x.get("tiempo")), nombre_propio(x.get("nombre"))
+            if not tiempo or not nombre:
+                continue
+            prueba = limpio(x.get("prueba")) or ""
+            sexo = re.search(r"\b(masculino|femenino)\s*$", prueba, re.I)
+            categoria = re.sub(r"^\d{1,3}(?:[.,]\d{1,3})?\s*K(?:M|MS)?\b\s*", "", prueba, flags=re.I)
+            categoria = re.sub(r"\s*\b(?:masculino|femenino)\s*$", "", categoria, flags=re.I).strip() or None
+            corredores.append(Corredor(
+                puesto=len(corredores) + 1, nombre=nombre, tiempo=tiempo, dorsal=limpio(x.get("dorsal")),
+                sexo=_sexo(sexo[1]) if sexo else None, categoria=categoria,
+                puesto_categoria=int(x["posicionprueba"]) if str(x.get("posicionprueba") or "").isdigit() else None,
+                club=nombre_propio(x.get("club"))))
+        # Junto a distancias con nombre, lo que no lo trae suelen ser carreras de niños u otras pruebas.
+        nombre = distancia or ("Otras categorías" if len(grupos) > 1 else "")
+        salida.append(Modalidad(nombre, km_de(distancia, 0) if distancia else None, corredores))
+    return sorted(salida, key=lambda m: -(m.km or 0))
+
+
+def eventos_lineadesalida(pagina: str) -> list[tuple[int, str]]:
+    """Las distancias de la carrera, del selector «Seleccionar evento» de la página de resultados."""
+    bloque = re.search(r'<select[^>]*id="formSelectEvento".*?</select>', pagina, re.S)
+    return [(int(i), limpio(n) or "") for i, n in re.findall(r'<option value="(\d+)"[^>]*>(.*?)</option>', bloque[0] if bloque else "", re.S)]
+
+
+def lineadesalida(filas: list[dict]) -> list[Corredor]:
+    """JSON de la tabla de resultados de Línea de Salida. Sin puesto (0) son retirados o descalificados."""
+    salida = []
+    for x in filas:
+        nombre = " ".join(n for n in (nombre_propio(x.get("nombre")), nombre_propio(x.get("apellidos"))) if n)
+        tiempo = _tiempo_estricto(x.get("tiempo_final"))
+        if not x.get("posicion") or not nombre or not tiempo:
+            continue
+        salida.append(Corredor(
+            puesto=int(x["posicion"]), nombre=nombre, tiempo=tiempo, neto=_tiempo_estricto(x.get("tiempo_real")),
+            dorsal=str(x["dorsal"]) if x.get("dorsal") else None, sexo=_sexo(x.get("sexo")), categoria=limpio(x.get("categoria")),
+            puesto_categoria=x.get("pos_categoria") or None, club=nombre_propio(x.get("club"))))
+    return sorted(salida, key=lambda c: c.puesto)
+
+
+def _tiempo_wiclax(texto: object) -> Optional[int]:
+    """«00h08'23,1» o «01h02'03» → segundos; «Abandono», «Descalificado»… → None."""
+    m = re.fullmatch(r"(\d{1,2})h(\d{2})'(\d{2})(?:[,.]\d+)?", str(texto or "").strip())
+    return (int(m[1]) * 3600 + int(m[2]) * 60 + int(m[3])) or None if m else None
+
+
+def _nombre_wiclax(texto: object) -> Optional[str]:
+    """«APELLIDOS, NOMBRE» → «Nombre Apellidos»."""
+    s = str(texto or "")
+    if s.count(",") == 1:
+        apellidos, nombre = s.split(",")
+        s = f"{nombre} {apellidos}"
+    return nombre_propio(s)
+
+
+def wiclax(xml: bytes) -> list[Modalidad]:
+    """Archivo .clax de Wiclax (el que carga su visor público G-Live): <E> son los inscritos (dorsal, nombre, club, sexo,
+    categoría, recorrido) y <R> las llegadas (dorsal y tiempo). Se ordena por tiempo dentro de cada recorrido; los
+    recorridos de niños no se publican."""
+    import xml.etree.ElementTree as ET
+
+    raiz = ET.fromstring(xml.decode("utf-8-sig", "replace").lstrip("\ufeff"))
+    inscritos = {e.get("d"): e for e in raiz.iter("E") if e.get("d")}
+    km = {p.get("nom") or "": (float(p.get("distance") or 0) / 1000) for p in raiz.iter("Pcs")}
+    llegadas: dict[str, list[tuple[int, ET.Element]]] = {}
+    for r in raiz.iter("R"):
+        e, tiempo = inscritos.get(r.get("d")), _tiempo_wiclax(r.get("t"))
+        if e is None or not tiempo or not nombre_propio(e.get("n")):
+            continue
+        llegadas.setdefault(e.get("p") or "", []).append((tiempo, e))
+    adultos = {r: l for r, l in llegadas.items()
+               if not re.search(r"\b(?:sub[\s-]?\d{1,2}|chupete|biber[oó]n|benjam|alev[ií]n|infantil|cadete|juvenil|escolar|menores|peques)", r, re.I)}
+    salida = []
+    for recorrido, lista in adultos.items():
+        corredores = [Corredor(puesto=i, nombre=_nombre_wiclax(e.get("n")), tiempo=t, dorsal=e.get("d"), sexo=_sexo(e.get("x")),
+                               categoria=limpio(e.get("ca")), club=nombre_propio(e.get("c")))
+                      for i, (t, e) in enumerate(sorted(lista, key=lambda x: x[0]), 1)]
+        salida.append(Modalidad(recorrido if len(adultos) > 1 else "", km_de(recorrido, km.get(recorrido, 0)), corredores))
+    return sorted(salida, key=lambda m: -(m.km or 0))
