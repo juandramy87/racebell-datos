@@ -95,22 +95,6 @@
 ],
 "visto": "2026-12-20"
 },
-"https://alcanzatumeta.es/vi-carrera-solidaria-virgen-de-los-dolores-ricote-2027": {
-"km": [
-6.0,
-10.0,
-15.0,
-21.097
-],
-"visto": "2026-12-20"
-},
-"https://alcanzatumeta.es/vi-trail-majal-blanco": {
-"km": [
-14.0,
-24.0
-],
-"visto": "2026-12-20"
-},
 "https://alcanzatumeta.es/vii-backyard-los-montesinos-2027": {
 "km": [],
 "visto": "2026-12-20"
@@ -519,10 +503,6 @@
 "km": [],
 "visto": "2026-12-21"
 },
-"https://gotrail.run/es/carrera/bestial-race-tenerife": {
-"km": [],
-"visto": "2026-12-21"
-},
 "https://gotrail.run/es/carrera/campionato-xunta-de-galicia-de-campo-a-traves-absoluto": {
 "km": [],
 "visto": "2026-12-21"
@@ -540,10 +520,6 @@
 14.0,
 25.0
 ],
-"visto": "2026-12-21"
-},
-"https://gotrail.run/es/carrera/carrera-del-ebro": {
-"km": [],
 "visto": "2026-12-21"
 },
 "https://gotrail.run/es/carrera/carrera-pedestre-sierra-de-marmolejo": {
@@ -683,10 +659,6 @@
 "km": [],
 "visto": "2026-12-21"
 },
-"https://gotrail.run/es/carrera/cxm-sierras-de-baena": {
-"km": [],
-"visto": "2026-12-21"
-},
 "https://gotrail.run/es/carrera/cxm-vertical-el-saliente": {
 "km": [],
 "visto": "2026-12-21"
@@ -745,6 +717,16 @@
 "km": [],
 "visto": "2026-12-21"
 },
+"https://gotrail.run/es/carrera/los-102-de-la-comarca-soliss": {
+"km": [
+5.0,
+7.0,
+13.0,
+25.0,
+28.0
+],
+"visto": "2026-12-21"
+},
 "https://gotrail.run/es/carrera/lupiana-trail": {
 "km": [],
 "visto": "2026-12-21"
@@ -757,22 +739,11 @@
 "km": [],
 "visto": "2026-12-21"
 },
-"https://gotrail.run/es/carrera/pels-camins-dels-matxos": {
-"km": [
-3.862,
-4.0,
-5.0,
-6.0,
-9.0,
-14.0
-],
-"visto": "2026-12-21"
-},
 "https://gotrail.run/es/carrera/prova-de-lliga-cxm-femecv-banyeres-de-mariola": {
 "km": [],
 "visto": "2026-12-21"
 },
-"https://gotrail.run/es/carrera/san-bartolo-trail": {
+"https://gotrail.run/es/carrera/runthrough-trails-girona": {
 "km": [],
 "visto": "2026-12-21"
 },
@@ -785,6 +756,14 @@
 "visto": "2026-12-21"
 },
 "https://gotrail.run/es/carrera/sant-silvestre-manresana": {
+"km": [],
+"visto": "2026-12-21"
+},
+"https://gotrail.run/es/carrera/sobrepuny-trail": {
+"km": [],
+"visto": "2026-12-21"
+},
+"https://gotrail.run/es/carrera/subida-al-raco-de-la-morera": {
 "km": [],
 "visto": "2026-12-21"
 },
@@ -972,6 +951,20 @@
 "km": [],
 "visto": "2026-12-20"
 },
+"https://inscripciones.croniussport.es/inscripcion/v-sierra-de-aracena-trail/": {
+"km": [
+25.0,
+70.0
+],
+"visto": "2026-12-21"
+},
+"https://inscripciones.croniussport.es/inscripcion/viii-cxm-cumbres-crucenas/": {
+"km": [
+12.2,
+21.0
+],
+"visto": "2026-12-21"
+},
 "https://inscripciones.cronorunner.com/evento/14-sant-silvestre-solidaria-alginet": {
 "km": [],
 "visto": "2026-12-20"
@@ -1083,6 +1076,12 @@
 "km": [],
 "visto": "2026-12-20"
 },
+"https://montureventos.com/eventos/vi-cxm-sabina-milenaria/": {
+"km": [
+16.0
+],
+"visto": "2026-12-21"
+},
 "https://montureventos.com/eventos/xx-san-silvestre-albojense/": {
 "km": [
 4.2
@@ -1162,13 +1161,6 @@
 "km": [
 15.5,
 23.0
-],
-"visto": "2026-12-20"
-},
-"https://olarivers.com/eventos/xiii-cxm-alhaurin-de-la-torre-la-conquista-del-paraiso/": {
-"km": [
-12.63,
-25.0
 ],
 "visto": "2026-12-20"
 },
@@ -1461,10 +1453,6 @@
 "visto": "2026-12-20"
 },
 "https://www.avaibooksports.com/inscripcion/xxv-carrera-de-navidad-xii-legua-las-4-torres-villa-de-paredes/": {
-"km": [],
-"visto": "2026-12-20"
-},
-"https://www.avaibooksports.com/inscripcion/xxvi-cross-popular-de-reyes-de-tordesillas/": {
 "km": [],
 "visto": "2026-12-20"
 },
@@ -1778,12 +1766,6 @@
 ],
 "visto": "2026-12-20"
 },
-"https://www.cronofinisher.com/evento/ix-san-silvestre-talaverana/": {
-"km": [
-6.8
-],
-"visto": "2026-12-20"
-},
 "https://www.cronofinisher.com/evento/v-carrera-por-montana-de-valencia-del-ventoso/": {
 "km": [
 10.0,
@@ -1903,10 +1885,6 @@
 "km": [],
 "visto": "2026-12-20"
 },
-"https://www.dorsalchip.es/carrera/2027/1/10/XIII_CxM_Alhaurin_de_la_Torre_La_Conquista_del_Paraiso.aspx": {
-"km": [],
-"visto": "2026-12-20"
-},
 "https://www.dorsalchip.es/carrera/2027/1/17/XXXIV_CARRERA_POPULAR_RUTA_CARLOS_III.aspx": {
 "km": [],
 "visto": "2026-12-20"
@@ -1971,6 +1949,22 @@
 "km": [],
 "visto": "2026-12-20"
 },
+"https://www.dorsalchip.es/carrera/2027/2/6/CxM_Acebuche_Kids.aspx": {
+"km": [],
+"visto": "2026-12-21"
+},
+"https://www.dorsalchip.es/carrera/2027/2/7/Carrera_Vertical_Acebuche_Kids_y_CV_Subida_a_las_Cruces.aspx": {
+"km": [],
+"visto": "2026-12-21"
+},
+"https://www.dorsalchip.es/carrera/2027/2/7/XIV_Carrera_Popular_La_Fundacional.aspx": {
+"km": [],
+"visto": "2026-12-21"
+},
+"https://www.dorsalchip.es/carrera/2027/3/13/VIII_CxM_Tajo_Negro_Kids.aspx": {
+"km": [],
+"visto": "2026-12-21"
+},
 "https://www.dorsalchip.es/carrera/2027/3/13/XXII_HOLE_Cxm_Trail_2027.aspx": {
 "km": [],
 "visto": "2026-12-20"
@@ -1999,9 +1993,17 @@
 "km": [],
 "visto": "2026-12-20"
 },
+"https://www.dorsalchip.es/carrera/2027/4/25/CxM_Tolox.aspx": {
+"km": [],
+"visto": "2026-12-21"
+},
 "https://www.dorsalchip.es/carrera/2027/4/3/III_CXM_ALFARNATRAIL.aspx": {
 "km": [],
 "visto": "2026-12-20"
+},
+"https://www.dorsalchip.es/carrera/2027/4/3/XII_Carrera_del_Esparrago.aspx": {
+"km": [],
+"visto": "2026-12-21"
 },
 "https://www.dorsalchip.es/carrera/2027/6/12/Backyard_Ultra_Tragamillas.aspx": {
 "km": [],
@@ -2085,15 +2087,6 @@
 ],
 "visto": "2026-12-20"
 },
-"https://www.elitechip.net/es/competiciones/iii-travessa-mallorca-serra-de-tramuntana-2027": {
-"km": [
-21.0975,
-40.1,
-71.4,
-116.4
-],
-"visto": "2026-12-20"
-},
 "https://www.elitechip.net/es/competiciones/lluc-trail-xiv-cxm-escorca-2027": {
 "km": [
 12.0
@@ -2126,13 +2119,6 @@
 4.5,
 7.5,
 10.5
-],
-"visto": "2026-12-20"
-},
-"https://www.elitechip.net/es/competiciones/v-cross-urba-nocturn-vila-de-sineu-2027": {
-"km": [
-3.0,
-6.0
 ],
 "visto": "2026-12-20"
 },
@@ -2644,6 +2630,12 @@
 ],
 "visto": "2026-12-20"
 },
+"https://www.lineadesalida.net/carreras/iii-cross-solidario-vedruna": {
+"km": [
+5.0
+],
+"visto": "2026-12-21"
+},
 "https://www.lineadesalida.net/carreras/iv-campillo-corre-que-te-pillo": {
 "km": [
 3.0
@@ -2653,13 +2645,6 @@
 "https://www.lineadesalida.net/carreras/iv-run-fun-fest-campoamor": {
 "km": [
 5.1
-],
-"visto": "2026-12-20"
-},
-"https://www.lineadesalida.net/carreras/ix-trail-de-alumbres": {
-"km": [
-12.0,
-72.0
 ],
 "visto": "2026-12-20"
 },

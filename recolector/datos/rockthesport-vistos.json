@@ -78,6 +78,11 @@
   "v3": true,
   "motivo": "fuera de España o sin provincia: La Pica Pedalada Hivernal 2027 (None)"
  },
+ "-media-maraton-pamplona-iruna-2027": {
+  "espana": true,
+  "provincia": "Navarra",
+  "fecha": "2027-05-09"
+ },
  "-medio-maraton-san-sebastian-rural-kutxa-": {
   "espana": true,
   "provincia": "Gipuzkoa",
@@ -87,6 +92,11 @@
   "espana": true,
   "provincia": "Gipuzkoa",
   "fecha": "2027-10-03"
+ },
+ "-os-21-do-camino": {
+  "espana": true,
+  "provincia": "Lugo",
+  "fecha": "2027-06-19"
  },
  "-pirates-race-iv-campeonato-de-espana-aoco-y-iv-edicion-cortes-de-pa": {
   "espana": true,
@@ -4953,6 +4963,11 @@
   "provincia": "Tarragona",
   "fecha": "2025-12-08"
  },
+ "i-desfile-flamenca-castilleja-de-la-cuesta": {
+  "espana": true,
+  "provincia": "Sevilla",
+  "fecha": "2027-01-24"
+ },
  "i-duatlon-ciudad-de-la-laguna": {
   "espana": false,
   "motivo": "fuera de España o sin provincia: I Duatlon Ciudad de la Laguna (None)"
@@ -6842,6 +6857,11 @@
   "espana": true,
   "provincia": "Gipuzkoa",
   "fecha": "2026-02-22"
+ },
+ "lezo-jaizkibel-mendi-lasterketa-2027": {
+  "espana": true,
+  "provincia": "Gipuzkoa",
+  "fecha": "2027-02-21"
  },
  "li-san-silbestre-beasain": {
   "espana": true,

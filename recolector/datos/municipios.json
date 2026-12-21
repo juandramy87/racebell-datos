@@ -165,6 +165,11 @@
   "lat": 40.482,
   "lon": -3.364
  },
+ "alcala del valle|cadiz": {
+  "provincia": "Cádiz",
+  "lat": 36.9044,
+  "lon": -5.1721
+ },
  "alcala la real|jaen": {
   "provincia": "Jaén",
   "lat": 37.462,
@@ -211,6 +216,7 @@
   "lat": 40.3493,
   "lon": -3.8284
  },
+ "alcudia de veo|castellon": null,
  "alcudia|baleares": {
   "provincia": "Baleares",
   "lat": 39.8532,
@@ -4224,6 +4230,11 @@
   "lat": 40.8277,
   "lon": -3.5383
  },
+ "torrelavit|barcelona": {
+  "provincia": "Barcelona",
+  "lat": 41.4433,
+  "lon": 1.7267
+ },
  "torrelodones|madrid": {
   "provincia": "Madrid",
   "lat": 40.5763,
@@ -4445,6 +4456,11 @@
   "provincia": "Toledo",
   "lat": 40.1506,
   "lon": -4.1136
+ },
+ "verin|ourense": {
+  "provincia": "Ourense",
+  "lat": 41.8955,
+  "lon": -7.4181
  },
  "vicar|almeria": {
   "provincia": "Almería",
