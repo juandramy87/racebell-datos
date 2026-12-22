@@ -2594,6 +2594,11 @@
   "provincia": "Valencia",
   "fecha": "2026-10-04"
  },
+ "carnival-cuerva-run": {
+  "espana": true,
+  "provincia": "Murcia",
+  "fecha": "2027-01-23"
+ },
  "carrera-aguila-race-2026": {
   "espana": true,
   "provincia": "Segovia",
@@ -5444,6 +5449,11 @@
   "provincia": "Alicante",
   "fecha": "2026-10-25"
  },
+ "iii-cursa-fem-salut-sant-joan-2027": {
+  "espana": true,
+  "provincia": "Tarragona",
+  "fecha": "2027-04-04"
+ },
  "iii-domusa-teknik-15-mlk-26km": {
   "espana": true,
   "provincia": "Gipuzkoa",
@@ -6748,6 +6758,11 @@
   "provincia": "Madrid",
   "fecha": "2027-02-28"
  },
+ "las-2-leguas-2027-donacion": {
+  "espana": true,
+  "provincia": "Madrid",
+  "fecha": "2027-02-28"
+ },
  "las-2-leguas-de-leganes": {
   "espana": true,
   "provincia": "Madrid",
@@ -7922,6 +7937,11 @@
   "espana": true,
   "provincia": "Gipuzkoa",
   "fecha": "2026-04-26"
+ },
+ "pagoeta-mendi-lasterketa-21km-eta-mistoa-8km-2027": {
+  "espana": true,
+  "provincia": "Gipuzkoa",
+  "fecha": "2027-04-25"
  },
  "paiporta-contra-el-cancer-2026": {
   "espana": true,
@@ -11509,6 +11529,11 @@
   "provincia": "Gipuzkoa",
   "fecha": "2027-05-09"
  },
+ "x-tolosaldeko-2-tontorrak-2027": {
+  "espana": true,
+  "provincia": "Gipuzkoa",
+  "fecha": "2027-06-13"
+ },
  "x-tomaca-trail": {
   "espana": true,
   "provincia": "Valencia",
@@ -11870,6 +11895,11 @@
   "espana": true,
   "provincia": "Madrid",
   "fecha": "2025-12-20"
+ },
+ "xii-t3t-mendi-maratoia-2027": {
+  "espana": true,
+  "provincia": "Gipuzkoa",
+  "fecha": "2027-06-13"
  },
  "xii-tradeinn-cursa-girona-en-marxa-contra-el-cancer": {
   "espana": true,
@@ -12357,6 +12387,11 @@
   "espana": true,
   "provincia": "Barcelona",
   "fecha": "2026-10-25"
+ },
+ "xv-donostia-hondarribia-talaia-bidea": {
+  "espana": true,
+  "provincia": "Gipuzkoa",
+  "fecha": "2027-03-21"
  },
  "xv-duatlo-ciutat-dontinyent": {
   "espana": false,

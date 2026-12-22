@@ -3548,6 +3548,11 @@
   "lat": 42.2876,
   "lon": -8.1427
  },
+ "ribamontan al mar|cantabria": {
+  "provincia": "Cantabria",
+  "lat": 43.4608,
+  "lon": -3.6899
+ },
  "ribera de molina|murcia": {
   "provincia": "Murcia",
   "lat": 38.0184,
@@ -4593,6 +4598,11 @@
   "provincia": "Málaga",
   "lat": 37.0284,
   "lon": -4.338
+ },
+ "villarcayo de merindad de castilla la vieja|burgos": {
+  "provincia": "Burgos",
+  "lat": 42.9338,
+  "lon": -3.5879
  },
  "villarejo de salvanes|madrid": {
   "provincia": "Madrid",
