@@ -1124,6 +1124,11 @@
   "provincia": "Barcelona",
   "fecha": "2027-01-31"
  },
+ "40a-pujada-al-diposit": {
+  "espana": true,
+  "provincia": "Barcelona",
+  "fecha": "2027-01-10"
+ },
  "40a-volta-a-la-foia": {
   "espana": true,
   "provincia": "Alicante",
@@ -7134,6 +7139,11 @@
   "provincia": "Castellón",
   "fecha": "2026-05-03"
  },
+ "maraton-del-santo-grial-2027": {
+  "espana": true,
+  "provincia": "Castellón",
+  "fecha": "2027-05-02"
+ },
  "maraton-infantil-salera-26": {
   "espana": true,
   "provincia": "Castellón",
@@ -7848,6 +7858,11 @@
   "espana": false,
   "v3": true,
   "motivo": "fuera de España o sin provincia: I OPEN WATER Nadar Bien (None)"
+ },
+ "openwater-nadarbien27": {
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: I OPEN WATER Nadar Bien (Natacion)"
  },
  "openwaterswimmingcoach6": {
   "espana": false,
@@ -9945,6 +9960,11 @@
   "provincia": "Navarra",
   "fecha": "2026-06-21"
  },
+ "trail-la-cuesta-2027": {
+  "espana": true,
+  "provincia": "Asturias",
+  "fecha": "2027-03-20"
+ },
  "trail-la-nou-de-gaia-2026": {
   "espana": true,
   "provincia": "Tarragona",
@@ -10898,6 +10918,11 @@
   "provincia": "Gipuzkoa",
   "fecha": "2027-05-08"
  },
+ "vi-duatlo-mascarell": {
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: VI Duatló Mascarell"
+ },
  "vi-duatlon-cros-rincon-de-la-victoria-memorial-jose-martin-solis": {
   "andaluza": true,
   "fecha": "2025-12-21"
@@ -11394,6 +11419,11 @@
   "espana": true,
   "provincia": "Navarra",
   "fecha": "2026-04-11"
+ },
+ "x-amanece-por-chiva-maraton-nocturno": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: X Amanece por chiva, Maratón Nocturno (None)"
  },
  "x-arrasate-udalatx-mendi-lasterketa": {
   "espana": true,

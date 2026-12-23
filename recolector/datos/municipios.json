@@ -95,10 +95,20 @@
   "lat": 39.2013,
   "lon": -0.3866
  },
+ "albalat dels sorells|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.5437,
+  "lon": -0.3462
+ },
  "albalat dels tarongers|valencia": {
   "provincia": "Valencia",
   "lat": 39.7029,
   "lon": -0.3372
+ },
+ "albal|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.3956,
+  "lon": -0.4151
  },
  "albanchez de magina|jaen": {
   "provincia": "Jaén",
@@ -119,6 +129,11 @@
   "provincia": "Teruel",
   "lat": 40.1032,
   "lon": -0.769
+ },
+ "alberic|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.1164,
+  "lon": -0.5202
  },
  "albolote|granada": {
   "provincia": "Granada",
@@ -190,6 +205,11 @@
   "lat": 37.9681,
   "lon": -1.215
  },
+ "alcantera de xuquer|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.0688,
+  "lon": -0.562
+ },
  "alcaraz|albacete": null,
  "alcasser|valencia": {
   "provincia": "Valencia",
@@ -216,11 +236,21 @@
   "lat": 40.3493,
   "lon": -3.8284
  },
+ "alcublas|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.7979,
+  "lon": -0.7026
+ },
  "alcudia de veo|castellon": null,
  "alcudia|baleares": {
   "provincia": "Baleares",
   "lat": 39.8532,
   "lon": 3.1213
+ },
+ "aldaia|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.4601,
+  "lon": -0.4806
  },
  "aleixar l 039|tarragona": {
   "provincia": "Tarragona",
@@ -231,6 +261,11 @@
   "provincia": "Barcelona",
   "lat": 41.4956,
   "lon": 2.2935
+ },
+ "alfafar|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.4201,
+  "lon": -0.3891
  },
  "alfarnate|malaga": {
   "provincia": "Málaga",
@@ -733,6 +768,7 @@
   "lat": 38.2724,
   "lon": -5.2079
  },
+ "belmonte espana|cuenca": null,
  "belmonte|cuenca": {
   "provincia": "Cuenca",
   "lat": 39.5593,
@@ -767,6 +803,11 @@
   "provincia": "Córdoba",
   "lat": 37.2672,
   "lon": -4.5404
+ },
+ "benetusser|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.4229,
+  "lon": -0.3975
  },
  "benferri|alicante": {
   "provincia": "Alicante",
@@ -803,6 +844,16 @@
   "provincia": "Valencia",
   "lat": 38.9283,
   "lon": -0.1885
+ },
+ "benimodo|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.2135,
+  "lon": -0.5267
+ },
+ "beniparrell|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.382,
+  "lon": -0.412
  },
  "benissa|alicante": {
   "provincia": "Alicante",
@@ -943,6 +994,11 @@
   "lat": 38.3799,
   "lon": -6.5907
  },
+ "burjassot|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.5091,
+  "lon": -0.4109
+ },
  "bustarviejo|madrid": {
   "provincia": "Madrid",
   "lat": 40.8588,
@@ -993,6 +1049,11 @@
   "lat": 41.3528,
   "lon": -1.6423
  },
+ "calera y chozas|toledo": {
+  "provincia": "Toledo",
+  "lat": 39.8815,
+  "lon": -4.9786
+ },
  "calles|valencia": {
   "provincia": "Valencia",
   "lat": 39.7254,
@@ -1033,6 +1094,7 @@
   "lat": 37.5677,
   "lon": -1.1511
  },
+ "campo de criptana espana|ciudad real": null,
  "campo de criptana|": null,
  "campo de criptana|ciudad real": {
   "provincia": "Ciudad Real",
@@ -1190,6 +1252,11 @@
   "lat": 41.4765,
   "lon": 1.9833
  },
+ "castelldefels|barcelona": {
+  "provincia": "Barcelona",
+  "lat": 41.2861,
+  "lon": 1.9824
+ },
  "castellnou de seana|lleida": {
   "provincia": "Lleida",
   "lat": 41.6469,
@@ -1236,6 +1303,11 @@
   "lon": -3.2163
  },
  "castropol|asturias": null,
+ "catadau|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.2748,
+  "lon": -0.5711
+ },
  "catarroja|valencia": {
   "provincia": "Valencia",
   "lat": 39.4034,
@@ -1286,6 +1358,11 @@
   "provincia": "Almería",
   "lat": 37.596,
   "lon": -2.2679
+ },
+ "chulilla|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.6564,
+  "lon": -0.8921
  },
  "churriana|malaga": {
   "provincia": "Málaga",
@@ -1550,6 +1627,11 @@
   "lat": 40.7345,
   "lon": -3.5832
  },
+ "el palau d anglesola|lleida": {
+  "provincia": "Lleida",
+  "lat": 41.6519,
+  "lon": 0.8806
+ },
  "el palmar|murcia": {
   "provincia": "Murcia",
   "lat": 37.9391,
@@ -1559,6 +1641,11 @@
   "provincia": "Sevilla",
   "lat": 37.8406,
   "lon": -5.7645
+ },
+ "el perello|tarragona": {
+  "provincia": "Tarragona",
+  "lat": 40.8754,
+  "lon": 0.7124
  },
  "el poble nou de benitatxell|alicante": {
   "provincia": "Alicante",
@@ -1570,10 +1657,20 @@
   "lat": 41.7049,
   "lon": 1.9071
  },
+ "el prat de llobregat|barcelona": {
+  "provincia": "Barcelona",
+  "lat": 41.3306,
+  "lon": 2.0931
+ },
  "el puerto de santa maria|cadiz": {
   "provincia": "Cádiz",
   "lat": 36.6004,
   "lon": -6.2253
+ },
+ "el puig|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.5888,
+  "lon": -0.3063
  },
  "el real de gandia|valencia": {
   "provincia": "Valencia",
@@ -1738,6 +1835,11 @@
   "provincia": "Valencia",
   "lat": 39.7262,
   "lon": -0.2611
+ },
+ "favara|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.1274,
+  "lon": -0.2916
  },
  "fene|a coruna": null,
  "fernan nunez|cordoba": {
@@ -1906,6 +2008,11 @@
   "provincia": "Málaga",
   "lat": 36.5192,
   "lon": -5.3178
+ },
+ "gavarda|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.0901,
+  "lon": -0.5451
  },
  "gea y truyols|murcia": {
   "provincia": "Murcia",
@@ -2195,6 +2302,11 @@
   "lat": 36.6256,
   "lon": -5.1708
  },
+ "l alcudia|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.1947,
+  "lon": -0.5042
+ },
  "l alfas del pi|alicante": {
   "provincia": "Alicante",
   "lat": 38.5801,
@@ -2209,6 +2321,11 @@
   "provincia": "Tarragona",
   "lat": 41.2677,
   "lon": 1.6038
+ },
+ "l enova|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.0445,
+  "lon": -0.4808
  },
  "l escala|girona": {
   "provincia": "Girona",
@@ -2235,10 +2352,16 @@
   "lat": 40.8652,
   "lon": -3.6125
  },
+ "la canyada|valencia": null,
  "la carlota|cordoba": {
   "provincia": "Córdoba",
   "lat": 37.6746,
   "lon": -4.9325
+ },
+ "la font d en carros|valencia": {
+  "provincia": "Valencia",
+  "lat": 38.9168,
+  "lon": -0.1702
  },
  "la fuente de san esteban|salamanca": {
   "provincia": "Salamanca",
@@ -2321,6 +2444,11 @@
   "lat": 37.3537,
   "lon": -5.2226
  },
+ "lanzarote|las palmas": {
+  "provincia": "Las Palmas",
+  "lat": 29.0397,
+  "lon": -13.6363
+ },
  "laredo|cantabria": {
   "provincia": "Cantabria",
   "lat": 43.4106,
@@ -2351,6 +2479,7 @@
   "lat": 37.1326,
   "lon": -3.6944
  },
+ "las mesas espana|cuenca": null,
  "las mesas|cuenca": {
   "provincia": "Cuenca",
   "lat": 39.388,
@@ -2449,6 +2578,11 @@
   "lat": 28.659,
   "lon": -17.9132
  },
+ "llauri|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.1469,
+  "lon": -0.33
+ },
  "lleida|lleida": {
   "provincia": "Lleida",
   "lat": 41.6148,
@@ -2478,6 +2612,11 @@
   "provincia": "Lleida",
   "lat": 41.9509,
   "lon": 1.4724
+ },
+ "llombai|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.2816,
+  "lon": -0.5732
  },
  "lloret de mar|girona": {
   "provincia": "Girona",
@@ -2653,10 +2792,20 @@
   "lat": 36.377,
   "lon": -5.249
  },
+ "manises|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.493,
+  "lon": -0.4621
+ },
  "manresa|barcelona": {
   "provincia": "Barcelona",
   "lat": 41.7289,
   "lon": 1.8287
+ },
+ "manuel|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.0513,
+  "lon": -0.4909
  },
  "manzanares el real|madrid": {
   "provincia": "Madrid",
@@ -2708,6 +2857,11 @@
   "lat": 37.7223,
   "lon": -3.9703
  },
+ "massalfassar|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.5579,
+  "lon": -0.3259
+ },
  "mataelpino|madrid": {
   "provincia": "Madrid",
   "lat": 40.7358,
@@ -2728,6 +2882,7 @@
   "lat": 35.2919,
   "lon": -2.9409
  },
+ "membrilla espana|ciudad real": null,
  "membrilla|ciudad real": {
   "provincia": "Ciudad Real",
   "lat": 38.9725,
@@ -2764,6 +2919,11 @@
   "provincia": "Valencia",
   "lat": 38.9505,
   "lon": -0.1415
+ },
+ "mislata|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.4751,
+  "lon": -0.4179
  },
  "moana|pontevedra": {
   "provincia": "Pontevedra",
@@ -3066,6 +3226,11 @@
   "lat": 28.6601,
   "lon": -13.9236
  },
+ "olot|girona": {
+  "provincia": "Girona",
+  "lat": 42.1822,
+  "lon": 2.489
+ },
  "olula del rio|almeria": {
   "provincia": "Almería",
   "lat": 37.356,
@@ -3217,10 +3382,20 @@
   "lat": 36.523,
   "lon": -5.8647
  },
+ "paterna|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.5259,
+  "lon": -0.4733
+ },
  "pedrajas de san esteban valladolid|valladolid": {
   "provincia": "Valladolid",
   "lat": 41.342,
   "lon": -4.5807
+ },
+ "pedralba|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.6054,
+  "lon": -0.726
  },
  "pedreguer|alicante": {
   "provincia": "Alicante",
@@ -3345,6 +3520,11 @@
   "provincia": "Murcia",
   "lat": 37.9885,
   "lon": -1.5061
+ },
+ "pobla de farnals|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.5789,
+  "lon": -0.3296
  },
  "pobla de vallbona la|valencia": {
   "provincia": "Valencia",
@@ -3793,6 +3973,11 @@
   "lat": 41.574,
   "lon": 2.4828
  },
+ "sant antoni de portmany|baleares": {
+  "provincia": "Baleares",
+  "lat": 38.9831,
+  "lon": 1.3009
+ },
  "sant boi de llobregat|barcelona": {
   "provincia": "Barcelona",
   "lat": 41.3241,
@@ -3817,6 +4002,16 @@
   "provincia": "Girona",
   "lat": 41.991,
   "lon": 2.7565
+ },
+ "sant joan de labritja|baleares": {
+  "provincia": "Baleares",
+  "lat": 39.0549,
+  "lon": 1.4593
+ },
+ "sant joanet|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.072,
+  "lon": -0.487
  },
  "sant josep de sa talaia|baleares": {
   "provincia": "Baleares",
@@ -4028,6 +4223,11 @@
   "lat": 37.3214,
   "lon": -2.3986
  },
+ "silla|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.3632,
+  "lon": -0.4113
+ },
  "sineu|baleares": {
   "provincia": "Baleares",
   "lat": 39.6431,
@@ -4042,6 +4242,11 @@
   "provincia": "Bizkaia",
   "lat": 43.2017,
   "lon": -3.0507
+ },
+ "sollana|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.2785,
+  "lon": -0.3818
  },
  "son servera|baleares": {
   "provincia": "Baleares",
@@ -4174,6 +4379,7 @@
   "lat": 37.4015,
   "lon": -2.4983
  },
+ "tineo|asturias": null,
  "toledo|toledo": {
   "provincia": "Toledo",
   "lat": 39.8559,
@@ -4193,6 +4399,11 @@
   "provincia": "Valladolid",
   "lat": 41.5009,
   "lon": -5.0005
+ },
+ "tormos|alicante": {
+  "provincia": "Alicante",
+  "lat": 38.8012,
+  "lon": -0.0722
  },
  "toro zamora|zamora": {
   "provincia": "Zamora",
@@ -4290,6 +4501,11 @@
   "lat": 40.811,
   "lon": 0.5209
  },
+ "tossa de mar|girona": {
+  "provincia": "Girona",
+  "lat": 41.7198,
+  "lon": 2.9312
+ },
  "totana|murcia": {
   "provincia": "Murcia",
   "lat": 37.7698,
@@ -4325,6 +4541,11 @@
   "provincia": "Pontevedra",
   "lat": 42.0669,
   "lon": -8.6638
+ },
+ "turis|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.3899,
+  "lon": -0.7105
  },
  "ubrique|cadiz": {
   "provincia": "Cádiz",
@@ -4542,6 +4763,7 @@
   "lat": 37.9505,
   "lon": -4.5534
  },
+ "villalba de la sierra espana|cuenca": null,
  "villalba de la sierra|": null,
  "villalba de la sierra|cuenca": {
   "provincia": "Cuenca",
