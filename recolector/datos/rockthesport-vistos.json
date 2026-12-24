@@ -2415,6 +2415,11 @@
   "v3": true,
   "motivo": "fuera de España o sin provincia: Campeonato de España Sprint y Relevos Mixtos, V Copa de España Individual Open Vall de Boí (None)"
  },
+ "campeonato-de-espana-sprint-y-relevos-mixtos-v-copa-de-espana-individual-open-vall-de-boi-2027": {
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Campeonato de España Sprint y Relevos Mixtos, V Copa de España Individual Open Vall de Boí 2027 (Esqui)"
+ },
  "campeonato-de-espana-triathle-ii-juegos-del-agua": {
   "espana": true,
   "provincia": "Melilla",
@@ -5147,6 +5152,11 @@
   "provincia": "Teruel",
   "fecha": "2026-11-07"
  },
+ "ii-ayna-amanece-trail": {
+  "espana": true,
+  "provincia": "Albacete",
+  "fecha": "2027-07-10"
+ },
  "ii-basotik-zikloturista-martxa-89-km": {
   "espana": true,
   "provincia": "Gipuzkoa",
@@ -6017,6 +6027,11 @@
   "provincia": "Tarragona",
   "fecha": "2026-09-05"
  },
+ "ix-nerpio-juglans-trail": {
+  "espana": true,
+  "provincia": "Albacete",
+  "fecha": "2027-06-06"
+ },
  "ix-ogiberri-saria-ix-trofeo-ogiberri-txakurkrossa-2026": {
   "espana": false,
   "motivo": "no es a pie: IX. OGIBERRI SARIA-IX TROFEO OGIBERRI / Txakurkrossa 2026"
@@ -6584,6 +6599,11 @@
   "provincia": "Baleares",
   "fecha": "2026-09-12"
  },
+ "la-maleida-swimrun-pollenca-2027": {
+  "espana": true,
+  "provincia": "Baleares",
+  "fecha": "2027-10-09"
+ },
  "la-mansuetina-2026": {
   "espana": false,
   "v3": true,
@@ -6737,6 +6757,11 @@
   "espana": false,
   "v3": true,
   "motivo": "fuera de España o sin provincia: Font Vella Lanzarote International Marathon 2025 (None)"
+ },
+ "lanzarote-international-marathon-2027": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: Lanzarote International Marathon 2027 (None)"
  },
  "lanzaroteinternationalmarathon2026": {
   "espana": false,
@@ -7487,6 +7512,11 @@
   "espana": true,
   "provincia": "Lleida",
   "fecha": "2027-08-07"
+ },
+ "montsant360-2027": {
+  "espana": true,
+  "provincia": "Tarragona",
+  "fecha": "2027-05-08"
  },
  "montsec-montsec-2026": {
   "espana": false,
@@ -9178,6 +9208,16 @@
   "espana": true,
   "provincia": "Valencia",
   "fecha": "2026-12-12"
+ },
+ "sede-gines-2027": {
+  "espana": true,
+  "provincia": "Sevilla",
+  "fecha": "2027-05-01"
+ },
+ "sede-san-fernando-2027": {
+  "espana": true,
+  "provincia": "Cádiz",
+  "fecha": "2027-03-13"
  },
  "seg-jornada-del-programa-amazonas-2026": {
   "espana": true,
@@ -11504,6 +11544,11 @@
   "provincia": "Gipuzkoa",
   "fecha": "2026-04-18"
  },
+ "x-letur-trail": {
+  "espana": true,
+  "provincia": "Albacete",
+  "fecha": "2027-03-14"
+ },
  "x-media-maraton-y-10k-ciudad-de-trujillo-juan-mateos-broncano": {
   "espana": true,
   "provincia": "Cáceres",
@@ -11915,6 +11960,11 @@
   "espana": false,
   "v3": true,
   "motivo": "fuera de España o sin provincia: XII San Silvestre Estella-lizarra (None)"
+ },
+ "xii-segura-trail-elche-de-la-sierra": {
+  "espana": true,
+  "provincia": "Albacete",
+  "fecha": "2027-02-28"
  },
  "xii-subida-a-los-molinos-el-porvenir": {
   "espana": true,

@@ -1,44 +1,10 @@
 {
  "version": 1,
- "generado": "2026-12-23T13:23",
+ "generado": "2026-12-24T13:32",
  "zona": "Europe/Madrid",
- "desde": "2026-12-23",
- "hasta": "2028-01-27",
+ "desde": "2026-12-24",
+ "hasta": "2028-01-28",
  "carreras": [
-  {
-   "id": "2026-12-23-colunga-4-nocturna-de-la-triasica-2026",
-   "nombre": "4ª Nocturna de la Triásica 2026",
-   "fecha": "2026-12-23",
-   "hora": "20:00",
-   "poblacion": "Colunga",
-   "provincia": "Asturias",
-   "comunidad": "asturias",
-   "coords": [
-    43.485224952297806,
-    -5.270438520346068
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [],
-   "inscripcion_desde": "2026-10-01T06:00",
-   "inscripcion_hasta": "2026-12-17T23:59",
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.avaibooksports.com/inscripcion/4a-nocturna-de-la-triasica-2026/",
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "cerrada",
-   "calidad": "fuente",
-   "fuentes": [
-    {
-     "id": "empat",
-     "url": "https://www.avaibooksports.com/inscripcion/4a-nocturna-de-la-triasica-2026/"
-    }
-   ],
-   "resultados": null
-  },
   {
    "id": "2026-12-24-polanco-viii-carrera-popular-de-nochebuena-ayuntamiento-de-polanco-memorial-ber",
    "nombre": "VIII Carrera Popular de Nochebuena Ayuntamiento de Polanco – Memorial Bernardo Ayllón ‘Nardo’",
@@ -74,39 +40,6 @@
     {
      "id": "fcatle",
      "url": "https://www.fcatle.com/evento/24122026/"
-    }
-   ],
-   "resultados": null
-  },
-  {
-   "id": "2026-12-24-gijon-39-carrera-popular-de-nochebuena-por-fundacion-gijon-rural",
-   "nombre": "39 Carrera Popular de Nochebuena por Fundación Gijón Rural",
-   "fecha": "2026-12-24",
-   "hora": "11:00",
-   "poblacion": "Gijón",
-   "provincia": "Asturias",
-   "comunidad": "asturias",
-   "coords": null,
-   "modalidad": "asfalto",
-   "distancias_km": [
-    5.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": "cerrada",
-   "url_inscripcion": "https://www.321go.es/Carrera/Detail/604-39carrerapopulardenochebuenaporfundacingijnrural",
-   "cartel": "https://www.321go.es/Uploads/Image/Carrera/webp-1440x1280-q82/a3f38ae766484c20bfec0c3d78de39ed.jpeg.webp",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "cerrada",
-   "calidad": "fuente",
-   "fuentes": [
-    {
-     "id": "321go",
-     "url": "https://www.321go.es/Carrera/Detail/604-39carrerapopulardenochebuenaporfundacingijnrural"
     }
    ],
    "resultados": null
@@ -178,7 +111,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -189,51 +122,6 @@
    "resultados": {
     "url": "https://web.rockthesport.com/es/event/xvi-legua-de-perales-de-tajuna",
     "tipo": "carrera"
-   }
-  },
-  {
-   "id": "2026-12-24-camarma-de-esteruelas-xix-legua-navidena-de-camarma-2026",
-   "nombre": "XIX Legua Navideña de Camarma 2026",
-   "fecha": "2026-12-24",
-   "hora": "11:45",
-   "poblacion": "Camarma de Esteruelas",
-   "provincia": "Madrid",
-   "comunidad": "madrid",
-   "coords": [
-    40.548775903288664,
-    -3.377730199003622
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [],
-   "inscripcion_desde": "2026-12-03T08:00",
-   "inscripcion_hasta": "2026-12-22T23:59",
-   "estado_fuente": null,
-   "url_inscripcion": "https://inscripcionesdeportivas.timinglap.com/inscripcion/xix-legua-navidena-de-camarma-2026/",
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "cerrada",
-   "calidad": "fuente",
-   "fuentes": [
-    {
-     "id": "timinglap",
-     "url": "https://inscripcionesdeportivas.timinglap.com/inscripcion/xix-legua-navidena-de-camarma-2026/"
-    },
-    {
-     "id": "fetacyl",
-     "url": "https://www.fetacyl.org/xiv-legua-y-media-navidena/"
-    },
-    {
-     "id": "soriatletismo",
-     "url": "https://soriatletismo.com/competiciones/ver/568/xiv-legua-y-media-navideÑa"
-    }
-   ],
-   "resultados": {
-    "url": "https://www.fetacyl.org/listado-resultados/",
-    "tipo": "listado"
    }
   },
   {
@@ -283,116 +171,8 @@
    }
   },
   {
-   "id": "2026-12-24-alcabon-carrera-legua-castellana-de-alcabon-2026",
-   "nombre": "Carrera Legua Castellana de Alcabón 2026",
-   "fecha": "2026-12-24",
-   "hora": null,
-   "poblacion": "Alcabón",
-   "provincia": "Toledo",
-   "comunidad": "castilla-la-mancha",
-   "coords": [
-    40.0038,
-    -4.3688
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    5.65
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://sportmaniacs.com/es/races/carrera-ldquolegua-castellana-de-alcabn-2026rdquo",
-   "cartel": null,
-   "precios": [
-    {
-     "nombre": "Absoluta",
-     "euros": 12.0
-    },
-    {
-     "nombre": "Marcha",
-     "euros": 12.0
-    }
-   ],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción no indicado en la ficha"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "sportmaniacs",
-     "url": "https://sportmaniacs.com/es/races/carrera-ldquolegua-castellana-de-alcabn-2026rdquo"
-    }
-   ],
-   "resultados": {
-    "url": "https://sportmaniacs.com/es/races/carrera-ldquolegua-castellana-de-alcabn-2026rdquo#results",
-    "tipo": "carrera"
-   }
-  },
-  {
-   "id": "2026-12-24-yepes-carrera-popular-vii-yepes-navirun",
-   "nombre": "Carrera Popular VII Yepes Navirun",
-   "fecha": "2026-12-24",
-   "hora": null,
-   "poblacion": "Yepes",
-   "provincia": "Toledo",
-   "comunidad": "castilla-la-mancha",
-   "coords": [
-    39.9177,
-    -3.6763
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://sportmaniacs.com/es/races/carrera-popular-ldquovii-yepes-navirunrdquo",
-   "cartel": null,
-   "precios": [
-    {
-     "nombre": "General 3,05 K/6,10 K",
-     "euros": 10.0
-    },
-    {
-     "nombre": "Marcha",
-     "euros": 5.0
-    },
-    {
-     "nombre": "Infantiles",
-     "euros": 0.0
-    }
-   ],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción no indicado en la ficha"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "sportmaniacs",
-     "url": "https://sportmaniacs.com/es/races/carrera-popular-ldquovii-yepes-navirunrdquo"
-    }
-   ],
-   "resultados": {
-    "url": "https://sportmaniacs.com/es/races/carrera-popular-ldquovii-yepes-navirunrdquo#results",
-    "tipo": "carrera"
-   }
-  },
-  {
-   "id": "2026-12-24-almeria-carrera-reto-24d-x-24k",
-   "nombre": "Carrera Reto 24d X 24k",
+   "id": "2026-12-24-almeria-reto-24d-x-24k-almeria-2026",
+   "nombre": "Reto 24d X 24k Almería 2026",
    "fecha": "2026-12-24",
    "hora": null,
    "poblacion": "Almería",
@@ -402,32 +182,23 @@
     36.8686,
     -2.312
    ],
-   "modalidad": "asfalto",
+   "modalidad": null,
    "distancias_km": [
     24.0
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
    "estado_fuente": null,
-   "url_inscripcion": "https://www.todofondo.net/prueba/ver/carrera-reto-24d-x-24k---721/",
-   "cartel": "https://www.todofondo.net/media/competiciones/CARTEL_-_copia_Zfz45hc.jpeg",
+   "url_inscripcion": "https://www.cruzandolameta.es/pruebas/reto-24d-x-24k-almeria-2026/",
+   "cartel": "https://www.cruzandolameta.es/media-clm/carteles/reto-24d-x-24k-almeria-2026-5a1a45fd98.webp",
    "precios": [],
    "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Hora, precio y cierre en la ficha de Todofondo"
-    }
-   ],
+   "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
    "estado": "desconocido",
-   "calidad": "pendiente_cartel",
+   "calidad": "fuente",
    "fuentes": [
-    {
-     "id": "todofondo",
-     "url": "https://www.todofondo.net/prueba/ver/carrera-reto-24d-x-24k---721/"
-    },
     {
      "id": "cruzandolameta",
      "url": "https://www.cruzandolameta.es/pruebas/reto-24d-x-24k-almeria-2026/"
@@ -439,42 +210,34 @@
    }
   },
   {
-   "id": "2026-12-24-calera-y-chozas-viii-carrera-de-navidad-san-gregorio",
-   "nombre": "VIII Carrera de Navidad San Gregorio",
+   "id": "2026-12-24-bayubas-de-abajo-xiv-legua-y-media-navidena",
+   "nombre": "XIV Legua y Media Navideña",
    "fecha": "2026-12-24",
    "hora": null,
-   "poblacion": "Calera y Chozas",
-   "provincia": "Toledo",
-   "comunidad": "castilla-la-mancha",
+   "poblacion": "Bayubas de Abajo",
+   "provincia": "Soria",
+   "comunidad": "castilla-y-leon",
    "coords": [
-    39.8815,
-    -4.9786
+    41.5273,
+    -2.8959
    ],
    "modalidad": "asfalto",
-   "distancias_km": [
-    2.6,
-    5.3
-   ],
+   "distancias_km": [],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
    "estado_fuente": null,
-   "url_inscripcion": "https://sportmaniacs.com/es/races/viii-carrera-de-navidad-san-gregorio",
+   "url_inscripcion": null,
    "cartel": null,
-   "precios": [
-    {
-     "nombre": "Abs",
-     "euros": 0.0
-    },
-    {
-     "nombre": "Cadetes",
-     "euros": 0.0
-    }
-   ],
+   "precios": [],
    "previos": [],
    "avisos_calidad": [
     {
      "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción no indicado en la ficha"
+     "texto": "Cierre de inscripción en el reglamento (la FETACYL no lo da)"
+    },
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en el reglamento de la prueba"
     }
    ],
    "fecha_estimada": false,
@@ -483,13 +246,17 @@
    "calidad": "pendiente_cartel",
    "fuentes": [
     {
-     "id": "sportmaniacs",
-     "url": "https://sportmaniacs.com/es/races/viii-carrera-de-navidad-san-gregorio"
+     "id": "fetacyl",
+     "url": "https://www.fetacyl.org/xiv-legua-y-media-navidena/"
+    },
+    {
+     "id": "soriatletismo",
+     "url": "https://soriatletismo.com/competiciones/ver/568/xiv-legua-y-media-navideÑa"
     }
    ],
    "resultados": {
-    "url": "https://sportmaniacs.com/es/races/viii-carrera-de-navidad-san-gregorio#results",
-    "tipo": "carrera"
+    "url": "https://www.fetacyl.org/listado-resultados/",
+    "tipo": "listado"
    }
   },
   {
@@ -627,7 +394,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -641,66 +408,6 @@
    ],
    "resultados": {
     "url": "https://web.rockthesport.com/es/event/10-k-y-iii-maraton-trail-majadahonda",
-    "tipo": "carrera"
-   }
-  },
-  {
-   "id": "2026-12-26-manacor-x-urban-race-rafa-nadal-club-2026",
-   "nombre": "X Urban Race Rafa Nadal Club 2026",
-   "fecha": "2026-12-26",
-   "hora": "09:45",
-   "poblacion": "Manacor",
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": [
-    39.5696,
-    3.2106
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    10.5
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción no indicado en Elitechip"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Municipio no indicado en la FAIB (isla: Mallorca)"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "elitechip",
-     "url": "https://www.elitechip.net/es/competiciones/x-urban-race-rafa-nadal-club-2026"
-    },
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/28972/"
-    },
-    {
-     "id": "gotrail",
-     "url": "https://gotrail.run/es/carrera/urban-race-rafa-nadal-club"
-    }
-   ],
-   "resultados": {
-    "url": "https://www.elitechip.net/es/competiciones/x-urban-race-rafa-nadal-club-2026/clasificacion",
     "tipo": "carrera"
    }
   },
@@ -808,17 +515,30 @@
    "estado_fuente": null,
    "url_inscripcion": "https://web.rockthesport.com/es/event/st-esteve-run-2026",
    "cartel": "https://rtsfiles.blob.core.windows.net/manager/1785/library/root/4332a8d6-13c6-493b-9b5f-7555a17b5599.png",
-   "precios": [],
+   "precios": [
+    {
+     "nombre": "10K",
+     "euros": 0.0
+    },
+    {
+     "nombre": "5K",
+     "euros": 0.0
+    }
+   ],
    "previos": [],
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
      "id": "rockthesport",
      "url": "https://web.rockthesport.com/es/event/st-esteve-run-2026"
+    },
+    {
+     "id": "sportmaniacs",
+     "url": "https://sportmaniacs.com/es/races/st-esteve-run-2026"
     }
    ],
    "resultados": {
@@ -850,7 +570,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -862,45 +582,6 @@
     "url": "https://web.rockthesport.com/es/event/baila-contra-el-cancer-olivenza",
     "tipo": "carrera"
    }
-  },
-  {
-   "id": "2026-12-26-palma-fng-san-silvestre-palma-2026",
-   "nombre": "FNG San Silvestre Palma 2026",
-   "fecha": "2026-12-26",
-   "hora": "11:00",
-   "poblacion": "Palma",
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": [
-    39.5696,
-    2.6501
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/29116/"
-    }
-   ],
-   "resultados": null
   },
   {
    "id": "2026-12-26-la-pueblanueva-iii-carrera-solidaria-mi-princesa-rett-la-pueblanueva",
@@ -1002,7 +683,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -1075,7 +756,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -1143,7 +824,7 @@
     5.0
    ],
    "inscripcion_desde": "2026-11-26T09:00",
-   "inscripcion_hasta": "2026-12-26T00:00",
+   "inscripcion_hasta": "2026-12-24T00:00",
    "estado_fuente": null,
    "url_inscripcion": "https://web.rockthesport.com/es/event/sant-esteve-salou-2026",
    "cartel": "https://rtsfiles.blob.core.windows.net/athlete/app/default/card/maraton.jpeg",
@@ -1152,7 +833,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -1189,7 +870,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -1296,7 +977,7 @@
    ],
    "inscripcion_desde": "2026-11-27T00:00",
    "inscripcion_hasta": "2026-12-23T23:59",
-   "estado_fuente": "abierta",
+   "estado_fuente": null,
    "url_inscripcion": "https://www.orycronsport.com/competiciones/52180",
    "cartel": null,
    "precios": [],
@@ -1304,7 +985,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -1650,7 +1331,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -1889,10 +1570,6 @@
     {
      "id": "alcanzatumeta",
      "url": "https://alcanzatumeta.es/san-silvestre-popular-ceheginera"
-    },
-    {
-     "id": "dorsal21",
-     "url": "https://www.alcanzatumeta.es/inscrip-previa.php?id=1291438"
     }
    ],
    "resultados": {
@@ -1958,11 +1635,11 @@
    "resultados": null
   },
   {
-   "id": "2026-12-26-huercal-de-almeria-san-silvestre-huercal-de-almeria-2026",
+   "id": "2026-12-26-teatro-multiusos-huercal-de-almeria-san-silvestre-huercal-de-almeria-2026",
    "nombre": "San Silvestre Huércal de Almería 2026",
    "fecha": "2026-12-26",
    "hora": "18:00",
-   "poblacion": "Huércal de Almería",
+   "poblacion": "Teatro multiusos Huércal de Almería",
    "provincia": "Almería",
    "comunidad": "andalucia",
    "coords": [
@@ -1974,10 +1651,10 @@
     5.0
    ],
    "inscripcion_desde": null,
-   "inscripcion_hasta": "2026-12-24T23:59",
-   "estado_fuente": "abierta",
-   "url_inscripcion": "https://www.cruzandolameta.es/pruebas/san-silvestre-huercal-de-almeria-2026/",
-   "cartel": "https://www.cruzandolameta.es/media-clm/carteles/san-silvestre-huercal-de-almeria-2026-23605b33d6.webp",
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://inscrik.com/evento/san-silvestre-huercal-de-almeria-2026/",
+   "cartel": "https://inscrik.com/media/banners/WhatsApp_Image_2026-12-02_at_14.17.14.jpg",
    "precios": [
     {
      "nombre": "San Silvestre Adultos",
@@ -1989,19 +1666,28 @@
     }
    ],
    "previos": [],
-   "avisos_calidad": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en la ficha"
+    }
+   ],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
-   "calidad": "fuente",
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
    "fuentes": [
+    {
+     "id": "inscrik",
+     "url": "https://inscrik.com/evento/san-silvestre-huercal-de-almeria-2026/"
+    },
     {
      "id": "cruzandolameta",
      "url": "https://www.cruzandolameta.es/pruebas/san-silvestre-huercal-de-almeria-2026/"
     },
     {
-     "id": "inscrik",
-     "url": "https://inscrik.com/evento/san-silvestre-huercal-de-almeria-2026/"
+     "id": "sportmaniacs",
+     "url": "https://sportmaniacs.com/es/races/san-silvestre-hurcal-de-almera-2026"
     }
    ],
    "resultados": {
@@ -2087,10 +1773,6 @@
     {
      "id": "alcanzatumeta",
      "url": "https://alcanzatumeta.es/xiii-san-silvestre-solidaria-abaran-2026"
-    },
-    {
-     "id": "dorsal21",
-     "url": "https://www.alcanzatumeta.es/inscrip-previa.php?id=1311516"
     }
    ],
    "resultados": {
@@ -2364,47 +2046,6 @@
     "url": "https://alcanzatumeta.es/resultados",
     "tipo": "listado"
    }
-  },
-  {
-   "id": "2026-12-26-espinardo-1-carrera-popular-espinardo-por-un-corazon-sano",
-   "nombre": "1º Carrera Popular Espinardo, Por un corazón Sano",
-   "fecha": "2026-12-26",
-   "hora": null,
-   "poblacion": "Espinardo",
-   "provincia": "Murcia",
-   "comunidad": "murcia",
-   "coords": [
-    38.0084,
-    -1.1556
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    5.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.babelsport.com/evento/espinardo-2026/",
-   "cartel": "https://www.dorsal21.com/carteles/7bc45f29b4f4c961185fa182dc814660a3dd0be9410f73b56e5bfed58c1852d2.jpg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Hora y plazo de inscripción en la ficha de BabelSport/Dorsal21"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "dorsal21",
-     "url": "https://www.babelsport.com/evento/espinardo-2026/"
-    }
-   ],
-   "resultados": null
   },
   {
    "id": "2026-12-26-mollerussa-43a-cursa-de-l-indiot-mollerussa-5-i-10-km",
@@ -2787,6 +2428,60 @@
     }
    ],
    "resultados": null
+  },
+  {
+   "id": "2026-12-26-palma-fng-san-silvestre-palma-2026",
+   "nombre": "FNG San Silvestre Palma 2026",
+   "fecha": "2026-12-26",
+   "hora": null,
+   "poblacion": "Palma",
+   "provincia": "Baleares",
+   "comunidad": "baleares",
+   "coords": [
+    39.5696,
+    2.6501
+   ],
+   "modalidad": "asfalto",
+   "distancias_km": [
+    5.0,
+    10.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://sportmaniacs.com/es/races/fng-san-silvestre-palma-2026",
+   "cartel": null,
+   "precios": [
+    {
+     "nombre": "5K",
+     "euros": 0.0
+    },
+    {
+     "nombre": "10K",
+     "euros": 0.0
+    }
+   ],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en la ficha"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "sportmaniacs",
+     "url": "https://sportmaniacs.com/es/races/fng-san-silvestre-palma-2026"
+    }
+   ],
+   "resultados": {
+    "url": "https://sportmaniacs.com/es/races/fng-san-silvestre-palma-2026#results",
+    "tipo": "carrera"
+   }
   },
   {
    "id": "2026-12-26-puerto-del-rosario-i-san-silvestre-de-puerto-del-rosario-2026",
@@ -3579,7 +3274,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -3659,8 +3354,8 @@
     6.0
    ],
    "inscripcion_desde": null,
-   "inscripcion_hasta": "2026-12-24T23:59",
-   "estado_fuente": "abierta",
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
    "url_inscripcion": "https://www.cruzandolameta.es/pruebas/viii-san-silvestre-torrenueva-costa/",
    "cartel": "https://www.cruzandolameta.es/media-clm/carteles/viii-san-silvestre-torrenueva-costa-dad3f010f4.webp",
    "precios": [],
@@ -3668,7 +3363,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "desconocido",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -3678,6 +3373,54 @@
    ],
    "resultados": {
     "url": "https://www.cruzandolameta.es/pruebas/viii-san-silvestre-torrenueva-costa/",
+    "tipo": "carrera"
+   }
+  },
+  {
+   "id": "2026-12-26-manacor-x-urban-race-rafa-nadal-club-2026",
+   "nombre": "X Urban Race Rafa Nadal Club 2026",
+   "fecha": "2026-12-26",
+   "hora": null,
+   "poblacion": "Manacor",
+   "provincia": "Baleares",
+   "comunidad": "baleares",
+   "coords": [
+    39.5696,
+    3.2106
+   ],
+   "modalidad": null,
+   "distancias_km": [
+    10.5
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en Elitechip"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "elitechip",
+     "url": "https://www.elitechip.net/es/competiciones/x-urban-race-rafa-nadal-club-2026"
+    },
+    {
+     "id": "gotrail",
+     "url": "https://gotrail.run/es/carrera/urban-race-rafa-nadal-club"
+    }
+   ],
+   "resultados": {
+    "url": "https://www.elitechip.net/es/competiciones/x-urban-race-rafa-nadal-club-2026/clasificacion",
     "tipo": "carrera"
    }
   },
@@ -3848,6 +3591,55 @@
    ],
    "resultados": {
     "url": "https://www.cronofinisher.com/evento/xv-carrera-popular-torreperogil/#info_clasificaciones",
+    "tipo": "carrera"
+   }
+  },
+  {
+   "id": "2026-12-26-calzada-de-oropesa-xv-san-silvestre-la-calzada-de-oropesa",
+   "nombre": "XV San Silvestre La Calzada de Oropesa",
+   "fecha": "2026-12-26",
+   "hora": null,
+   "poblacion": "Calzada de Oropesa",
+   "provincia": "Toledo",
+   "comunidad": "castilla-la-mancha",
+   "coords": [
+    39.8979,
+    -5.2785
+   ],
+   "modalidad": "asfalto",
+   "distancias_km": [
+    5.2
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://sportmaniacs.com/es/races/xv-san-silvestre-la-calzada-de-oropesa",
+   "cartel": null,
+   "precios": [
+    {
+     "nombre": "Absoluta",
+     "euros": 0.0
+    }
+   ],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en la ficha"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "sportmaniacs",
+     "url": "https://sportmaniacs.com/es/races/xv-san-silvestre-la-calzada-de-oropesa"
+    }
+   ],
+   "resultados": {
+    "url": "https://sportmaniacs.com/es/races/xv-san-silvestre-la-calzada-de-oropesa#results",
     "tipo": "carrera"
    }
   },
@@ -4057,7 +3849,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -4184,7 +3976,24 @@
    "estado_fuente": null,
    "url_inscripcion": "https://inscrik.com/evento/xxxix-san-silvestre-el-ejido-2026/",
    "cartel": "https://inscrik.com/media/banners/Cartel-San-Silvestre-2026.jpg",
-   "precios": [],
+   "precios": [
+    {
+     "nombre": "10K",
+     "euros": 0.0
+    },
+    {
+     "nombre": "5K",
+     "euros": 0.0
+    },
+    {
+     "nombre": "Infantil",
+     "euros": 0.0
+    },
+    {
+     "nombre": "Cadete",
+     "euros": 0.0
+    }
+   ],
    "previos": [],
    "avisos_calidad": [
     {
@@ -4204,6 +4013,10 @@
     {
      "id": "cruzandolameta",
      "url": "https://www.cruzandolameta.es/pruebas/xxxix-san-silvestre-el-ejido-2026/"
+    },
+    {
+     "id": "sportmaniacs",
+     "url": "https://sportmaniacs.com/es/races/xxxix-san-silvestre-el-ejido-2026"
     }
    ],
    "resultados": {
@@ -4343,7 +4156,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -4394,51 +4207,6 @@
     {
      "id": "fdmvalencia",
      "url": "https://www.fdmvalencia.es/es/eventos/ii-san-silvestre-cvn-carpesa/"
-    }
-   ],
-   "resultados": null
-  },
-  {
-   "id": "2026-12-27-el-puerto-de-santa-maria-san-silvestre-el-puerto-de-santa-maria",
-   "nombre": "San Silvestre El Puerto de Santa María",
-   "fecha": "2026-12-27",
-   "hora": "10:00",
-   "poblacion": "El Puerto de Santa María",
-   "provincia": "Cádiz",
-   "comunidad": "andalucia",
-   "coords": [
-    36.6004,
-    -6.2253
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    5.5
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.runnink.com/evento/san-silvestre-el-puerto-de-santa-mar-a/140",
-   "cartel": "https://www.runnink.com/assets/cartel/san-silvestre-elpuerto-2026.jpeg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Precio y cierre de inscripción en la ficha de Runnink"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "runnink",
-     "url": "https://www.runnink.com/evento/san-silvestre-el-puerto-de-santa-mar-a/140"
-    },
-    {
-     "id": "carmonapaez",
-     "url": "https://www.clubcarmonapaez.com/carrera/1767"
     }
    ],
    "resultados": null
@@ -4581,114 +4349,6 @@
    }
   },
   {
-   "id": "2026-12-27-mao-v-sant-silvestre-mao-illa-de-menorca-2026",
-   "nombre": "V Sant Silvestre Maó - Illa de Menorca 2026",
-   "fecha": "2026-12-27",
-   "hora": "10:00",
-   "poblacion": "Maó",
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": [
-    39.8895,
-    4.2662
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    6.5
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción no indicado en Elitechip"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "elitechip",
-     "url": "https://www.elitechip.net/es/competiciones/v-sant-silvestre-mao-illa-de-menorca-2026"
-    },
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/29122/"
-    }
-   ],
-   "resultados": {
-    "url": "https://www.elitechip.net/es/competiciones/v-sant-silvestre-mao-illa-de-menorca-2026/clasificacion",
-    "tipo": "carrera"
-   }
-  },
-  {
-   "id": "2026-12-27-santa-margalida-xiii-sant-silvestre-ca-n-picafort-2026",
-   "nombre": "XIII Sant Silvestre Ca'n Picafort 2026",
-   "fecha": "2026-12-27",
-   "hora": "10:00",
-   "poblacion": "Santa Margalida",
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": [
-    39.7034,
-    3.1027
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    7.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción no indicado en Elitechip"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Municipio no indicado en la FAIB (isla: Mallorca)"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "elitechip",
-     "url": "https://www.elitechip.net/es/competiciones/xiii-sant-silvestre-ca-n-picafort-2026"
-    },
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/29332/"
-    }
-   ],
-   "resultados": {
-    "url": "https://www.elitechip.net/es/competiciones/xiii-sant-silvestre-ca-n-picafort-2026/clasificacion",
-    "tipo": "carrera"
-   }
-  },
-  {
    "id": "2026-12-27-castilblanco-de-los-arroyos-xix-carrera-popular-clasica-de-castilblanco",
    "nombre": "XIX Carrera Popular Clásica de Castilblanco",
    "fecha": "2026-12-27",
@@ -4775,27 +4435,52 @@
    }
   },
   {
-   "id": "2026-12-27-el-astillero-ix-san-silvestre-solidaria-de-el-astillero",
-   "nombre": "IX San Silvestre Solidaria de El Astillero",
+   "id": "2026-12-27-astillero-el-san-silvestre-de-astillero-2026",
+   "nombre": "San Silvestre de Astillero 2026",
    "fecha": "2026-12-27",
    "hora": "10:15",
-   "poblacion": "El Astillero",
+   "poblacion": "Astillero (El)",
    "provincia": "Cantabria",
    "comunidad": "cantabria",
    "coords": [
-    43.4002,
-    -3.8186
+    43.4008,
+    -3.8248
    ],
    "modalidad": "asfalto",
    "distancias_km": [],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
    "estado_fuente": null,
-   "url_inscripcion": null,
+   "url_inscripcion": "https://sportmaniacs.com/es/races/astilllero",
    "cartel": null,
-   "precios": [],
+   "precios": [
+    {
+     "nombre": "Atletas Sub16 Absolutos",
+     "euros": 0.0
+    },
+    {
+     "nombre": "Sub14, Sub12 y Sub10 Masculino",
+     "euros": 0.0
+    },
+    {
+     "nombre": "Sub14, Sub12 y Sub10 Femenino",
+     "euros": 0.0
+    },
+    {
+     "nombre": "Sub08 Masculino",
+     "euros": 0.0
+    },
+    {
+     "nombre": "Sub08 Femenino",
+     "euros": 0.0
+    }
+   ],
    "previos": [],
    "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en la ficha"
+    },
     {
      "tipo": "pendiente_cartel",
      "texto": "Precio, cierre de inscripción y distancias en la ficha o el reglamento de la FCA"
@@ -4807,49 +4492,71 @@
    "calidad": "pendiente_cartel",
    "fuentes": [
     {
+     "id": "sportmaniacs",
+     "url": "https://sportmaniacs.com/es/races/astilllero"
+    },
+    {
      "id": "fcatle",
      "url": "https://www.fcatle.com/evento/27122026/"
     }
    ],
-   "resultados": null
+   "resultados": {
+    "url": "https://sportmaniacs.com/es/races/astilllero#results",
+    "tipo": "carrera"
+   }
   },
   {
-   "id": "2026-12-27-jerez-de-la-frontera-carrera-reyes-magos-ningun-ninos-sin-juguete",
-   "nombre": "Carrera Reyes Magos Ningún Niños Sin Juguete",
+   "id": "2026-12-27-oliana-cursa-del-nassos-d-oliana",
+   "nombre": "Cursa del nassos d'Oliana",
    "fecha": "2026-12-27",
    "hora": "10:30",
-   "poblacion": "Jerez de la Frontera",
-   "provincia": "Cádiz",
-   "comunidad": "andalucia",
+   "poblacion": "Oliana",
+   "provincia": "Lleida",
+   "comunidad": "cataluna",
    "coords": [
-    36.6817,
-    -6.1377
+    42.0952,
+    1.3108
    ],
    "modalidad": "asfalto",
    "distancias_km": [
-    4.5
+    5.0,
+    10.0
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.runnink.com/evento/carrera-reyes-magos-ning-n-ni-os-sin-juguete/150",
-   "cartel": "https://www.runnink.com/assets/cartel/carrera-reyes-magos-ningun-ninos-sin-juguete-2026.jpg",
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://iter5.cat/inscripcions/formCursa.php?id=2152",
+   "cartel": "https://cronosports.com/evento/cursa-dels-nassos-2026/poster",
    "precios": [],
-   "previos": [],
+   "previos": [
+    "Web oficial: http://cursadelsnassos.blogspot.com/"
+   ],
    "avisos_calidad": [
     {
      "tipo": "pendiente_cartel",
-     "texto": "Precio y cierre de inscripción en la ficha de Runnink"
+     "texto": "Cierre de inscripción en el formulario de Iter5"
+    },
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de CronoSports"
     }
    ],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "desconocido",
+   "estado": "abierta",
    "calidad": "pendiente_cartel",
    "fuentes": [
     {
-     "id": "runnink",
-     "url": "https://www.runnink.com/evento/carrera-reyes-magos-ning-n-ni-os-sin-juguete/150"
+     "id": "iter5",
+     "url": "https://iter5.cat/inscripcions/formCursa.php?id=2152"
+    },
+    {
+     "id": "cronosports",
+     "url": "https://cronosports.com/evento/cursa-dels-nassos-2026"
+    },
+    {
+     "id": "gotrail",
+     "url": "https://gotrail.run/es/carrera/cursa-dels-nassos-doliana"
     }
    ],
    "resultados": null
@@ -4872,7 +4579,7 @@
     10.0
    ],
    "inscripcion_desde": "2026-11-27T00:00",
-   "inscripcion_hasta": "2026-12-23T23:59",
+   "inscripcion_hasta": "2026-12-26T23:59",
    "estado_fuente": null,
    "url_inscripcion": "https://web.rockthesport.com/es/event/vii-cursa-sant-silvestre-gregoriana",
    "cartel": "https://rtsfiles.blob.core.windows.net/manager/1785/library/root/21caa5c7-fee5-4b4c-a35a-e268e0deb068.jpeg",
@@ -5100,49 +4807,6 @@
    }
   },
   {
-   "id": "2026-12-27-nava-del-rey-cross-san-silvestre-nava-del-rey",
-   "nombre": "Cross San Silvestre Nava del Rey",
-   "fecha": "2026-12-27",
-   "hora": "11:00",
-   "poblacion": "Nava del Rey",
-   "provincia": "Valladolid",
-   "comunidad": "castilla-y-leon",
-   "coords": [
-    41.3304246,
-    -5.0807729
-   ],
-   "modalidad": "cross",
-   "distancias_km": [
-    6.8
-   ],
-   "inscripcion_desde": "2026-12-02T09:00",
-   "inscripcion_hasta": "2026-12-25T15:00",
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.avaibooksports.com/inscripcion/cross-san-silvestre-nava-del-rey-1/",
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "abierta",
-   "calidad": "fuente",
-   "fuentes": [
-    {
-     "id": "runvasport",
-     "url": "https://www.avaibooksports.com/inscripcion/cross-san-silvestre-nava-del-rey-1/"
-    },
-    {
-     "id": "gotrail",
-     "url": "https://gotrail.run/es/carrera/cross-san-silvestre-nava-del-rey"
-    }
-   ],
-   "resultados": {
-    "url": "https://www.avaibooksports.com/inscripcion/cross-san-silvestre-nava-del-rey-1/clasificaciones/",
-    "tipo": "carrera"
-   }
-  },
-  {
    "id": "2026-12-27-faura-faura-contra-el-cancer-2026",
    "nombre": "Faura Contra el Cáncer 2026",
    "fecha": "2026-12-27",
@@ -5166,7 +4830,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -5679,48 +5343,12 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
      "id": "timinglap",
      "url": "https://inscripcionesdeportivas.timinglap.com/inscripcion/xv-san-silvestre-de-villaverde-alto/"
-    }
-   ],
-   "resultados": null
-  },
-  {
-   "id": "2026-12-27-albox-xx-san-silvestre-albojense",
-   "nombre": "XX San Silvestre Albojense",
-   "fecha": "2026-12-27",
-   "hora": "11:00",
-   "poblacion": "Albox",
-   "provincia": "Almería",
-   "comunidad": "andalucia",
-   "coords": [
-    37.388,
-    -2.1456
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    4.2
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://montureventos.com/eventos/xx-san-silvestre-albojense/",
-   "cartel": "https://montureventos.com/wp-content/uploads/2026/11/Cartel-San-Silvestre-Albojense-26-1-707x1024.jpeg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "fuente",
-   "fuentes": [
-    {
-     "id": "montur",
-     "url": "https://montureventos.com/eventos/xx-san-silvestre-albojense/"
     }
    ],
    "resultados": null
@@ -5782,8 +5410,8 @@
     4.0
    ],
    "inscripcion_desde": null,
-   "inscripcion_hasta": "2026-12-24T00:00",
-   "estado_fuente": "abierta",
+   "inscripcion_hasta": null,
+   "estado_fuente": "cerrada",
    "url_inscripcion": "https://www.321go.es/Carrera/Detail/599-xxxisansilvestrelena2026",
    "cartel": "https://www.321go.es/Uploads/Image/Carrera/webp-1440x1280-q82/2020aca2306641ae9ccf5a122c68042a.jpg.webp",
    "precios": [],
@@ -5791,7 +5419,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -5955,7 +5583,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -6209,11 +5837,11 @@
    "resultados": null
   },
   {
-   "id": "2026-12-27-tijola-vii-san-silvestre-tijola-2026",
+   "id": "2026-12-27-plaza-del-ayuntamiento-de-tijola-vii-san-silvestre-tijola-2026",
    "nombre": "VII San Silvestre Tíjola 2026",
    "fecha": "2026-12-27",
    "hora": "16:15",
-   "poblacion": "Tíjola",
+   "poblacion": "Plaza del Ayuntamiento de Tíjola",
    "provincia": "Almería",
    "comunidad": "andalucia",
    "coords": [
@@ -6225,10 +5853,10 @@
     6.0
    ],
    "inscripcion_desde": "2026-12-10T14:00",
-   "inscripcion_hasta": "2026-12-23T23:59",
-   "estado_fuente": "abierta",
-   "url_inscripcion": "https://www.cruzandolameta.es/pruebas/vii-san-silvestre-tijola-2026/",
-   "cartel": "https://www.cruzandolameta.es/media-clm/carteles/vii-san-silvestre-tijola-2026-229fe92e97.webp",
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://inscrik.com/evento/vii-san-silvestre-tijola-2026/",
+   "cartel": "https://inscrik.com/media/banners/Cartel_VII_San_Silvestre_Tijola_2026_16h.jpg",
    "precios": [
     {
      "nombre": "San Silvestre Adultos 6 Km",
@@ -6236,19 +5864,24 @@
     }
    ],
    "previos": [],
-   "avisos_calidad": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en la ficha"
+    }
+   ],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
-   "calidad": "fuente",
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
    "fuentes": [
-    {
-     "id": "cruzandolameta",
-     "url": "https://www.cruzandolameta.es/pruebas/vii-san-silvestre-tijola-2026/"
-    },
     {
      "id": "inscrik",
      "url": "https://inscrik.com/evento/vii-san-silvestre-tijola-2026/"
+    },
+    {
+     "id": "cruzandolameta",
+     "url": "https://www.cruzandolameta.es/pruebas/vii-san-silvestre-tijola-2026/"
     }
    ],
    "resultados": {
@@ -6873,6 +6506,42 @@
    "resultados": null
   },
   {
+   "id": "2026-12-27-nava-del-rey-cross-san-silvestre-nava-del-rey",
+   "nombre": "Cross San Silvestre Nava del Rey",
+   "fecha": "2026-12-27",
+   "hora": null,
+   "poblacion": "Nava del Rey",
+   "provincia": "Valladolid",
+   "comunidad": "castilla-y-leon",
+   "coords": [
+    41.3305607,
+    -5.0819935
+   ],
+   "modalidad": "cross",
+   "distancias_km": [
+    6.8
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "gotrail",
+     "url": "https://gotrail.run/es/carrera/cross-san-silvestre-nava-del-rey"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2026-12-27-san-agustin-del-guadalix-cross-solidario-san-silvestre-san-agustin-del-guadalix",
    "nombre": "Cross Solidario San Silvestre - San Agustín del Guadalix",
    "fecha": "2026-12-27",
@@ -7004,54 +6673,6 @@
     "url": "https://sportmaniacs.com/es/races/cursa-de-muntanya-de-nadal-de-torrelavit-2026#results",
     "tipo": "carrera"
    }
-  },
-  {
-   "id": "2026-12-27-oliana-cursa-del-nassos-d-oliana",
-   "nombre": "Cursa del nassos d'Oliana",
-   "fecha": "2026-12-27",
-   "hora": null,
-   "poblacion": "Oliana",
-   "provincia": "Lleida",
-   "comunidad": "cataluna",
-   "coords": [
-    42.0952,
-    1.3108
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    5.0,
-    10.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": "abierta",
-   "url_inscripcion": "https://iter5.cat/inscripcions/formCursa.php?id=2152",
-   "cartel": null,
-   "precios": [],
-   "previos": [
-    "Web oficial: http://cursadelsnassos.blogspot.com/"
-   ],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el formulario de Iter5"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "abierta",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "iter5",
-     "url": "https://iter5.cat/inscripcions/formCursa.php?id=2152"
-    },
-    {
-     "id": "gotrail",
-     "url": "https://gotrail.run/es/carrera/cursa-dels-nassos-doliana"
-    }
-   ],
-   "resultados": null
   },
   {
    "id": "2026-12-27-tejeda-gran-canaria-o-meeting",
@@ -7347,47 +6968,6 @@
     "url": "https://sportmaniacs.com/es/races/27-12-2026-iv-san-silvestre-montehermoso-2026#results",
     "tipo": "carrera"
    }
-  },
-  {
-   "id": "2026-12-27-mula-iv-san-silvestre-mula-2026",
-   "nombre": "IV San Silvestre Mula 2026",
-   "fecha": "2026-12-27",
-   "hora": null,
-   "poblacion": "Mula",
-   "provincia": "Murcia",
-   "comunidad": "murcia",
-   "coords": [
-    38.0419,
-    -1.4907
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    5.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.babelsport.com/evento/iv-san-silvestre-mula-2026/",
-   "cartel": "https://www.dorsal21.com/carteles/babelsport-512-66117f62d673b48c17abf64f.jpg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Hora y plazo de inscripción en la ficha de BabelSport/Dorsal21"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "dorsal21",
-     "url": "https://www.babelsport.com/evento/iv-san-silvestre-mula-2026/"
-    }
-   ],
-   "resultados": null
   },
   {
    "id": "2026-12-27-carcaixent-iv-sant-silvestre-bressol-de-la-taronja-carcaixent",
@@ -7817,20 +7397,28 @@
    ],
    "modalidad": "asfalto",
    "distancias_km": [
-    2.71,
-    5.42
+    6.0
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
    "estado_fuente": null,
    "url_inscripcion": "https://www.sansilvestredealmeria.com/",
    "cartel": "https://www.tucarrera.es/assets/carteles/20260830_091612_san-silvestre-ciudad-de-almeria_08652e_1200.webp",
-   "precios": [],
+   "precios": [
+    {
+     "nombre": "6k",
+     "euros": 0.0
+    }
+   ],
    "previos": [],
    "avisos_calidad": [
     {
      "tipo": "pendiente_cartel",
      "texto": "Hora y plazo de inscripción no indicados en el directorio (ver la web oficial)"
+    },
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en la ficha"
     }
    ],
    "fecha_estimada": false,
@@ -7841,9 +7429,16 @@
     {
      "id": "tucarrera",
      "url": "https://www.sansilvestredealmeria.com/"
+    },
+    {
+     "id": "sportmaniacs",
+     "url": "https://sportmaniacs.com/es/races/san-silvestre-ciudad-de-almera-2026"
     }
    ],
-   "resultados": null
+   "resultados": {
+    "url": "https://sportmaniacs.com/es/races/san-silvestre-ciudad-de-almera-2026#results",
+    "tipo": "carrera"
+   }
   },
   {
    "id": "2026-12-27-corralejo-san-silvestre-corralejo-by-c-c-el-campanario",
@@ -8175,6 +7770,44 @@
     "url": "https://sportmaniacs.com/es/races/san-silvestre-de-el-viso-de-san-juan-2026#results",
     "tipo": "carrera"
    }
+  },
+  {
+   "id": "2026-12-27-el-puerto-de-santa-maria-san-silvestre-el-puerto-de-santa-maria",
+   "nombre": "San Silvestre el Puerto de Santa María",
+   "fecha": "2026-12-27",
+   "hora": null,
+   "poblacion": "El Puerto de Santa María",
+   "provincia": "Cádiz",
+   "comunidad": "andalucia",
+   "coords": [
+    36.6004,
+    -6.2253
+   ],
+   "modalidad": "asfalto",
+   "distancias_km": [
+    5.0,
+    5.5,
+    8.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "carmonapaez",
+     "url": "https://www.clubcarmonapaez.com/carrera/1767"
+    }
+   ],
+   "resultados": null
   },
   {
    "id": "2026-12-27-el-verger-sant-silvestre-el-verger",
@@ -8529,6 +8162,50 @@
    }
   },
   {
+   "id": "2026-12-27-mao-v-sant-silvestre-mao-illa-de-menorca-2026",
+   "nombre": "V Sant Silvestre Maó - Illa de Menorca 2026",
+   "fecha": "2026-12-27",
+   "hora": null,
+   "poblacion": "Maó",
+   "provincia": "Baleares",
+   "comunidad": "baleares",
+   "coords": [
+    39.8895,
+    4.2662
+   ],
+   "modalidad": null,
+   "distancias_km": [
+    6.5
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en Elitechip"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "elitechip",
+     "url": "https://www.elitechip.net/es/competiciones/v-sant-silvestre-mao-illa-de-menorca-2026"
+    }
+   ],
+   "resultados": {
+    "url": "https://www.elitechip.net/es/competiciones/v-sant-silvestre-mao-illa-de-menorca-2026/clasificacion",
+    "tipo": "carrera"
+   }
+  },
+  {
    "id": "2026-12-27-castropol-x-carrera-de-navidad-villa-de-figueras-2026",
    "nombre": "X Carrera de Navidad Villa de Figueras 2026",
    "fecha": "2026-12-27",
@@ -8753,6 +8430,99 @@
    }
   },
   {
+   "id": "2026-12-27-navalmorales-los-xiii-carrera-del-aceite-los-navalmorales",
+   "nombre": "XIII Carrera del aceite Los Navalmorales",
+   "fecha": "2026-12-27",
+   "hora": null,
+   "poblacion": "Navalmorales (Los)",
+   "provincia": "Toledo",
+   "comunidad": "castilla-la-mancha",
+   "coords": [
+    39.7228,
+    -4.6392
+   ],
+   "modalidad": "asfalto",
+   "distancias_km": [
+    5.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://sportmaniacs.com/es/races/xiii-carrera-del-aceite-los-navalmorales",
+   "cartel": null,
+   "precios": [
+    {
+     "nombre": "Abs",
+     "euros": 0.0
+    }
+   ],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en la ficha"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "sportmaniacs",
+     "url": "https://sportmaniacs.com/es/races/xiii-carrera-del-aceite-los-navalmorales"
+    }
+   ],
+   "resultados": {
+    "url": "https://sportmaniacs.com/es/races/xiii-carrera-del-aceite-los-navalmorales#results",
+    "tipo": "carrera"
+   }
+  },
+  {
+   "id": "2026-12-27-santa-margalida-xiii-sant-silvestre-ca-n-picafort-2026",
+   "nombre": "XIII Sant Silvestre Ca'n Picafort 2026",
+   "fecha": "2026-12-27",
+   "hora": null,
+   "poblacion": "Santa Margalida",
+   "provincia": "Baleares",
+   "comunidad": "baleares",
+   "coords": [
+    39.7034,
+    3.1027
+   ],
+   "modalidad": null,
+   "distancias_km": [
+    7.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en Elitechip"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "elitechip",
+     "url": "https://www.elitechip.net/es/competiciones/xiii-sant-silvestre-ca-n-picafort-2026"
+    }
+   ],
+   "resultados": {
+    "url": "https://www.elitechip.net/es/competiciones/xiii-sant-silvestre-ca-n-picafort-2026/clasificacion",
+    "tipo": "carrera"
+   }
+  },
+  {
    "id": "2026-12-27-a-rua-xv-carreira-e-andaina-popular-do-nadal",
    "nombre": "XV Carreira e Andaina Popular do Nadal",
    "fecha": "2026-12-27",
@@ -8866,7 +8636,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -9036,6 +8806,59 @@
    "resultados": {
     "url": "https://www.fetacyl.org/listado-resultados/",
     "tipo": "listado"
+   }
+  },
+  {
+   "id": "2026-12-27-villaseca-de-la-sagra-xxviii-san-silvestre-villasecana-2026",
+   "nombre": "XXVIII San Silvestre Villasecana 2026",
+   "fecha": "2026-12-27",
+   "hora": null,
+   "poblacion": "Villaseca de la Sagra",
+   "provincia": "Toledo",
+   "comunidad": "castilla-la-mancha",
+   "coords": [
+    39.9658,
+    -3.8646
+   ],
+   "modalidad": "asfalto",
+   "distancias_km": [
+    6.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://sportmaniacs.com/es/races/xxviii-san-silvestre-villasecana-2026",
+   "cartel": null,
+   "precios": [
+    {
+     "nombre": "Absoluta",
+     "euros": 0.0
+    },
+    {
+     "nombre": "Absoluta Local",
+     "euros": 0.0
+    }
+   ],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en la ficha"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "sportmaniacs",
+     "url": "https://sportmaniacs.com/es/races/xxviii-san-silvestre-villasecana-2026"
+    }
+   ],
+   "resultados": {
+    "url": "https://sportmaniacs.com/es/races/xxviii-san-silvestre-villasecana-2026#results",
+    "tipo": "carrera"
    }
   },
   {
@@ -9400,103 +9223,6 @@
    }
   },
   {
-   "id": "2026-12-29-chipiona-xxxiii-san-silvestre-chipionera",
-   "nombre": "XXXIII San Silvestre Chipionera",
-   "fecha": "2026-12-29",
-   "hora": "16:30",
-   "poblacion": "Chipiona",
-   "provincia": "Cádiz",
-   "comunidad": "andalucia",
-   "coords": [
-    36.7355,
-    -6.4348
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    6.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.runnink.com/evento/xxxiii-san-silvestre-chipionera/113",
-   "cartel": "https://www.runnink.com/assets/cartel/sansilvestre-chipiona-2026.jpeg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Precio y cierre de inscripción en la ficha de Runnink"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "runnink",
-     "url": "https://www.runnink.com/evento/xxxiii-san-silvestre-chipionera/113"
-    },
-    {
-     "id": "carmonapaez",
-     "url": "https://www.clubcarmonapaez.com/carrera/1732"
-    }
-   ],
-   "resultados": null
-  },
-  {
-   "id": "2026-12-29-alaior-xiv-sant-silvestre-nocturna-alaior-2026",
-   "nombre": "XIV Sant Silvestre Nocturna Alaior 2026",
-   "fecha": "2026-12-29",
-   "hora": "18:30",
-   "poblacion": "Alaior",
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": [
-    39.9337,
-    4.1398
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    3.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción no indicado en Elitechip"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "elitechip",
-     "url": "https://www.elitechip.net/es/competiciones/xiv-sant-silvestre-nocturna-alaior-2026"
-    },
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/29281/"
-    }
-   ],
-   "resultados": {
-    "url": "https://www.elitechip.net/es/competiciones/xiv-sant-silvestre-nocturna-alaior-2026/clasificacion",
-    "tipo": "carrera"
-   }
-  },
-  {
    "id": "2026-12-29-mislata-mislata-contra-el-cancer-2026",
    "nombre": "Mislata Contra el Cáncer 2026",
    "fecha": "2026-12-29",
@@ -9575,6 +9301,50 @@
    }
   },
   {
+   "id": "2026-12-29-alaior-xiv-sant-silvestre-nocturna-alaior-2026",
+   "nombre": "XIV Sant Silvestre Nocturna Alaior 2026",
+   "fecha": "2026-12-29",
+   "hora": null,
+   "poblacion": "Alaior",
+   "provincia": "Baleares",
+   "comunidad": "baleares",
+   "coords": [
+    39.9337,
+    4.1398
+   ],
+   "modalidad": null,
+   "distancias_km": [
+    3.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en Elitechip"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "elitechip",
+     "url": "https://www.elitechip.net/es/competiciones/xiv-sant-silvestre-nocturna-alaior-2026"
+    }
+   ],
+   "resultados": {
+    "url": "https://www.elitechip.net/es/competiciones/xiv-sant-silvestre-nocturna-alaior-2026/clasificacion",
+    "tipo": "carrera"
+   }
+  },
+  {
    "id": "2026-12-29-torrent-xvii-san-silvetre-solidaria-ciutat-de-torrent",
    "nombre": "XVII San Silvetre Solidària Ciutat de Torrent",
    "fecha": "2026-12-29",
@@ -9617,19 +9387,22 @@
    }
   },
   {
-   "id": "2026-12-30-pinilla-del-valle-san-silvestre-de-la-juventud-veterana",
-   "nombre": "¡san Silvestre de la Juventud Veterana!",
-   "fecha": "2026-12-30",
-   "hora": "12:00",
-   "poblacion": "Pinilla del Valle",
-   "provincia": "Madrid",
-   "comunidad": "madrid",
+   "id": "2026-12-29-chipiona-xxxiii-san-silvestre-chipionera",
+   "nombre": "XXXIII San Silvestre Chipionera",
+   "fecha": "2026-12-29",
+   "hora": null,
+   "poblacion": "Chipiona",
+   "provincia": "Cádiz",
+   "comunidad": "andalucia",
    "coords": [
-    40.9262,
-    -3.8185
+    36.7355,
+    -6.4348
    ],
    "modalidad": "asfalto",
-   "distancias_km": [],
+   "distancias_km": [
+    6.0,
+    8.0
+   ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
    "estado_fuente": null,
@@ -9637,20 +9410,15 @@
    "cartel": null,
    "precios": [],
    "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Agenda municipal: el cierre de inscripción y las distancias están en el cartel o la normativa"
-    }
-   ],
+   "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
    "estado": "desconocido",
-   "calidad": "pendiente_cartel",
+   "calidad": "fuente",
    "fuentes": [
     {
-     "id": "aytos_madrid",
-     "url": "https://www.pinilladelvalle.org/event/san-silvestre-de-la-juventud-veterana/"
+     "id": "carmonapaez",
+     "url": "https://www.clubcarmonapaez.com/carrera/1732"
     }
    ],
    "resultados": null
@@ -9712,10 +9480,10 @@
     5.0
    ],
    "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://inscrik.com/evento/san-silvestre-vegas-del-genil-2026/",
-   "cartel": "https://inscrik.com/media/banners/CARTEL_wAWVith.jpg",
+   "inscripcion_hasta": "2026-12-27T23:59",
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.cruzandolameta.es/pruebas/san-silvestre-vegas-del-genil-2026/",
+   "cartel": "https://www.cruzandolameta.es/media-clm/carteles/san-silvestre-vegas-del-genil-2026-dd9e3e9fc9.webp",
    "precios": [
     {
      "nombre": "San Silvestre 5K (19:00h)",
@@ -9727,24 +9495,19 @@
     }
    ],
    "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción no indicado en la ficha"
-    }
-   ],
+   "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
+   "estado": "abierta",
+   "calidad": "fuente",
    "fuentes": [
-    {
-     "id": "inscrik",
-     "url": "https://inscrik.com/evento/san-silvestre-vegas-del-genil-2026/"
-    },
     {
      "id": "cruzandolameta",
      "url": "https://www.cruzandolameta.es/pruebas/san-silvestre-vegas-del-genil-2026/"
+    },
+    {
+     "id": "inscrik",
+     "url": "https://inscrik.com/evento/san-silvestre-vegas-del-genil-2026/"
     }
    ],
    "resultados": {
@@ -10257,7 +10020,7 @@
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
-   "estado_fuente": "abierta",
+   "estado_fuente": "cerrada",
    "url_inscripcion": "https://www.somesport.com/sant-silvestre-denia/adults-26.php",
    "cartel": null,
    "precios": [],
@@ -10270,7 +10033,7 @@
    ],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "pendiente_cartel",
    "fuentes": [
     {
@@ -11203,7 +10966,7 @@
    "inscripcion_hasta": "2026-12-29T16:00",
    "estado_fuente": null,
    "url_inscripcion": "https://web.rockthesport.com/es/event/san-silvestre-seguntina-2026",
-   "cartel": "https://rtsfiles.blob.core.windows.net/manager/11136/library/root/4b30648c-944e-4041-a464-382d49956c8a.jpg",
+   "cartel": "https://rtsfiles.blob.core.windows.net/manager/11136/library/root/04d32dd3-f202-44d9-8208-ec20d3ed2c5f.jpeg",
    "precios": [],
    "previos": [],
    "avisos_calidad": [],
@@ -11219,43 +10982,6 @@
    ],
    "resultados": {
     "url": "https://web.rockthesport.com/es/event/san-silvestre-seguntina-2026",
-    "tipo": "carrera"
-   }
-  },
-  {
-   "id": "2026-12-31-madrid-i-carrera-de-viudas-de-vallecas",
-   "nombre": "I Carrera de Viudas de Vallecas",
-   "fecha": "2026-12-31",
-   "hora": "11:00",
-   "poblacion": "Madrid",
-   "provincia": "Madrid",
-   "comunidad": "madrid",
-   "coords": [
-    40.39081669999999,
-    -3.6654475
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [],
-   "inscripcion_desde": "2026-12-31T11:00",
-   "inscripcion_hasta": "2026-12-31T13:30",
-   "estado_fuente": null,
-   "url_inscripcion": "https://web.rockthesport.com/es/event/i-carrera-de-viudas-de-vallecas",
-   "cartel": "https://rtsfiles.blob.core.windows.net/manager/16256/library/root/e84e2f99-d97d-4d1a-ab64-3f7e03a8c154.jpeg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "no_abierta",
-   "calidad": "fuente",
-   "fuentes": [
-    {
-     "id": "rockthesport",
-     "url": "https://web.rockthesport.com/es/event/i-carrera-de-viudas-de-vallecas"
-    }
-   ],
-   "resultados": {
-    "url": "https://web.rockthesport.com/es/event/i-carrera-de-viudas-de-vallecas",
     "tipo": "carrera"
    }
   },
@@ -11402,45 +11128,6 @@
     "url": "https://web.rockthesport.com/es/event/san-silvestre-majadahonda-",
     "tipo": "carrera"
    }
-  },
-  {
-   "id": "2026-12-31-pinilla-del-valle-san-silvestre-pinillana",
-   "nombre": "San Silvestre Pinillana",
-   "fecha": "2026-12-31",
-   "hora": "11:00",
-   "poblacion": "Pinilla del Valle",
-   "provincia": "Madrid",
-   "comunidad": "madrid",
-   "coords": [
-    40.9262,
-    -3.8185
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Agenda municipal: el cierre de inscripción y las distancias están en el cartel o la normativa"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "aytos_madrid",
-     "url": "https://www.pinilladelvalle.org/event/san-silvestre-pinillana/"
-    }
-   ],
-   "resultados": null
   },
   {
    "id": "2026-12-31-alpedrete-x-san-silvestre-solidaria-alpedretena",
@@ -12339,58 +12026,6 @@
    }
   },
   {
-   "id": "2026-12-31-inca-42a-sant-silvestre-ciutat-d-inca-2026",
-   "nombre": "42a Sant Silvestre Ciutat d'Inca 2026",
-   "fecha": "2026-12-31",
-   "hora": "15:00",
-   "poblacion": "Inca",
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": [
-    39.7211,
-    2.9111
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    6.1
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción no indicado en Elitechip"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "elitechip",
-     "url": "https://www.elitechip.net/es/competiciones/42a-sant-silvestre-ciutat-d-inca-2026"
-    },
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/29356/"
-    }
-   ],
-   "resultados": {
-    "url": "https://www.elitechip.net/es/competiciones/42a-sant-silvestre-ciutat-d-inca-2026/clasificacion",
-    "tipo": "carrera"
-   }
-  },
-  {
    "id": "2026-12-31-aviles-xxxix-total-energies-san-silvestre-avilesina",
    "nombre": "XXXIX Total Energies San Silvestre Avilesina",
    "fecha": "2026-12-31",
@@ -12567,56 +12202,6 @@
    ],
    "resultados": {
     "url": "https://web.rockthesport.com/es/event/san-silvestre-de-nava-2026",
-    "tipo": "carrera"
-   }
-  },
-  {
-   "id": "2026-12-31-sant-llorenc-des-cardassar-sant-silvestre-llorencina-2026",
-   "nombre": "Sant Silvestre LLorencina 2026",
-   "fecha": "2026-12-31",
-   "hora": "16:00",
-   "poblacion": "Sant Llorenç des Cardassar",
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": [
-    39.6107,
-    3.2855
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción no indicado en Elitechip"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "elitechip",
-     "url": "https://www.elitechip.net/es/competiciones/sant-silvestre-llorencina-2026"
-    },
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/29231/"
-    }
-   ],
-   "resultados": {
-    "url": "https://www.elitechip.net/es/competiciones/sant-silvestre-llorencina-2026/clasificacion",
     "tipo": "carrera"
    }
   },
@@ -12883,60 +12468,6 @@
    ],
    "resultados": {
     "url": "https://web.rockthesport.com/es/event/xli-urte-zaharrezko-krosa-villabona-zizurkil",
-    "tipo": "carrera"
-   }
-  },
-  {
-   "id": "2026-12-31-eivissa-xlix-pujada-a-la-catedral-2026",
-   "nombre": "XLIX Pujada a la Catedral 2026",
-   "fecha": "2026-12-31",
-   "hora": "16:30",
-   "poblacion": "Eivissa",
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": [
-    38.9744,
-    1.4197
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción no indicado en Elitechip"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Municipio no indicado en la FAIB (isla: Eivissa)"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "elitechip",
-     "url": "https://www.elitechip.net/es/competiciones/xlix-pujada-a-la-catedral-2026"
-    },
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/29327/"
-    }
-   ],
-   "resultados": {
-    "url": "https://www.elitechip.net/es/competiciones/xlix-pujada-a-la-catedral-2026/clasificacion",
     "tipo": "carrera"
    }
   },
@@ -13651,10 +13182,6 @@
    "calidad": "pendiente_cartel",
    "fuentes": [
     {
-     "id": "dorsal21",
-     "url": "https://www.alcanzatumeta.es/inscrip-previa.php?id=1291494"
-    },
-    {
      "id": "alcanzatumeta",
      "url": "https://alcanzatumeta.es/san-silvestre-de-murcia-2026"
     }
@@ -13712,58 +13239,6 @@
     }
    ],
    "resultados": null
-  },
-  {
-   "id": "2026-12-31-calvia-xiv-veolia-sant-silvestre-calvianera-2026",
-   "nombre": "XIV Veolia Sant Silvestre Calvianera 2026",
-   "fecha": "2026-12-31",
-   "hora": "17:00",
-   "poblacion": "Calvià",
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": [
-    39.5496,
-    2.5184
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    6.7
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción no indicado en Elitechip"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "elitechip",
-     "url": "https://www.elitechip.net/es/competiciones/veoliasantsilvestre26"
-    },
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/29129/"
-    }
-   ],
-   "resultados": {
-    "url": "https://www.elitechip.net/es/competiciones/veoliasantsilvestre26/clasificacion",
-    "tipo": "carrera"
-   }
   },
   {
    "id": "2026-12-31-logrono-xlii-san-silvestre-logronesa",
@@ -13911,7 +13386,7 @@
     5.0
    ],
    "inscripcion_desde": "2026-11-19T00:00",
-   "inscripcion_hasta": "2026-12-23T15:00",
+   "inscripcion_hasta": "2027-12-27T15:00",
    "estado_fuente": null,
    "url_inscripcion": "https://web.rockthesport.com/es/event/sant-silvestre-reus-2026-voluntaris",
    "cartel": "https://rtsfiles.blob.core.windows.net/athlete/app/default/card/maraton.jpeg",
@@ -14821,6 +14296,50 @@
    }
   },
   {
+   "id": "2026-12-31-inca-42a-sant-silvestre-ciutat-d-inca-2026",
+   "nombre": "42a Sant Silvestre Ciutat d'Inca 2026",
+   "fecha": "2026-12-31",
+   "hora": null,
+   "poblacion": "Inca",
+   "provincia": "Baleares",
+   "comunidad": "baleares",
+   "coords": [
+    39.7211,
+    2.9111
+   ],
+   "modalidad": null,
+   "distancias_km": [
+    6.1
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en Elitechip"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "elitechip",
+     "url": "https://www.elitechip.net/es/competiciones/42a-sant-silvestre-ciutat-d-inca-2026"
+    }
+   ],
+   "resultados": {
+    "url": "https://www.elitechip.net/es/competiciones/42a-sant-silvestre-ciutat-d-inca-2026/clasificacion",
+    "tipo": "carrera"
+   }
+  },
+  {
    "id": "2026-12-31-cordoba-42-san-silvestre-cordobesa",
    "nombre": "42ª San Silvestre Cordobesa",
    "fecha": "2026-12-31",
@@ -15134,10 +14653,6 @@
     {
      "id": "cursescat",
      "url": "https://www.curses.cat/calendari/"
-    },
-    {
-     "id": "cursescat",
-     "url": "https://www.curses.cat/nassos2026/"
     }
    ],
    "resultados": {
@@ -16708,6 +16223,48 @@
    "resultados": null
   },
   {
+   "id": "2026-12-31-sant-llorenc-des-cardassar-sant-silvestre-llorencina-2026",
+   "nombre": "Sant Silvestre LLorencina 2026",
+   "fecha": "2026-12-31",
+   "hora": null,
+   "poblacion": "Sant Llorenç des Cardassar",
+   "provincia": "Baleares",
+   "comunidad": "baleares",
+   "coords": [
+    39.6107,
+    3.2855
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en Elitechip"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "elitechip",
+     "url": "https://www.elitechip.net/es/competiciones/sant-silvestre-llorencina-2026"
+    }
+   ],
+   "resultados": {
+    "url": "https://www.elitechip.net/es/competiciones/sant-silvestre-llorencina-2026/clasificacion",
+    "tipo": "carrera"
+   }
+  },
+  {
    "id": "2026-12-31-alcudia-sant-silvestre-d-alcudia-2026",
    "nombre": "Sant Silvestre d'Alcúdia 2026",
    "fecha": "2026-12-31",
@@ -16766,12 +16323,8 @@
    ],
    "modalidad": "trail",
    "distancias_km": [
-    5.0,
-    6.0,
-    10.0,
-    11.0,
-    12.0,
-    20.0
+    3.4,
+    9.0
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
@@ -17347,6 +16900,50 @@
    }
   },
   {
+   "id": "2026-12-31-calvia-xiv-veolia-sant-silvestre-calvianera-2026",
+   "nombre": "XIV Veolia Sant Silvestre Calvianera 2026",
+   "fecha": "2026-12-31",
+   "hora": null,
+   "poblacion": "Calvià",
+   "provincia": "Baleares",
+   "comunidad": "baleares",
+   "coords": [
+    39.5496,
+    2.5184
+   ],
+   "modalidad": null,
+   "distancias_km": [
+    6.7
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en Elitechip"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "elitechip",
+     "url": "https://www.elitechip.net/es/competiciones/veoliasantsilvestre26"
+    }
+   ],
+   "resultados": {
+    "url": "https://www.elitechip.net/es/competiciones/veoliasantsilvestre26/clasificacion",
+    "tipo": "carrera"
+   }
+  },
+  {
    "id": "2026-12-31-burguillos-del-cerro-xl-cross-san-silvestre-burguillano",
    "nombre": "XL Cross San Silvestre Burguillano",
    "fecha": "2026-12-31",
@@ -17546,6 +17143,48 @@
    ],
    "resultados": {
     "url": "https://sportmaniacs.com/es/races/xliv-san-silvestre-toledana#results",
+    "tipo": "carrera"
+   }
+  },
+  {
+   "id": "2026-12-31-eivissa-xlix-pujada-a-la-catedral-2026",
+   "nombre": "XLIX Pujada a la Catedral 2026",
+   "fecha": "2026-12-31",
+   "hora": null,
+   "poblacion": "Eivissa",
+   "provincia": "Baleares",
+   "comunidad": "baleares",
+   "coords": [
+    38.9744,
+    1.4197
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en Elitechip"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "elitechip",
+     "url": "https://www.elitechip.net/es/competiciones/xlix-pujada-a-la-catedral-2026"
+    }
+   ],
+   "resultados": {
+    "url": "https://www.elitechip.net/es/competiciones/xlix-pujada-a-la-catedral-2026/clasificacion",
     "tipo": "carrera"
    }
   },
@@ -17804,48 +17443,6 @@
    }
   },
   {
-   "id": "2026-12-31-bullas-xxviii-carrera-san-silvestre-de-bullas-2026",
-   "nombre": "XXVIII Carrera San Silvestre de Bullas 2026",
-   "fecha": "2026-12-31",
-   "hora": null,
-   "poblacion": "Bullas",
-   "provincia": "Murcia",
-   "comunidad": "murcia",
-   "coords": [
-    38.0497,
-    -1.6706
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    3.0,
-    5.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.babelsport.com/evento/xxviii-carrera-san-silvestre-de-bullas-2026/",
-   "cartel": "https://www.dorsal21.com/carteles/babelsport-511-29b66bde754de92ea0d40d76.jpg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Hora y plazo de inscripción en la ficha de BabelSport/Dorsal21"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "dorsal21",
-     "url": "https://www.babelsport.com/evento/xxviii-carrera-san-silvestre-de-bullas-2026/"
-    }
-   ],
-   "resultados": null
-  },
-  {
    "id": "2026-12-31-mora-xxxiv-san-silvestre-villa-de-mora",
    "nombre": "XXXIV San Silvestre Villa de Mora",
    "fecha": "2026-12-31",
@@ -17986,7 +17583,7 @@
     5.0
    ],
    "inscripcion_desde": "2026-11-23T10:00",
-   "inscripcion_hasta": "2026-12-23T15:00",
+   "inscripcion_hasta": "2027-01-30T15:00",
    "estado_fuente": null,
    "url_inscripcion": "https://www.avaibooksports.com/inscripcion/xii-carrera-de-las-cuatro-catedrales-medina-de-rioseco/",
    "cartel": null,
@@ -18167,47 +17764,6 @@
    "resultados": null
   },
   {
-   "id": "2027-01-02-alquerias-i-carrera-la-de-invierno-alquerias",
-   "nombre": "I Carrera LA DE INVIERNO Alquerías",
-   "fecha": "2027-01-02",
-   "hora": null,
-   "poblacion": "Alquerias",
-   "provincia": "Murcia",
-   "comunidad": "murcia",
-   "coords": [
-    38.0146,
-    -1.0366
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    5.4
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.babelsport.com/evento/invierno-alquerias-2027/",
-   "cartel": "https://www.dorsal21.com/carteles/WhatsApp%20Image%202026-11-12%20at%2017.55.48.jpeg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Hora y plazo de inscripción en la ficha de BabelSport/Dorsal21"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "dorsal21",
-     "url": "https://www.babelsport.com/evento/invierno-alquerias-2027/"
-    }
-   ],
-   "resultados": null
-  },
-  {
    "id": "2027-01-02-trasmulas-i-carrera-de-reyes-trasmulas",
    "nombre": "I Carrera de Reyes Trasmulas",
    "fecha": "2027-01-02",
@@ -18223,7 +17779,7 @@
    "distancias_km": [],
    "inscripcion_desde": "2026-10-19T01:05",
    "inscripcion_hasta": "2026-12-23T23:55",
-   "estado_fuente": "abierta",
+   "estado_fuente": "cerrada",
    "url_inscripcion": "https://www.dorsalchip.es/carrera/2027/1/3/I_Carrera_de_Reyes.aspx",
    "cartel": "https://www.dorsalchip.es/cmsfiles/2027/01/14183/cartel_thumbnail_X200.jpg",
    "precios": [],
@@ -18231,7 +17787,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -18419,10 +17975,6 @@
     {
      "id": "alcanzatumeta",
      "url": "https://alcanzatumeta.es/ii-navirun-santomera"
-    },
-    {
-     "id": "dorsal21",
-     "url": "https://www.alcanzatumeta.es/inscrip-previa.php?id=1289865"
     }
    ],
    "resultados": {
@@ -18735,42 +18287,6 @@
     {
      "id": "321go",
      "url": "https://www.321go.es/Carrera/Detail/605-5kmdesalinascampeonatodeasturias2027"
-    }
-   ],
-   "resultados": null
-  },
-  {
-   "id": "2027-01-03-olula-del-rio-carrera-de-navidad-de-olula-del-rio",
-   "nombre": "Carrera de Navidad de Olula del Río",
-   "fecha": "2027-01-03",
-   "hora": "11:00",
-   "poblacion": "Olula del Río",
-   "provincia": "Almería",
-   "comunidad": "andalucia",
-   "coords": [
-    37.356,
-    -2.2966
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    5.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://montureventos.com/eventos/carrera-de-navidad-de-olula-del-rio/",
-   "cartel": "https://montureventos.com/wp-content/uploads/2026/11/Cartel--724x1024.jpeg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "fuente",
-   "fuentes": [
-    {
-     "id": "montur",
-     "url": "https://montureventos.com/eventos/carrera-de-navidad-de-olula-del-rio/"
     }
    ],
    "resultados": null
@@ -20176,64 +19692,6 @@
    }
   },
   {
-   "id": "2027-01-09-sa-pobla-sa-llego-minyona-2027",
-   "nombre": "Sa Llego Minyona 2027",
-   "fecha": "2027-01-09",
-   "hora": "19:00",
-   "poblacion": "Sa Pobla",
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": [
-    39.7697,
-    3.0247
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción no indicado en Elitechip"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Municipio no indicado en la FAIB (isla: Mallorca)"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "elitechip",
-     "url": "https://www.elitechip.net/es/competiciones/sa-llego-minyona-2027"
-    },
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/29329/"
-    },
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/29328/"
-    }
-   ],
-   "resultados": {
-    "url": "https://www.elitechip.net/es/competiciones/sa-llego-minyona-2027/clasificacion",
-    "tipo": "carrera"
-   }
-  },
-  {
    "id": "2027-01-09-jesus-pobre-iv-trail-nocturn-cremaroscons",
    "nombre": "IV Trail nocturn Cremaroscons",
    "fecha": "2027-01-09",
@@ -20277,6 +19735,48 @@
     }
    ],
    "resultados": null
+  },
+  {
+   "id": "2027-01-09-sa-pobla-sa-llego-minyona-2027",
+   "nombre": "Sa Llego Minyona 2027",
+   "fecha": "2027-01-09",
+   "hora": null,
+   "poblacion": "Sa Pobla",
+   "provincia": "Baleares",
+   "comunidad": "baleares",
+   "coords": [
+    39.7697,
+    3.0247
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en Elitechip"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "elitechip",
+     "url": "https://www.elitechip.net/es/competiciones/sa-llego-minyona-2027"
+    }
+   ],
+   "resultados": {
+    "url": "https://www.elitechip.net/es/competiciones/sa-llego-minyona-2027/clasificacion",
+    "tipo": "carrera"
+   }
   },
   {
    "id": "2027-01-09-barcelona-vii-sant-silvestre-cncatalunya",
@@ -20391,55 +19891,6 @@
    ],
    "resultados": {
     "url": "https://www.cruzandolameta.es/pruebas/relevos-por-equipos-la-alqueria-2027/",
-    "tipo": "carrera"
-   }
-  },
-  {
-   "id": "2027-01-10-5k-ibiza-platja-d-en-bossa-2027",
-   "nombre": "5k Ibiza-Platja d'en Bossa 2027",
-   "fecha": "2027-01-10",
-   "hora": "08:45",
-   "poblacion": null,
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": null,
-   "modalidad": "asfalto",
-   "distancias_km": [
-    5.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": "2027-01-10T23:59",
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Municipio no indicado en Elitechip"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Municipio no indicado en la FAIB (isla: Eivissa)"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "abierta",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "elitechip",
-     "url": "https://www.elitechip.net/es/competiciones/5k-ibiza-platja-d-en-bossa-2027"
-    },
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/28756/"
-    }
-   ],
-   "resultados": {
-    "url": "https://www.elitechip.net/es/competiciones/5k-ibiza-platja-d-en-bossa-2027/clasificacion",
     "tipo": "carrera"
    }
   },
@@ -20672,46 +20123,6 @@
     "url": "https://sportmaniacs.com/es/races/10k-valencia-ibercaja-by-kiprun-2027#results",
     "tipo": "carrera"
    }
-  },
-  {
-   "id": "2027-01-10-campeonato-ib-absoluto-individual-clubs-campo-a-traves-2027-final-federada-depo",
-   "nombre": "Campeonato IB absoluto individual-clubs campo a través 2027 – Final federada deporte en edad escolar 2027 DGE",
-   "fecha": "2027-01-10",
-   "hora": "09:30",
-   "poblacion": null,
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": null,
-   "modalidad": "cross",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Municipio no indicado en la FAIB (isla: Eivissa)"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/29137/"
-    }
-   ],
-   "resultados": null
   },
   {
    "id": "2027-01-10-ricote-vi-carrera-solidaria-virgen-de-los-dolores-ricote-2027",
@@ -21229,6 +20640,47 @@
    ],
    "resultados": {
     "url": "https://xipgroc.cat/ca/curses/Sitges2027/mitja/inscripcio/sortida-10-00?layout=false",
+    "tipo": "carrera"
+   }
+  },
+  {
+   "id": "2027-01-10-5k-ibiza-platja-d-en-bossa-2027",
+   "nombre": "5k Ibiza-Platja d'en Bossa 2027",
+   "fecha": "2027-01-10",
+   "hora": null,
+   "poblacion": null,
+   "provincia": "Baleares",
+   "comunidad": "baleares",
+   "coords": null,
+   "modalidad": "asfalto",
+   "distancias_km": [
+    5.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": "2027-01-10T23:59",
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Municipio no indicado en Elitechip"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "elitechip",
+     "url": "https://www.elitechip.net/es/competiciones/5k-ibiza-platja-d-en-bossa-2027"
+    }
+   ],
+   "resultados": {
+    "url": "https://www.elitechip.net/es/competiciones/5k-ibiza-platja-d-en-bossa-2027/clasificacion",
     "tipo": "carrera"
    }
   },
@@ -22225,6 +21677,40 @@
    "resultados": null
   },
   {
+   "id": "2027-01-10-valdemoro-trofeo-amigos-del-atletismo-de-valdemoro",
+   "nombre": "Trofeo Amigos del Atletismo de Valdemoro",
+   "fecha": "2027-01-10",
+   "hora": null,
+   "poblacion": "Valdemoro",
+   "provincia": "Madrid",
+   "comunidad": "madrid",
+   "coords": [
+    40.1912403,
+    -3.6740182
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "gotrail",
+     "url": "https://gotrail.run/es/carrera/trofeo-amigos-del-atletismo-de-valdemoro"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-01-10-villa-de-mazo-vertical-calzadas-de-mazo",
    "nombre": "Vertical Calzadas de Mazo",
    "fecha": "2027-01-10",
@@ -22237,9 +21723,7 @@
     -17.779399
    ],
    "modalidad": "montaña",
-   "distancias_km": [
-    3.0
-   ],
+   "distancias_km": [],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
    "estado_fuente": null,
@@ -22256,10 +21740,6 @@
     {
      "id": "holaislascanarias",
      "url": "https://www.holaislascanarias.com/eventos/la-palma/vertical-calzadas-de-mazo/"
-    },
-    {
-     "id": "gotrail",
-     "url": "https://gotrail.run/es/carrera/vertical-calzadas-de-mazo"
     }
    ],
    "resultados": null
@@ -22521,44 +22001,6 @@
    }
   },
   {
-   "id": "2027-01-11-cross-escolar-mula-2026-2027",
-   "nombre": "Cross escolar Mula 2026/2027",
-   "fecha": "2027-01-11",
-   "hora": null,
-   "poblacion": null,
-   "provincia": "Murcia",
-   "comunidad": "murcia",
-   "coords": null,
-   "modalidad": "cross",
-   "distancias_km": [
-    11.3
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": "no_abierta",
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Hora y plazo de inscripción en la ficha de BabelSport/Dorsal21"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "no_abierta",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "dorsal21",
-     "url": "https://www.dorsal21.com/"
-    }
-   ],
-   "resultados": null
-  },
-  {
    "id": "2027-01-14-cabrales-preinscripciones-travesera-traveserina-2027",
    "nombre": "Preinscripciones Travesera-traveserina 2027",
    "fecha": "2027-01-14",
@@ -22599,7 +22041,7 @@
    "id": "2027-01-15-lanzarote-trail-camp-lanzarote-2027-modalidad-local",
    "nombre": "Trail Camp Lanzarote 2027 - Modalidad Local",
    "fecha": "2027-01-15",
-   "hora": "09:00",
+   "hora": "09:30",
    "poblacion": "Lanzarote",
    "provincia": "Las Palmas",
    "comunidad": "canarias",
@@ -22609,8 +22051,8 @@
    ],
    "modalidad": "montaña",
    "distancias_km": [],
-   "inscripcion_desde": "2027-01-01T00:00",
-   "inscripcion_hasta": "2027-01-13T23:59",
+   "inscripcion_desde": "2026-12-24T00:00",
+   "inscripcion_hasta": "2027-01-11T23:59",
    "estado_fuente": null,
    "url_inscripcion": "https://www.youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9090",
    "cartel": null,
@@ -22619,7 +22061,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "no_abierta",
+   "estado": "abierta",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -24508,7 +23950,7 @@
    "fuentes": [
     {
      "id": "gotrail",
-     "url": "https://gotrail.run/es/carrera/trail-de-cela"
+     "url": "https://gotrail.run/es/carrera/edicion-trail-e-andaina-de-cela"
     }
    ],
    "resultados": null
@@ -25853,43 +25295,6 @@
    }
   },
   {
-   "id": "2027-01-23-adamuz-trail-montes-comunales-adamuz",
-   "nombre": "Trail Montes Comunales Adamuz",
-   "fecha": "2027-01-23",
-   "hora": null,
-   "poblacion": "Adamuz",
-   "provincia": "Córdoba",
-   "comunidad": "andalucia",
-   "coords": [
-    38.0279649,
-    -4.5224821
-   ],
-   "modalidad": "trail",
-   "distancias_km": [
-    14.0,
-    27.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [],
-   "fecha_estimada": false,
-   "prueba": "_sueltas-fadmes:adamuz",
-   "estado": "desconocido",
-   "calidad": "fuente",
-   "fuentes": [
-    {
-     "id": "gotrail",
-     "url": "https://gotrail.run/es/carrera/trail-montes-comunales-adamuz"
-    }
-   ],
-   "resultados": null
-  },
-  {
    "id": "2027-01-23-les-rodanes-viii-trail-kids-3-pics-vilamarxant",
    "nombre": "VIII Trail Kids 3 Pics Vilamarxant",
    "fecha": "2027-01-23",
@@ -26021,70 +25426,6 @@
    }
   },
   {
-   "id": "2027-01-24-mao-xiv-trail-dels-fars-2027",
-   "nombre": "XIV Trail dels Fars 2027",
-   "fecha": "2027-01-24",
-   "hora": "08:30",
-   "poblacion": "Maó",
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": [
-    39.8873296,
-    4.2596195
-   ],
-   "modalidad": "trail",
-   "distancias_km": [
-    12.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción no indicado en Elitechip"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Municipio no indicado en Elitechip"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Municipio no indicado en la FAIB (isla: Menorca)"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "elitechip",
-     "url": "https://www.elitechip.net/es/competiciones/xiv-trail-dels-fars-2027"
-    },
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/29127/"
-    },
-    {
-     "id": "gotrail",
-     "url": "https://gotrail.run/es/carrera/trail-dels-fars"
-    }
-   ],
-   "resultados": {
-    "url": "https://www.elitechip.net/es/competiciones/xiv-trail-dels-fars-2027/clasificacion",
-    "tipo": "carrera"
-   }
-  },
-  {
    "id": "2027-01-24-vacarisses-canivac-xtreme-2027",
    "nombre": "CaniVac Xtreme 2027",
    "fecha": "2027-01-24",
@@ -26190,7 +25531,7 @@
    "previos": [],
    "avisos_calidad": [],
    "fecha_estimada": false,
-   "prueba": null,
+   "prueba": "_sueltas-fadmes:adamuz",
    "estado": "desconocido",
    "calidad": "fuente",
    "fuentes": [
@@ -26238,10 +25579,6 @@
     {
      "id": "alcanzatumeta",
      "url": "https://alcanzatumeta.es/xi-lemon-trail"
-    },
-    {
-     "id": "dorsal21",
-     "url": "https://www.alcanzatumeta.es/inscrip-previa.php?id=1304424"
     },
     {
      "id": "gotrail",
@@ -26656,46 +25993,6 @@
     "url": "https://web.rockthesport.com/es/event/mitja-marato-internacional-santa-pola-2027",
     "tipo": "carrera"
    }
-  },
-  {
-   "id": "2027-01-24-pujada-al-puig-de-missa",
-   "nombre": "Pujada al Puig de Missa",
-   "fecha": "2027-01-24",
-   "hora": "10:30",
-   "poblacion": null,
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": null,
-   "modalidad": "asfalto",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Municipio no indicado en la FAIB (isla: Eivissa)"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/29282/"
-    }
-   ],
-   "resultados": null
   },
   {
    "id": "2027-01-24-la-granja-xvi-vuelta-a-los-jardines-de-la-granja",
@@ -27145,42 +26442,37 @@
    "resultados": null
   },
   {
-   "id": "2027-01-24-murcia-ii-carrera-y-marcha-solidaria-quiero-crecer",
-   "nombre": "II Carrera y Marcha Solidaria Quiero Crecer",
+   "id": "2027-01-24-beasain-garin-mendi-lasterketa",
+   "nombre": "Garin Mendi-Lasterketa",
    "fecha": "2027-01-24",
    "hora": null,
-   "poblacion": "Murcia",
-   "provincia": "Murcia",
-   "comunidad": "murcia",
+   "poblacion": "Beasain",
+   "provincia": "Gipuzkoa",
+   "comunidad": "pais-vasco",
    "coords": [
-    37.9348,
-    -1.1131
+    43.0447714,
+    -2.1996575
    ],
-   "modalidad": "asfalto",
+   "modalidad": null,
    "distancias_km": [
-    5.0
+    11.0
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
    "estado_fuente": null,
-   "url_inscripcion": "https://www.babelsport.com/evento/quiero-crecer-2026/",
-   "cartel": "https://www.dorsal21.com/carteles/1000252448.jpg",
+   "url_inscripcion": null,
+   "cartel": null,
    "precios": [],
    "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Hora y plazo de inscripción en la ficha de BabelSport/Dorsal21"
-    }
-   ],
+   "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
    "estado": "desconocido",
-   "calidad": "pendiente_cartel",
+   "calidad": "fuente",
    "fuentes": [
     {
-     "id": "dorsal21",
-     "url": "https://www.babelsport.com/evento/quiero-crecer-2026/"
+     "id": "gotrail",
+     "url": "https://gotrail.run/es/carrera/garin-mendi-lasterketa"
     }
    ],
    "resultados": null
@@ -27548,6 +26840,58 @@
     }
    ],
    "resultados": null
+  },
+  {
+   "id": "2027-01-24-mao-xiv-trail-dels-fars-2027",
+   "nombre": "XIV Trail dels Fars 2027",
+   "fecha": "2027-01-24",
+   "hora": null,
+   "poblacion": "Maó",
+   "provincia": "Baleares",
+   "comunidad": "baleares",
+   "coords": [
+    39.8873296,
+    4.2596195
+   ],
+   "modalidad": "trail",
+   "distancias_km": [
+    12.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en Elitechip"
+    },
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Municipio no indicado en Elitechip"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "elitechip",
+     "url": "https://www.elitechip.net/es/competiciones/xiv-trail-dels-fars-2027"
+    },
+    {
+     "id": "gotrail",
+     "url": "https://gotrail.run/es/carrera/trail-dels-fars"
+    }
+   ],
+   "resultados": {
+    "url": "https://www.elitechip.net/es/competiciones/xiv-trail-dels-fars-2027/clasificacion",
+    "tipo": "carrera"
+   }
   },
   {
    "id": "2027-01-24-el-alquian-xvi-carrera-popular-espartanos-del-alquian",
@@ -28670,9 +28014,7 @@
     1.3764051
    ],
    "modalidad": "trail",
-   "distancias_km": [
-    26.0
-   ],
+   "distancias_km": [],
    "inscripcion_desde": "2026-09-01T00:00",
    "inscripcion_hasta": "2027-01-25T23:59",
    "estado_fuente": null,
@@ -28689,10 +28031,6 @@
     {
      "id": "rockthesport",
      "url": "https://web.rockthesport.com/es/event/marxa-castells-altafulla-baix-gaia-2027"
-    },
-    {
-     "id": "gotrail",
-     "url": "https://gotrail.run/es/carrera/marxa-castells-altafulla"
     }
    ],
    "resultados": {
@@ -28701,8 +28039,8 @@
    }
   },
   {
-   "id": "2027-01-31-el-puerto-de-santa-maria-media-maraton-10k-el-puerto",
-   "nombre": "Media Maratón & 10K El Puerto",
+   "id": "2027-01-31-el-puerto-de-santa-maria-media-maraton-10k-el-puerto-2027",
+   "nombre": "Media Maratón & 10K El Puerto 2027",
    "fecha": "2027-01-31",
    "hora": "09:00",
    "poblacion": "El Puerto de Santa María",
@@ -28714,33 +28052,24 @@
    ],
    "modalidad": "asfalto",
    "distancias_km": [
-    10.0,
-    21.097
+    21.097,
+    10.0
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.runnink.com/evento/media-marat-n-10k-el-puerto/114",
-   "cartel": "https://www.runnink.com/assets/cartel/media-maraton-el-puerto-10k-2027.jpg",
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.runnink.com/evento/media-maraton-el-puerto/114",
+   "cartel": null,
    "precios": [],
    "previos": [
     "Fecha anunciada en la web oficial (comprobada el 2026-11-16)"
    ],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Precio y cierre de inscripción en la ficha de Runnink"
-    }
-   ],
+   "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
+   "estado": "abierta",
+   "calidad": "fuente",
    "fuentes": [
-    {
-     "id": "runnink",
-     "url": "https://www.runnink.com/evento/media-marat-n-10k-el-puerto/114"
-    },
     {
      "id": "anunciadas",
      "url": "https://www.mediamaratonelpuerto.com/"
@@ -28880,137 +28209,6 @@
     }
    ],
    "resultados": null
-  },
-  {
-   "id": "2027-01-31-palma-cros-ciutat-de-palma-2027",
-   "nombre": "Cros Ciutat de Palma 2027",
-   "fecha": "2027-01-31",
-   "hora": "10:00",
-   "poblacion": "Palma",
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": [
-    39.5696,
-    2.6501
-   ],
-   "modalidad": "cross",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/29108/"
-    }
-   ],
-   "resultados": null
-  },
-  {
-   "id": "2027-01-31-ii-carrera-ud-ibiza",
-   "nombre": "II Carrera UD Ibiza",
-   "fecha": "2027-01-31",
-   "hora": "10:00",
-   "poblacion": null,
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": null,
-   "modalidad": "asfalto",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Municipio no indicado en la FAIB (isla: Eivissa)"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/28725/"
-    }
-   ],
-   "resultados": null
-  },
-  {
-   "id": "2027-01-31-campos-xi-cursa-del-8-i-mig-2027",
-   "nombre": "XI Cursa del 8 i Mig 2027",
-   "fecha": "2027-01-31",
-   "hora": "10:00",
-   "poblacion": "Campos",
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": [
-    39.4313,
-    3.0198
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    8.7
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción no indicado en Elitechip"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "elitechip",
-     "url": "https://www.elitechip.net/es/competiciones/xi-cursa-del-8-i-mig-2027"
-    },
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/29326/"
-    }
-   ],
-   "resultados": {
-    "url": "https://www.elitechip.net/es/competiciones/xi-cursa-del-8-i-mig-2027/clasificacion",
-    "tipo": "carrera"
-   }
   },
   {
    "id": "2027-01-31-padul-xiii-subida-a-la-cruz-de-la-atalaya-circuito-carreras-mamut-de-padul",
@@ -29409,6 +28607,43 @@
    ],
    "resultados": {
     "url": "https://www.cruzandolameta.es/pruebas/xiv-carrera-popular-ruta-de-los-secaderos-2027/",
+    "tipo": "carrera"
+   }
+  },
+  {
+   "id": "2027-01-31-fresno-el-viejo-xxvii-cross-popular-san-blas-fresno-el-viejo",
+   "nombre": "XXVII Cross Popular San Blas Fresno el Viejo",
+   "fecha": "2027-01-31",
+   "hora": "11:00",
+   "poblacion": "Fresno el Viejo",
+   "provincia": "Valladolid",
+   "comunidad": "castilla-y-leon",
+   "coords": [
+    41.196247,
+    -5.1460307
+   ],
+   "modalidad": "cross",
+   "distancias_km": [],
+   "inscripcion_desde": "2026-12-24T10:00",
+   "inscripcion_hasta": "2027-01-29T15:00",
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.avaibooksports.com/inscripcion/xxvii-cross-popular-san-blas-fresno-el-viejo/",
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "runvasport",
+     "url": "https://www.avaibooksports.com/inscripcion/xxvii-cross-popular-san-blas-fresno-el-viejo/"
+    }
+   ],
+   "resultados": {
+    "url": "https://www.avaibooksports.com/inscripcion/xxvii-cross-popular-san-blas-fresno-el-viejo/clasificaciones/",
     "tipo": "carrera"
    }
   },
@@ -30377,47 +29612,6 @@
    "resultados": null
   },
   {
-   "id": "2027-01-31-murcia-v-carrera-solidaria-sala-familiar-ronald-mcdonald-hospital-virgen-de-la-",
-   "nombre": "V Carrera Solidaria Sala familiar Ronald McDonald Hospital Virgen de la Arrixaca",
-   "fecha": "2027-01-31",
-   "hora": null,
-   "poblacion": "Murcia",
-   "provincia": "Murcia",
-   "comunidad": "murcia",
-   "coords": [
-    37.9348,
-    -1.1131
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    5.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.babelsport.com/evento/Ronald-2027/",
-   "cartel": "https://www.dorsal21.com/carteles/babelsport-504-7035dc83901278050e558072.jpg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Hora y plazo de inscripción en la ficha de BabelSport/Dorsal21"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "dorsal21",
-     "url": "https://www.babelsport.com/evento/Ronald-2027/"
-    }
-   ],
-   "resultados": null
-  },
-  {
    "id": "2027-01-31-cantoria-viii-cxm-la-polvora",
    "nombre": "VIII CxM La Pólvora",
    "fecha": "2027-01-31",
@@ -30462,6 +29656,50 @@
    ],
    "resultados": {
     "url": "https://www.dorsalchip.es/carrera/2027/1/31/VIII_CxM_La_Polvora.aspx#PanelResultados",
+    "tipo": "carrera"
+   }
+  },
+  {
+   "id": "2027-01-31-campos-xi-cursa-del-8-i-mig-2027",
+   "nombre": "XI Cursa del 8 i Mig 2027",
+   "fecha": "2027-01-31",
+   "hora": null,
+   "poblacion": "Campos",
+   "provincia": "Baleares",
+   "comunidad": "baleares",
+   "coords": [
+    39.4313,
+    3.0198
+   ],
+   "modalidad": null,
+   "distancias_km": [
+    8.7
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en Elitechip"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "elitechip",
+     "url": "https://www.elitechip.net/es/competiciones/xi-cursa-del-8-i-mig-2027"
+    }
+   ],
+   "resultados": {
+    "url": "https://www.elitechip.net/es/competiciones/xi-cursa-del-8-i-mig-2027/clasificacion",
     "tipo": "carrera"
    }
   },
@@ -31722,55 +30960,6 @@
    }
   },
   {
-   "id": "2027-02-07-10k-ibiza-platja-d-en-bossa-2027",
-   "nombre": "10K Ibiza-Platja d’en Bossa 2027",
-   "fecha": "2027-02-07",
-   "hora": "08:45",
-   "poblacion": null,
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": null,
-   "modalidad": "asfalto",
-   "distancias_km": [
-    10.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": "2027-02-06T23:59",
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Municipio no indicado en Elitechip"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Municipio no indicado en la FAIB (isla: Eivissa)"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "abierta",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "elitechip",
-     "url": "https://www.elitechip.net/es/competiciones/10k-ibiza-platja-d-en-bossa-2027"
-    },
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/28722/"
-    }
-   ],
-   "resultados": {
-    "url": "https://www.elitechip.net/es/competiciones/10k-ibiza-platja-d-en-bossa-2027/clasificacion",
-    "tipo": "carrera"
-   }
-  },
-  {
    "id": "2027-02-07-murcia-totalenergies-maraton-murcia-costa-calida-2027",
    "nombre": "TotalEnergies Maratón Murcia Costa Cálida 2027",
    "fecha": "2027-02-07",
@@ -32280,56 +31469,6 @@
    }
   },
   {
-   "id": "2027-02-07-jerez-de-la-frontera-xiii-carrera-solidaria-don-bosco",
-   "nombre": "XIII Carrera Solidaria Don Bosco",
-   "fecha": "2027-02-07",
-   "hora": "10:00",
-   "poblacion": "Jerez de la Frontera",
-   "provincia": "Cádiz",
-   "comunidad": "andalucia",
-   "coords": [
-    36.6817,
-    -6.1377
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.runnink.com/evento/xiii-carrera-solidaria-don-bosco/145",
-   "cartel": "https://www.runnink.com/assets/cartel/carrera-don-bosco-jerez-2027.jpeg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Precio y cierre de inscripción en la ficha de Runnink"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento (la FETACYL no lo da)"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "runnink",
-     "url": "https://www.runnink.com/evento/xiii-carrera-solidaria-don-bosco/145"
-    },
-    {
-     "id": "fetacyl",
-     "url": "https://www.fetacyl.org/xxviii-carrera-popular-don-bosco-2/"
-    }
-   ],
-   "resultados": {
-    "url": "https://www.fetacyl.org/listado-resultados/",
-    "tipo": "listado"
-   }
-  },
-  {
    "id": "2027-02-07-posada-de-llanera-ix-llanera10k",
    "nombre": "IX Llanera10k",
    "fecha": "2027-02-07",
@@ -32366,44 +31505,6 @@
     {
      "id": "cronelec",
      "url": "https://cronelec.es/calendario/ix-llanera10k/"
-    }
-   ],
-   "resultados": null
-  },
-  {
-   "id": "2027-02-07-albox-iv-cxm-en-edad-escolar-y-ii-cxm-el-saliente",
-   "nombre": "IV CxM en Edad Escolar y II CxM EL SALIENTE",
-   "fecha": "2027-02-07",
-   "hora": "10:30",
-   "poblacion": "Albox",
-   "provincia": "Almería",
-   "comunidad": "andalucia",
-   "coords": [
-    37.388,
-    -2.1456
-   ],
-   "modalidad": "montaña",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://montureventos.com/eventos/iv-cxm-en-edad-escolar-y-ii-cxm-el-saliente/",
-   "cartel": "https://montureventos.com/wp-content/uploads/2026/10/Cartel-2027-723x1024.jpeg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "fuente",
-   "fuentes": [
-    {
-     "id": "montur",
-     "url": "https://montureventos.com/eventos/iv-cxm-en-edad-escolar-y-ii-cxm-el-saliente/"
-    },
-    {
-     "id": "gotrail",
-     "url": "https://gotrail.run/es/carrera/cxm-el-saliente"
     }
    ],
    "resultados": null
@@ -32495,6 +31596,47 @@
    ],
    "resultados": {
     "url": "https://www.chiplevante.com/es/prueba/10k-concienciate-rotary-1069-2026#clasificaciones1",
+    "tipo": "carrera"
+   }
+  },
+  {
+   "id": "2027-02-07-10k-ibiza-platja-d-en-bossa-2027",
+   "nombre": "10K Ibiza-Platja d’en Bossa 2027",
+   "fecha": "2027-02-07",
+   "hora": null,
+   "poblacion": null,
+   "provincia": "Baleares",
+   "comunidad": "baleares",
+   "coords": null,
+   "modalidad": "asfalto",
+   "distancias_km": [
+    10.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": "2027-02-06T23:59",
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Municipio no indicado en Elitechip"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "elitechip",
+     "url": "https://www.elitechip.net/es/competiciones/10k-ibiza-platja-d-en-bossa-2027"
+    }
+   ],
+   "resultados": {
+    "url": "https://www.elitechip.net/es/competiciones/10k-ibiza-platja-d-en-bossa-2027/clasificacion",
     "tipo": "carrera"
    }
   },
@@ -32849,6 +31991,40 @@
     "url": "https://sportmaniacs.com/es/races/cursa-xtrem-almenara-i-la-marxa-al-castell-2027#results",
     "tipo": "carrera"
    }
+  },
+  {
+   "id": "2027-02-07-albox-cxm-el-saliente",
+   "nombre": "CxM el Saliente",
+   "fecha": "2027-02-07",
+   "hora": null,
+   "poblacion": "Albox",
+   "provincia": "Almería",
+   "comunidad": "andalucia",
+   "coords": [
+    37.3881024,
+    -2.1417503
+   ],
+   "modalidad": "montaña",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "gotrail",
+     "url": "https://gotrail.run/es/carrera/cxm-el-saliente"
+    }
+   ],
+   "resultados": null
   },
   {
    "id": "2027-02-07-roche-ii-carrera-y-marcha-condado-de-roche",
@@ -33255,6 +32431,45 @@
    }
   },
   {
+   "id": "2027-02-07-valladolid-xxviii-carrera-popular-don-bosco",
+   "nombre": "XXVIII Carrera Popular Don Bosco",
+   "fecha": "2027-02-07",
+   "hora": null,
+   "poblacion": "Valladolid",
+   "provincia": "Valladolid",
+   "comunidad": "castilla-y-leon",
+   "coords": null,
+   "modalidad": "asfalto",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en el reglamento (la FETACYL no lo da)"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "fetacyl",
+     "url": "https://www.fetacyl.org/xxviii-carrera-popular-don-bosco-2/"
+    }
+   ],
+   "resultados": {
+    "url": "https://www.fetacyl.org/listado-resultados/",
+    "tipo": "listado"
+   }
+  },
+  {
    "id": "2027-02-07-l-alcudia-xxxviii-volta-a-peu-a-l-alcudia",
    "nombre": "XXXVIII Volta a peu a l´Alcúdia",
    "fecha": "2027-02-07",
@@ -33334,67 +32549,6 @@
    }
   },
   {
-   "id": "2027-02-13-alcudia-xvi-trail-talaia-k20-alcudia-2027",
-   "nombre": "XVI Trail Talaia K20 - Alcúdia 2027",
-   "fecha": "2027-02-13",
-   "hora": "09:00",
-   "poblacion": "Alcúdia",
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": [
-    39.8532,
-    3.1213
-   ],
-   "modalidad": "trail",
-   "distancias_km": [
-    12.5,
-    20.6
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción no indicado en Elitechip"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Municipio no indicado en la FAIB (isla: Mallorca)"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "elitechip",
-     "url": "https://www.elitechip.net/es/competiciones/xvi-trail-talaia-k20-alcudia-2027"
-    },
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/28982/"
-    },
-    {
-     "id": "gotrail",
-     "url": "https://gotrail.run/es/carrera/trail-sa-talaia-alcudia"
-    }
-   ],
-   "resultados": {
-    "url": "https://www.elitechip.net/es/competiciones/xvi-trail-talaia-k20-alcudia-2027/clasificacion",
-    "tipo": "carrera"
-   }
-  },
-  {
    "id": "2027-02-13-valdesanz-i-trail-de-valdesanz",
    "nombre": "I Trail de Valdesanz",
    "fecha": "2027-02-13",
@@ -33442,46 +32596,6 @@
     "url": "https://www.youevent.es/sport/Clasificaciones.asp",
     "tipo": "listado"
    }
-  },
-  {
-   "id": "2027-02-13-iv-cursa-coll-baix",
-   "nombre": "IV Cursa Coll Baix",
-   "fecha": "2027-02-13",
-   "hora": "10:00",
-   "poblacion": null,
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": null,
-   "modalidad": "trail",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Municipio no indicado en la FAIB (isla: Mallorca)"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/28984/"
-    }
-   ],
-   "resultados": null
   },
   {
    "id": "2027-02-13-castellon-maraton-infantil-salera-27",
@@ -33973,6 +33087,55 @@
     }
    ],
    "resultados": null
+  },
+  {
+   "id": "2027-02-13-alcudia-xvi-trail-talaia-k20-alcudia-2027",
+   "nombre": "XVI Trail Talaia K20 - Alcúdia 2027",
+   "fecha": "2027-02-13",
+   "hora": null,
+   "poblacion": "Alcúdia",
+   "provincia": "Baleares",
+   "comunidad": "baleares",
+   "coords": [
+    39.8532,
+    3.1213
+   ],
+   "modalidad": "trail",
+   "distancias_km": [
+    12.5,
+    20.6
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en Elitechip"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "elitechip",
+     "url": "https://www.elitechip.net/es/competiciones/xvi-trail-talaia-k20-alcudia-2027"
+    },
+    {
+     "id": "gotrail",
+     "url": "https://gotrail.run/es/carrera/trail-sa-talaia-alcudia"
+    }
+   ],
+   "resultados": {
+    "url": "https://www.elitechip.net/es/competiciones/xvi-trail-talaia-k20-alcudia-2027/clasificacion",
+    "tipo": "carrera"
+   }
   },
   {
    "id": "2027-02-13-la-font-d-en-carros-xxiii-volta-a-peu-a-la-font-d-en-carros",
@@ -34646,85 +33809,6 @@
     "url": "https://www.avaibooksports.com/inscripcion/10k-valladolid-4a-carrera-de-las-familias/clasificaciones/",
     "tipo": "carrera"
    }
-  },
-  {
-   "id": "2027-02-14-carrera-y-marcha-popular-solidaria-todos-iguales-todos-diferentes",
-   "nombre": "Carrera y marcha popular solidaria Todos iguales, todos diferentes",
-   "fecha": "2027-02-14",
-   "hora": "10:00",
-   "poblacion": null,
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": null,
-   "modalidad": "asfalto",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Municipio no indicado en la FAIB (isla: Mallorca)"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/28449/"
-    }
-   ],
-   "resultados": null
-  },
-  {
-   "id": "2027-02-14-inca-cross-ciutat-d-inca-2027",
-   "nombre": "Cross Ciutat d’Inca 2027",
-   "fecha": "2027-02-14",
-   "hora": "10:00",
-   "poblacion": "Inca",
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": [
-    39.7211,
-    2.9111
-   ],
-   "modalidad": "cross",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/29109/"
-    }
-   ],
-   "resultados": null
   },
   {
    "id": "2027-02-14-urbies-iv-trail-desafio-del-carbon-urbies-2027",
@@ -35677,6 +34761,10 @@
     {
      "id": "dorsalchip",
      "url": "https://www.dorsalchip.es/carrera/2027/2/14/Carrera_091_Huelva.aspx"
+    },
+    {
+     "id": "olarivers",
+     "url": "https://olarivers.com/eventos/iv-carrera-solidaria-ruta-091-huelva/"
     }
    ],
    "resultados": {
@@ -35722,6 +34810,43 @@
     "url": "https://gesconchip.es/prueba/informacion/ix-carrera-de-las-empresas-abc-2027",
     "tipo": "carrera"
    }
+  },
+  {
+   "id": "2027-02-14-confrides-invernal-confrides-aitana",
+   "nombre": "Invernal Confrides - Aitana",
+   "fecha": "2027-02-14",
+   "hora": null,
+   "poblacion": "Confrides",
+   "provincia": "Alicante",
+   "comunidad": "valenciana",
+   "coords": [
+    38.6837983,
+    -0.2693401
+   ],
+   "modalidad": null,
+   "distancias_km": [
+    14.2,
+    20.1
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "gotrail",
+     "url": "https://gotrail.run/es/carrera/invernal-confrides-aitana"
+    }
+   ],
+   "resultados": null
   },
   {
    "id": "2027-02-14-purullena-purullena-carnival-race",
@@ -36396,10 +35521,7 @@
    "poblacion": "Balconete",
    "provincia": "Guadalajara",
    "comunidad": "castilla-la-mancha",
-   "coords": [
-    40.6119561,
-    -2.8907627
-   ],
+   "coords": null,
    "modalidad": "montaña",
    "distancias_km": [
     7.0,
@@ -36426,10 +35548,6 @@
     {
      "id": "youevent",
      "url": "https://www.youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8992"
-    },
-    {
-     "id": "gotrail",
-     "url": "https://gotrail.run/es/carrera/trail-de-balconete-memorial-juan-ramos-pazos"
     }
    ],
    "resultados": {
@@ -37443,10 +36561,6 @@
     {
      "id": "alcanzatumeta",
      "url": "https://alcanzatumeta.es/florarun-2027"
-    },
-    {
-     "id": "dorsal21",
-     "url": "https://www.alcanzatumeta.es/inscrip-previa.php?id=1291432"
     }
    ],
    "resultados": {
@@ -37834,46 +36948,6 @@
     "url": "https://web.rockthesport.com/es/event/iii-marcha-y-carrera-de-los-almendros-en-flor",
     "tipo": "carrera"
    }
-  },
-  {
-   "id": "2027-02-21-x-cursa-son-espases",
-   "nombre": "X Cursa Son Espases",
-   "fecha": "2027-02-21",
-   "hora": "10:30",
-   "poblacion": null,
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": null,
-   "modalidad": "asfalto",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Municipio no indicado en la FAIB (isla: Mallorca)"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/28983/"
-    }
-   ],
-   "resultados": null
   },
   {
    "id": "2027-02-21-zumarraga-urolako-trena-maratoia-21k-zumarraga-azpeitia",
@@ -38566,6 +37640,40 @@
    }
   },
   {
+   "id": "2027-02-21-badajoz-eurobec-running-badajoz",
+   "nombre": "EUROBEC Running - Badajoz",
+   "fecha": "2027-02-21",
+   "hora": null,
+   "poblacion": "Badajoz",
+   "provincia": "Badajoz",
+   "comunidad": "extremadura",
+   "coords": [
+    38.8794495,
+    -6.9706535
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "gotrail",
+     "url": "https://gotrail.run/es/carrera/eurobec-running-badajoz"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-02-21-arroyo-de-la-luz-i-10k-coles-con-buche-arroyo-de-la-luz-2027",
    "nombre": "I 10K COLES CON BUCHE - Arroyo de la Luz 2027",
    "fecha": "2027-02-21",
@@ -38950,47 +38058,6 @@
    }
   },
   {
-   "id": "2027-02-21-torre-pacheco-xiii-carrera-popular-solidaria-a-favor-de-prometeo",
-   "nombre": "XIII Carrera Popular Solidaria a favor de Prometeo",
-   "fecha": "2027-02-21",
-   "hora": null,
-   "poblacion": "Torre Pacheco",
-   "provincia": "Murcia",
-   "comunidad": "murcia",
-   "coords": [
-    37.7847,
-    -0.9668
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    7.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.babelsport.com/evento/xiii-carrera-popular-solidaria-a-favor-de-prometeo-2027/",
-   "cartel": "https://www.dorsal21.com/carteles/babelsport-516-137422cc9ba5cd806116dbdc.jpg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Hora y plazo de inscripción en la ficha de BabelSport/Dorsal21"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "dorsal21",
-     "url": "https://www.babelsport.com/evento/xiii-carrera-popular-solidaria-a-favor-de-prometeo-2027/"
-    }
-   ],
-   "resultados": null
-  },
-  {
    "id": "2027-02-23-santa-lucia-de-tirajana-transgrancanaria",
    "nombre": "Transgrancanaria",
    "fecha": "2027-02-23",
@@ -39045,7 +38112,7 @@
    "inscripcion_hasta": "2027-02-17T23:59",
    "estado_fuente": null,
    "url_inscripcion": "https://web.rockthesport.com/es/event/iv-atzavares-trail-orba-vall-laguar-9e-circuit-trail-marina-2627",
-   "cartel": "https://rtsfiles.blob.core.windows.net/manager/2048/custom/root/83405b7c-585a-4782-9bb7-c03150228423_custom1.jpg",
+   "cartel": "https://rtsfiles.blob.core.windows.net/manager/2048/custom/root/23764cce-a778-418d-9c28-4caee9a9c037_custom1.jpeg",
    "precios": [
     {
      "nombre": "24km TRAIL",
@@ -40425,63 +39492,6 @@
    }
   },
   {
-   "id": "2027-02-28-ferreries-vii-trail-del-nord-2027",
-   "nombre": "VII Trail del Nord 2027",
-   "fecha": "2027-02-28",
-   "hora": "09:30",
-   "poblacion": "Ferreries",
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": [
-    39.9833,
-    4.0109
-   ],
-   "modalidad": "trail",
-   "distancias_km": [
-    14.0,
-    30.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción no indicado en Elitechip"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Municipio no indicado en la FAIB (isla: Menorca)"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "elitechip",
-     "url": "https://www.elitechip.net/es/competiciones/vii-trail-del-nord-2027"
-    },
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/29186/"
-    }
-   ],
-   "resultados": {
-    "url": "https://www.elitechip.net/es/competiciones/vii-trail-del-nord-2027/clasificacion",
-    "tipo": "carrera"
-   }
-  },
-  {
    "id": "2027-02-28-velez-malaga-x-carrera-urbana-de-torre-del-mar-2027",
    "nombre": "X Carrera Urbana de Torre del Mar 2027",
    "fecha": "2027-02-28",
@@ -40516,6 +39526,43 @@
     }
    ],
    "resultados": null
+  },
+  {
+   "id": "2027-02-28-elche-de-la-sierra-xii-segura-trail-elche-de-la-sierra",
+   "nombre": "XII Segura Trail Elche de la Sierra",
+   "fecha": "2027-02-28",
+   "hora": "09:30",
+   "poblacion": "Elche de la Sierra",
+   "provincia": "Albacete",
+   "comunidad": "castilla-la-mancha",
+   "coords": [
+    38.4532460952034,
+    -2.04647713041078
+   ],
+   "modalidad": "trail",
+   "distancias_km": [],
+   "inscripcion_desde": "2027-01-06T08:00",
+   "inscripcion_hasta": "2027-02-24T22:00",
+   "estado_fuente": null,
+   "url_inscripcion": "https://web.rockthesport.com/es/event/xii-segura-trail-elche-de-la-sierra",
+   "cartel": "https://rtsfiles.blob.core.windows.net/manager/14242/library/root/dedd480c-0981-427f-9f05-d263c01fde08.jpeg",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "no_abierta",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "rockthesport",
+     "url": "https://web.rockthesport.com/es/event/xii-segura-trail-elche-de-la-sierra"
+    }
+   ],
+   "resultados": {
+    "url": "https://web.rockthesport.com/es/event/xii-segura-trail-elche-de-la-sierra",
+    "tipo": "carrera"
+   }
   },
   {
    "id": "2027-02-28-zaragoza-corre-por-una-causa-zaragoza",
@@ -40715,86 +39762,6 @@
     "url": "https://web.rockthesport.com/es/event/trail-aibar-2027",
     "tipo": "carrera"
    }
-  },
-  {
-   "id": "2027-02-28-chipiona-xlvii-carrera-popular-dia-de-andalucia",
-   "nombre": "XLVII Carrera Popular Día de Andalucía",
-   "fecha": "2027-02-28",
-   "hora": "10:00",
-   "poblacion": "Chipiona",
-   "provincia": "Cádiz",
-   "comunidad": "andalucia",
-   "coords": [
-    36.7355,
-    -6.4348
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.runnink.com/evento/xlvii-carrera-popular-d-a-de-andaluc-a/152",
-   "cartel": "https://www.runnink.com/assets/cartel/28f-chipiona-2027.jpeg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Precio y cierre de inscripción en la ficha de Runnink"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "runnink",
-     "url": "https://www.runnink.com/evento/xlvii-carrera-popular-d-a-de-andaluc-a/152"
-    }
-   ],
-   "resultados": null
-  },
-  {
-   "id": "2027-02-28-san-isidro-del-guadalete-iv-cross-virgen-de-fatima",
-   "nombre": "IV Cross Virgen de Fátima",
-   "fecha": "2027-02-28",
-   "hora": "10:30",
-   "poblacion": "San Isidro del Guadalete",
-   "provincia": "Cádiz",
-   "comunidad": "andalucia",
-   "coords": [
-    36.6439,
-    -5.9889
-   ],
-   "modalidad": "cross",
-   "distancias_km": [
-    9.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.runnink.com/evento/iv-cross-virgen-de-f-tima/149",
-   "cartel": "https://www.runnink.com/assets/cartel/cross-virgen-fatima-2027.jpeg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Precio y cierre de inscripción en la ficha de Runnink"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "runnink",
-     "url": "https://www.runnink.com/evento/iv-cross-virgen-de-f-tima/149"
-    }
-   ],
-   "resultados": null
   },
   {
    "id": "2027-02-28-la-puebla-de-los-infantes-xvii-carrera-popular-la-tagarrera-categorias-bases-va",
@@ -41622,32 +40589,33 @@
    }
   },
   {
-   "id": "2027-02-28-barqueros-v-cross-popular-de-barqueros",
-   "nombre": "V Cross Popular de Barqueros",
+   "id": "2027-02-28-ferreries-vii-trail-del-nord-2027",
+   "nombre": "VII Trail del Nord 2027",
    "fecha": "2027-02-28",
    "hora": null,
-   "poblacion": "Barqueros",
-   "provincia": "Murcia",
-   "comunidad": "murcia",
+   "poblacion": "Ferreries",
+   "provincia": "Baleares",
+   "comunidad": "baleares",
    "coords": [
-    37.9458,
-    -1.3415
+    39.9833,
+    4.0109
    ],
-   "modalidad": "cross",
+   "modalidad": "trail",
    "distancias_km": [
-    14.0
+    14.0,
+    30.0
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
    "estado_fuente": null,
-   "url_inscripcion": "https://www.babelsport.com/evento/barqueros-2027/",
-   "cartel": "https://www.dorsal21.com/carteles/WhatsApp%20Image%202026-10-22%20at%2007.35.28.jpeg",
+   "url_inscripcion": null,
+   "cartel": null,
    "precios": [],
    "previos": [],
    "avisos_calidad": [
     {
      "tipo": "pendiente_cartel",
-     "texto": "Hora y plazo de inscripción en la ficha de BabelSport/Dorsal21"
+     "texto": "Cierre de inscripción no indicado en Elitechip"
     }
    ],
    "fecha_estimada": false,
@@ -41656,11 +40624,14 @@
    "calidad": "pendiente_cartel",
    "fuentes": [
     {
-     "id": "dorsal21",
-     "url": "https://www.babelsport.com/evento/barqueros-2027/"
+     "id": "elitechip",
+     "url": "https://www.elitechip.net/es/competiciones/vii-trail-del-nord-2027"
     }
    ],
-   "resultados": null
+   "resultados": {
+    "url": "https://www.elitechip.net/es/competiciones/vii-trail-del-nord-2027/clasificacion",
+    "tipo": "carrera"
+   }
   },
   {
    "id": "2027-02-28-aitona-xiii-volta-al-panta-d-utxesa",
@@ -42339,16 +41310,16 @@
    }
   },
   {
-   "id": "2027-03-06-garafia-acantilados-del-norte-skyrace",
+   "id": "2027-03-06-barlovento-acantilados-del-norte-skyrace",
    "nombre": "Acantilados del Norte Skyrace",
    "fecha": "2027-03-06",
    "hora": null,
-   "poblacion": "Garafía",
+   "poblacion": "Barlovento",
    "provincia": "Santa Cruz de Tenerife",
    "comunidad": "canarias",
    "coords": [
-    28.829481,
-    -17.947899
+    28.827894,
+    -17.8043368
    ],
    "modalidad": "montaña",
    "distancias_km": [
@@ -43376,46 +42347,6 @@
    }
   },
   {
-   "id": "2027-03-07-campeonato-ib-absoluto-trail-media-distancia-individual-clubs",
-   "nombre": "Campeonato IB absoluto trail media distancia individual-clubs",
-   "fecha": "2027-03-07",
-   "hora": "10:00",
-   "poblacion": null,
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": null,
-   "modalidad": "trail",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Municipio no indicado en la FAIB (isla: Mallorca)"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/29357/"
-    }
-   ],
-   "resultados": null
-  },
-  {
    "id": "2027-03-07-galar-galar-trail-2-0-2-edicion",
    "nombre": "Galar Trail 2.0. 2ª Edición",
    "fecha": "2027-03-07",
@@ -43573,44 +42504,6 @@
     {
      "id": "masatletismo",
      "url": "https://www.masatletismoinscripciones.com/carreras/cmxmy1se60001jv07s9htjhku"
-    }
-   ],
-   "resultados": null
-  },
-  {
-   "id": "2027-03-07-albox-iii-cxm-vertical-el-saliente",
-   "nombre": "III CxM Vertical EL SALIENTE",
-   "fecha": "2027-03-07",
-   "hora": "10:30",
-   "poblacion": "Albox",
-   "provincia": "Almería",
-   "comunidad": "andalucia",
-   "coords": [
-    37.388,
-    -2.1456
-   ],
-   "modalidad": "montaña",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://montureventos.com/eventos/iii-cxm-vertical-el-saliente/",
-   "cartel": "https://montureventos.com/wp-content/uploads/2026/10/Cartel-2027-1-723x1024.jpeg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "fuente",
-   "fuentes": [
-    {
-     "id": "montur",
-     "url": "https://montureventos.com/eventos/iii-cxm-vertical-el-saliente/"
-    },
-    {
-     "id": "gotrail",
-     "url": "https://gotrail.run/es/carrera/cxm-vertical-el-saliente"
     }
    ],
    "resultados": null
@@ -44082,6 +42975,40 @@
     "url": "https://www.biguesiriells.cat/ca/actualitat-2/noticies-2/participa-cursa-igualtat-1881.htm",
     "tipo": "carrera"
    }
+  },
+  {
+   "id": "2027-03-07-albox-cxm-vertical-el-saliente",
+   "nombre": "CxM Vertical el Saliente",
+   "fecha": "2027-03-07",
+   "hora": null,
+   "poblacion": "Albox",
+   "provincia": "Almería",
+   "comunidad": "andalucia",
+   "coords": [
+    37.3881024,
+    -2.1417503
+   ],
+   "modalidad": "montaña",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "gotrail",
+     "url": "https://gotrail.run/es/carrera/cxm-vertical-el-saliente"
+    }
+   ],
+   "resultados": null
   },
   {
    "id": "2027-03-07-llers-embruixada-trail",
@@ -45022,6 +43949,43 @@
    }
   },
   {
+   "id": "2027-03-13-san-fernando-sede-san-fernando-2027",
+   "nombre": "Sede: San Fernando 2027",
+   "fecha": "2027-03-13",
+   "hora": "09:00",
+   "poblacion": "San Fernando",
+   "provincia": "Cádiz",
+   "comunidad": "andalucia",
+   "coords": [
+    36.4803764,
+    -6.184542299999999
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": "2026-12-20T19:59",
+   "inscripcion_hasta": "2027-03-10T23:59",
+   "estado_fuente": null,
+   "url_inscripcion": "https://web.rockthesport.com/es/event/sede-san-fernando-2027",
+   "cartel": "https://rtsfiles.blob.core.windows.net/manager/14368/library/root/87d0c930-8002-42e0-a4d3-9032af0eb504.png",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "rockthesport",
+     "url": "https://web.rockthesport.com/es/event/sede-san-fernando-2027"
+    }
+   ],
+   "resultados": {
+    "url": "https://web.rockthesport.com/es/event/sede-san-fernando-2027",
+    "tipo": "carrera"
+   }
+  },
+  {
    "id": "2027-03-13-ubrique-xiv-carrera-por-montana-nutrias-pantaneras-ruta-de-los-aljibes",
    "nombre": "XIV Carrera por Montaña Nutrias Pantaneras. Ruta de los Aljibes",
    "fecha": "2027-03-13",
@@ -45627,8 +44591,6 @@
    ],
    "modalidad": "montaña",
    "distancias_km": [
-    9.6,
-    12.8,
     28.0
    ],
    "inscripcion_desde": null,
@@ -45652,10 +44614,6 @@
     {
      "id": "todofondo",
      "url": "https://www.todofondo.net/prueba/ver/ix-heroes-contra-duchenne-2027-trail-minitrail-y-s---720/"
-    },
-    {
-     "id": "gotrail",
-     "url": "https://gotrail.run/es/carrera/heroes-contra-duchenne"
     }
    ],
    "resultados": {
@@ -45958,10 +44916,6 @@
     {
      "id": "sportmaniacs",
      "url": "https://sportmaniacs.com/es/races/trail-vi-san-pablo-desafo-la-morra"
-    },
-    {
-     "id": "gotrail",
-     "url": "https://gotrail.run/es/carrera/trail-desafio-la-morra"
     }
    ],
    "resultados": {
@@ -46661,55 +45615,6 @@
    }
   },
   {
-   "id": "2027-03-14-el-puerto-de-santa-maria-sube-de-precio-en-8-dias-fungo-race",
-   "nombre": "🔥 Sube de precio en 8 días | Fungo Race",
-   "fecha": "2027-03-14",
-   "hora": "09:00",
-   "poblacion": "El Puerto de Santa María",
-   "provincia": "Cádiz",
-   "comunidad": "andalucia",
-   "coords": [
-    36.6004,
-    -6.2253
-   ],
-   "modalidad": "obstáculos",
-   "distancias_km": [
-    7.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.runnink.com/evento/fungo-race/130",
-   "cartel": "https://www.runnink.com/assets/cartel/cartel-fungorace-2027.jpg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Precio y cierre de inscripción en la ficha de Runnink"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "runnink",
-     "url": "https://www.runnink.com/evento/fungo-race/130"
-    },
-    {
-     "id": "carmonapaez",
-     "url": "https://www.clubcarmonapaez.com/carrera/1733"
-    },
-    {
-     "id": "gotrail",
-     "url": "https://gotrail.run/es/carrera/fungo-race"
-    }
-   ],
-   "resultados": null
-  },
-  {
    "id": "2027-03-14-sevilla-corre-por-una-causa-sevilla",
    "nombre": "Corre por Una Causa - Sevilla",
    "fecha": "2027-03-14",
@@ -46872,6 +45777,43 @@
    }
   },
   {
+   "id": "2027-03-14-letur-x-letur-trail",
+   "nombre": "X Letur Trail",
+   "fecha": "2027-03-14",
+   "hora": "09:30",
+   "poblacion": "Letur",
+   "provincia": "Albacete",
+   "comunidad": "castilla-la-mancha",
+   "coords": [
+    38.3656079,
+    -2.1020248
+   ],
+   "modalidad": "trail",
+   "distancias_km": [],
+   "inscripcion_desde": "2027-01-18T08:00",
+   "inscripcion_hasta": "2027-03-10T22:00",
+   "estado_fuente": null,
+   "url_inscripcion": "https://web.rockthesport.com/es/event/x-letur-trail",
+   "cartel": "https://rtsfiles.blob.core.windows.net/manager/14242/library/root/37490130-13fc-4de0-8422-ff97a9d90f41.jpeg",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "no_abierta",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "rockthesport",
+     "url": "https://web.rockthesport.com/es/event/x-letur-trail"
+    }
+   ],
+   "resultados": {
+    "url": "https://web.rockthesport.com/es/event/x-letur-trail",
+    "tipo": "carrera"
+   }
+  },
+  {
    "id": "2027-03-14-lucena-xiii-media-maraton-ciudad-de-lucena-10k",
    "nombre": "XIII Media Maratón Ciudad de Lucena & 10K",
    "fecha": "2027-03-14",
@@ -46910,48 +45852,6 @@
     {
      "id": "carmonapaez",
      "url": "https://www.clubcarmonapaez.com/carrera/1694"
-    }
-   ],
-   "resultados": null
-  },
-  {
-   "id": "2027-03-14-campeonato-ib-absoluto-5-km-en-ruta-2027",
-   "nombre": "Campeonato IB absoluto 5 km en ruta 2027",
-   "fecha": "2027-03-14",
-   "hora": "10:00",
-   "poblacion": null,
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": null,
-   "modalidad": "asfalto",
-   "distancias_km": [
-    5.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Municipio no indicado en la FAIB (isla: Mallorca)"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/29361/"
     }
    ],
    "resultados": null
@@ -47290,7 +46190,8 @@
    ],
    "modalidad": null,
    "distancias_km": [
-    22.0
+    11.0,
+    23.0
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
@@ -47585,6 +46486,46 @@
     {
      "id": "gotrail",
      "url": "https://gotrail.run/es/carrera/extreme-filabres-trail"
+    }
+   ],
+   "resultados": null
+  },
+  {
+   "id": "2027-03-14-jerez-de-la-frontera-fungo-race",
+   "nombre": "Fungo Race",
+   "fecha": "2027-03-14",
+   "hora": null,
+   "poblacion": "Jerez de la Frontera",
+   "provincia": "Cádiz",
+   "comunidad": "andalucia",
+   "coords": [
+    36.6817,
+    -6.1377
+   ],
+   "modalidad": null,
+   "distancias_km": [
+    7.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "carmonapaez",
+     "url": "https://www.clubcarmonapaez.com/carrera/1733"
+    },
+    {
+     "id": "gotrail",
+     "url": "https://gotrail.run/es/carrera/fungo-race"
     }
    ],
    "resultados": null
@@ -49113,47 +48054,6 @@
    }
   },
   {
-   "id": "2027-03-21-palma-xxxiv-media-maraton-ciudad-de-palma-2027",
-   "nombre": "XXXIV Media Maratón Ciudad de Palma 2027",
-   "fecha": "2027-03-21",
-   "hora": "09:00",
-   "poblacion": "Palma",
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": [
-    39.5696,
-    2.6501
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    21.097
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/28138/"
-    }
-   ],
-   "resultados": null
-  },
-  {
    "id": "2027-03-21-hondarribia-xv-donostia-hondarribia-talaia-bidea",
    "nombre": "XV Donostia Hondarribia - Talaia Bidea",
    "fecha": "2027-03-21",
@@ -49226,90 +48126,6 @@
     "url": "https://web.rockthesport.com/es/event/xxii-subida-al-picu-pienzu-2027",
     "tipo": "carrera"
    }
-  },
-  {
-   "id": "2027-03-21-villamartin-cross-villamartin",
-   "nombre": "Cross Villamartín",
-   "fecha": "2027-03-21",
-   "hora": "10:00",
-   "poblacion": "Villamartín",
-   "provincia": "Cádiz",
-   "comunidad": "andalucia",
-   "coords": [
-    36.8592,
-    -5.6435
-   ],
-   "modalidad": "cross",
-   "distancias_km": [
-    10.6
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.runnink.com/evento/cross-villamart-n/148",
-   "cartel": "https://www.runnink.com/assets/cartel/ii-cross-Villamartin-2027.png",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Precio y cierre de inscripción en la ficha de Runnink"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "runnink",
-     "url": "https://www.runnink.com/evento/cross-villamart-n/148"
-    },
-    {
-     "id": "gotrail",
-     "url": "https://gotrail.run/es/carrera/cross-villamartin"
-    }
-   ],
-   "resultados": null
-  },
-  {
-   "id": "2027-03-21-eivissa-cursa-popular-eivissa-patrimoni-de-la-humanitat-2027",
-   "nombre": "Cursa Popular Eivissa Patrimoni de la Humanitat 2027",
-   "fecha": "2027-03-21",
-   "hora": "10:00",
-   "poblacion": "Eivissa",
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": [
-    38.9744,
-    1.4197
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/29362/"
-    }
-   ],
-   "resultados": null
   },
   {
    "id": "2027-03-21-llanera-llanera-race",
@@ -49550,6 +48366,42 @@
     {
      "id": "cursescat",
      "url": "https://www.curses.cat/calendari/"
+    }
+   ],
+   "resultados": null
+  },
+  {
+   "id": "2027-03-21-villamartin-cross-villamartin",
+   "nombre": "Cross Villamartín",
+   "fecha": "2027-03-21",
+   "hora": null,
+   "poblacion": "Villamartín",
+   "provincia": "Cádiz",
+   "comunidad": "andalucia",
+   "coords": [
+    36.8610112,
+    -5.6417243
+   ],
+   "modalidad": "cross",
+   "distancias_km": [
+    10.6
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "gotrail",
+     "url": "https://gotrail.run/es/carrera/cross-villamartin"
     }
    ],
    "resultados": null
@@ -49942,6 +48794,43 @@
     }
    ],
    "resultados": null
+  },
+  {
+   "id": "2027-03-27-casares-x-cxm-villa-de-casares",
+   "nombre": "X CxM Villa de Casares",
+   "fecha": "2027-03-27",
+   "hora": null,
+   "poblacion": "Casares",
+   "provincia": "Málaga",
+   "comunidad": "andalucia",
+   "coords": [
+    36.4433,
+    -5.2729
+   ],
+   "modalidad": "montaña",
+   "distancias_km": [],
+   "inscripcion_desde": "2026-12-28T22:00",
+   "inscripcion_hasta": "2027-03-19T23:55",
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.dorsalchip.es/carrera/2027/3/27/X_CxM_Villa_de_Casares.aspx",
+   "cartel": "https://www.dorsalchip.es/cmsfiles/2027/03/14255/cartel_thumbnail_X200.jpg",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "no_abierta",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "dorsalchip",
+     "url": "https://www.dorsalchip.es/carrera/2027/3/27/X_CxM_Villa_de_Casares.aspx"
+    }
+   ],
+   "resultados": {
+    "url": "https://www.dorsalchip.es/carrera/2027/3/27/X_CxM_Villa_de_Casares.aspx#PanelResultados",
+    "tipo": "carrera"
+   }
   },
   {
    "id": "2027-03-28-pollenca-cxm-tomir-ronda-cuculla-2027",
@@ -50400,10 +49289,6 @@
     {
      "id": "rockthesport",
      "url": "https://web.rockthesport.com/es/event/gladiatorsday-2027"
-    },
-    {
-     "id": "gotrail",
-     "url": "https://gotrail.run/es/carrera/gladiatorsday-artajona"
     }
    ],
    "resultados": {
@@ -50736,6 +49621,42 @@
    "resultados": null
   },
   {
+   "id": "2027-04-03-artajona-gladiators-day-artajona",
+   "nombre": "Gladiators Day Artajona",
+   "fecha": "2027-04-03",
+   "hora": null,
+   "poblacion": "Artajona",
+   "provincia": "Navarra",
+   "comunidad": "navarra",
+   "coords": [
+    42.5876444,
+    -1.7648352
+   ],
+   "modalidad": null,
+   "distancias_km": [
+    10.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "gotrail",
+     "url": "https://gotrail.run/es/carrera/gladiatorsday-artajona"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-04-03-guissona-guissona-backyard-ultra",
    "nombre": "Guissona Backyard Ultra",
    "fecha": "2027-04-03",
@@ -50785,9 +49706,9 @@
    ],
    "modalidad": "montaña",
    "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": "sin_inscripcion",
+   "inscripcion_desde": "2026-12-24T00:00",
+   "inscripcion_hasta": "2027-03-30T14:00",
+   "estado_fuente": "abierta",
    "url_inscripcion": "https://www.dorsalchip.es/carrera/2027/4/3/III_CXM_ALFARNATRAIL.aspx",
    "cartel": "https://www.dorsalchip.es/cmsfiles/2027/04/14225/cartel_thumbnail_X200.jpg",
    "precios": [],
@@ -50795,7 +49716,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "sin_inscripcion",
+   "estado": "abierta",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -51169,7 +50090,7 @@
    "distancias_km": [],
    "inscripcion_desde": "2026-12-23T17:00",
    "inscripcion_hasta": "2027-03-28T23:55",
-   "estado_fuente": null,
+   "estado_fuente": "abierta",
    "url_inscripcion": "https://www.dorsalchip.es/carrera/2027/4/3/XII_Carrera_del_Esparrago.aspx",
    "cartel": "https://www.dorsalchip.es/cmsfiles/2027/04/14249/cartel_thumbnail_X200.jpg",
    "precios": [],
@@ -51177,7 +50098,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "no_abierta",
+   "estado": "abierta",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -51580,8 +50501,8 @@
    "distancias_km": [
     5.0
    ],
-   "inscripcion_desde": "2026-08-24T12:00",
-   "inscripcion_hasta": "2027-04-02T23:59",
+   "inscripcion_desde": "2026-12-31T12:00",
+   "inscripcion_hasta": "2027-03-12T23:59",
    "estado_fuente": null,
    "url_inscripcion": "https://web.rockthesport.com/es/event/iii-cursa-fem-salut-sant-joan-2027",
    "cartel": "https://rtsfiles.blob.core.windows.net/manager/10839/library/root/f3dc7248-2529-4606-bd1d-7a8f6acdad62.jpeg",
@@ -51590,7 +50511,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "no_abierta",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -51602,88 +50523,6 @@
     "url": "https://web.rockthesport.com/es/event/iii-cursa-fem-salut-sant-joan-2027",
     "tipo": "carrera"
    }
-  },
-  {
-   "id": "2027-04-04-jerez-de-la-frontera-iv-carrera-popular-tu-meta-mas-solidaria",
-   "nombre": "IV Carrera Popular Tu Meta Más Solidaria",
-   "fecha": "2027-04-04",
-   "hora": "10:00",
-   "poblacion": "Jerez de la Frontera",
-   "provincia": "Cádiz",
-   "comunidad": "andalucia",
-   "coords": [
-    36.6817,
-    -6.1377
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    6.8
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.runnink.com/evento/iv-carrera-popular-tu-meta-m-s-solidaria/144",
-   "cartel": "https://www.runnink.com/assets/cartel/proximamente.png",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Precio y cierre de inscripción en la ficha de Runnink"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "runnink",
-     "url": "https://www.runnink.com/evento/iv-carrera-popular-tu-meta-m-s-solidaria/144"
-    }
-   ],
-   "resultados": null
-  },
-  {
-   "id": "2027-04-04-el-puerto-de-santa-maria-reset-running",
-   "nombre": "Reset Running",
-   "fecha": "2027-04-04",
-   "hora": "10:00",
-   "poblacion": "El Puerto de Santa María",
-   "provincia": "Cádiz",
-   "comunidad": "andalucia",
-   "coords": [
-    36.6004,
-    -6.2253
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    10.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.runnink.com/evento/reset-running/138",
-   "cartel": "https://www.runnink.com/assets/cartel/reset_carrera_2026.webp",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Precio y cierre de inscripción en la ficha de Runnink"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "runnink",
-     "url": "https://www.runnink.com/evento/reset-running/138"
-    }
-   ],
-   "resultados": null
   },
   {
    "id": "2027-04-04-banyoles-32a-mitja-marato-del-pla-de-l-estany",
@@ -52835,7 +51674,7 @@
     5.0,
     10.0
    ],
-   "inscripcion_desde": "2026-12-21T12:00",
+   "inscripcion_desde": "2026-12-25T12:00",
    "inscripcion_hasta": "2027-04-05T23:59",
    "estado_fuente": null,
    "url_inscripcion": "https://web.rockthesport.com/es/event/viii-10k-la-salle-solidaria-alcoi-2027",
@@ -52845,7 +51684,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "no_abierta",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -54012,47 +52851,6 @@
    }
   },
   {
-   "id": "2027-04-11-majarromaque-jerez-de-la-frontera-mkcross-iv-carrera-benefica-por-la-ela",
-   "nombre": "Mkcross IV Carrera Benéfica por la ELA",
-   "fecha": "2027-04-11",
-   "hora": "10:00",
-   "poblacion": "Majarromaque, Jerez de la Frontera",
-   "provincia": "Cádiz",
-   "comunidad": "andalucia",
-   "coords": [
-    36.6709,
-    -5.9067
-   ],
-   "modalidad": "cross",
-   "distancias_km": [
-    11.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.runnink.com/evento/mkcross-iv-carrera-ben-fica-por-la-ela/142",
-   "cartel": "https://www.runnink.com/assets/cartel/mkcross-2027.jpeg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Precio y cierre de inscripción en la ficha de Runnink"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "runnink",
-     "url": "https://www.runnink.com/evento/mkcross-iv-carrera-ben-fica-por-la-ela/142"
-    }
-   ],
-   "resultados": null
-  },
-  {
    "id": "2027-04-11-villabanez-vi-alma-guerrera",
    "nombre": "VI Alma Guerrera",
    "fecha": "2027-04-11",
@@ -54393,6 +53191,43 @@
     {
      "id": "gotrail",
      "url": "https://gotrail.run/es/carrera/cross-subida-al-pielago"
+    }
+   ],
+   "resultados": null
+  },
+  {
+   "id": "2027-04-11-foncea-foncea-trail",
+   "nombre": "Foncea Trail",
+   "fecha": "2027-04-11",
+   "hora": null,
+   "poblacion": "Foncea",
+   "provincia": "La Rioja",
+   "comunidad": "la-rioja",
+   "coords": [
+    42.6151777,
+    -3.03853
+   ],
+   "modalidad": "trail",
+   "distancias_km": [
+    5.0,
+    20.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "gotrail",
+     "url": "https://gotrail.run/es/carrera/foncea-trail"
     }
    ],
    "resultados": null
@@ -56008,47 +54843,6 @@
    }
   },
   {
-   "id": "2027-04-18-chirivel-vi-cxm-sabina-milenaria",
-   "nombre": "VI CxM Sabina Milenaria",
-   "fecha": "2027-04-18",
-   "hora": "09:00",
-   "poblacion": "Chirivel",
-   "provincia": "Almería",
-   "comunidad": "andalucia",
-   "coords": [
-    37.596,
-    -2.2679
-   ],
-   "modalidad": "montaña",
-   "distancias_km": [
-    16.0,
-    25.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://montureventos.com/eventos/vi-cxm-sabina-milenaria/",
-   "cartel": "https://montureventos.com/wp-content/uploads/2026/07/Cartel-provisional-VI-CxM-Sabina-Milenaria-707x1024.jpeg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "fuente",
-   "fuentes": [
-    {
-     "id": "montur",
-     "url": "https://montureventos.com/eventos/vi-cxm-sabina-milenaria/"
-    },
-    {
-     "id": "gotrail",
-     "url": "https://gotrail.run/es/carrera/cxm-sabina-milenaria"
-    }
-   ],
-   "resultados": null
-  },
-  {
    "id": "2027-04-18-hondarribia-hondarribia-10k-2027",
    "nombre": "Hondarribia 10K 2027",
    "fecha": "2027-04-18",
@@ -56122,10 +54916,6 @@
     {
      "id": "youevent",
      "url": "https://www.youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8950"
-    },
-    {
-     "id": "gotrail",
-     "url": "https://gotrail.run/es/carrera/iberika-trail-san-agustin-del-guadalix"
     }
    ],
    "resultados": {
@@ -56286,42 +55076,6 @@
    }
   },
   {
-   "id": "2027-04-18-biar-apiarium-reconco-trail",
-   "nombre": "Apiarium Reconco Trail",
-   "fecha": "2027-04-18",
-   "hora": null,
-   "poblacion": "Biar",
-   "provincia": "Alicante",
-   "comunidad": "valenciana",
-   "coords": [
-    38.6308202,
-    -0.7663538
-   ],
-   "modalidad": "trail",
-   "distancias_km": [
-    5.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "fuente",
-   "fuentes": [
-    {
-     "id": "gotrail",
-     "url": "https://gotrail.run/es/carrera/apiarium-reconco-trail"
-    }
-   ],
-   "resultados": null
-  },
-  {
    "id": "2027-04-18-cordoba-carrera-10k-los-califas",
    "nombre": "Carrera 10K los Califas",
    "fecha": "2027-04-18",
@@ -56436,6 +55190,43 @@
     {
      "id": "circuitos",
      "url": "https://www.diphuelva.es/deportes/contenidos/Circuitos-Carreras-Atleticas-2026/"
+    }
+   ],
+   "resultados": null
+  },
+  {
+   "id": "2027-04-18-chirivel-cxm-sabina-milenaria",
+   "nombre": "CxM Sabina Milenaria",
+   "fecha": "2027-04-18",
+   "hora": null,
+   "poblacion": "Chirivel",
+   "provincia": "Almería",
+   "comunidad": "andalucia",
+   "coords": [
+    37.596561,
+    -2.2663729
+   ],
+   "modalidad": "montaña",
+   "distancias_km": [
+    16.0,
+    25.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "gotrail",
+     "url": "https://gotrail.run/es/carrera/cxm-sabina-milenaria"
     }
    ],
    "resultados": null
@@ -56707,10 +55498,6 @@
     {
      "id": "dorsalchip",
      "url": "https://www.dorsalchip.es/carrera/2027/4/18/V_CxM_Sierras_de_Baena.aspx"
-    },
-    {
-     "id": "gotrail",
-     "url": "https://gotrail.run/es/carrera/cxm-sierras-de-baena"
     }
    ],
    "resultados": {
@@ -56893,10 +55680,6 @@
     {
      "id": "mychip",
      "url": "https://inscripciones.mychip.es/es/evento/xiii-trail-requena-el-rebollar"
-    },
-    {
-     "id": "gotrail",
-     "url": "https://gotrail.run/es/carrera/trail-requena"
     }
    ],
    "resultados": null
@@ -57558,47 +56341,6 @@
    "resultados": null
   },
   {
-   "id": "2027-04-24-murcia-media-maraton-sardinera-ciudad-de-murcia-2027",
-   "nombre": "Media Maratón Sardinera Ciudad de Murcia 2027",
-   "fecha": "2027-04-24",
-   "hora": null,
-   "poblacion": "Murcia",
-   "provincia": "Murcia",
-   "comunidad": "murcia",
-   "coords": [
-    37.9348,
-    -1.1131
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    21.097
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.babelsport.com/evento/media-maraton-sardinera-2027/",
-   "cartel": "https://www.dorsal21.com/carteles/Cartel-nocturno-de-la-Media-Marat%C3%B3n-de-Murcia.jpg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Hora y plazo de inscripción en la ficha de BabelSport/Dorsal21"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "dorsal21",
-     "url": "https://www.babelsport.com/evento/media-maraton-sardinera-2027/"
-    }
-   ],
-   "resultados": null
-  },
-  {
    "id": "2027-04-24-sant-joan-de-labritja-porti-trail-2027",
    "nombre": "Porti Trail 2027",
    "fecha": "2027-04-24",
@@ -57642,42 +56384,6 @@
     "url": "https://www.elitechip.net/es/competiciones/porti-trail-2027/clasificacion",
     "tipo": "carrera"
    }
-  },
-  {
-   "id": "2027-04-24-ribes-de-freser-trail-vall-de-ribes",
-   "nombre": "Trail Vall de Ribes",
-   "fecha": "2027-04-24",
-   "hora": null,
-   "poblacion": "Ribes de Freser",
-   "provincia": "Girona",
-   "comunidad": "cataluna",
-   "coords": [
-    42.3057487,
-    2.1683571
-   ],
-   "modalidad": "trail",
-   "distancias_km": [
-    9.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "fuente",
-   "fuentes": [
-    {
-     "id": "gotrail",
-     "url": "https://gotrail.run/es/carrera/trail-vall-de-ribes"
-    }
-   ],
-   "resultados": null
   },
   {
    "id": "2027-04-24-sueca-vii-10k-via-materal-ciutat-de-sueca",
@@ -57731,17 +56437,9 @@
    "poblacion": "Ceuta",
    "provincia": "Ceuta",
    "comunidad": "ceuta",
-   "coords": [
-    35.8893874,
-    -5.3213455
-   ],
+   "coords": null,
    "modalidad": null,
-   "distancias_km": [
-    5.0,
-    20.0,
-    22.0,
-    50.0
-   ],
+   "distancias_km": [],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
    "estado_fuente": null,
@@ -57763,10 +56461,6 @@
     {
      "id": "gesconchip",
      "url": "https://gesconchip.es/prueba/informacion/x-desafio-de-los-300"
-    },
-    {
-     "id": "gotrail",
-     "url": "https://gotrail.run/es/carrera/desafio-de-los-300"
     }
    ],
    "resultados": {
@@ -58546,6 +57240,50 @@
    }
   },
   {
+   "id": "2027-04-25-ontinyent-5k-kilometro-42-ontinyent",
+   "nombre": "5k Kilómetro 42 Ontinyent",
+   "fecha": "2027-04-25",
+   "hora": null,
+   "poblacion": "Ontinyent",
+   "provincia": "Valencia",
+   "comunidad": "valenciana",
+   "coords": [
+    38.8209,
+    -0.61
+   ],
+   "modalidad": "asfalto",
+   "distancias_km": [
+    5.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.chiplevante.com/es/prueba/5k-kilometro-42-ontinyent-1098-2027",
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Hora y cierre de inscripción en la ficha de Championchip Levante"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "chiplevante",
+     "url": "https://www.chiplevante.com/es/prueba/5k-kilometro-42-ontinyent-1098-2027"
+    }
+   ],
+   "resultados": {
+    "url": "https://www.chiplevante.com/es/prueba/5k-kilometro-42-ontinyent-1098-2027#clasificaciones1",
+    "tipo": "carrera"
+   }
+  },
+  {
    "id": "2027-04-25-san-javier-animal-10k-y-5k-san-javier-ciudad-del-aire-2027",
    "nombre": "ANIMAL 10K y 5K San Javier Ciudad del Aire 2027",
    "fecha": "2027-04-25",
@@ -58990,64 +57728,6 @@
    }
   },
   {
-   "id": "2027-04-30-ciutadella-de-menorca-xv-trail-menorca-cami-de-cavalls-conectabalear-2027",
-   "nombre": "XV Trail Menorca Camí de Cavalls ConectaBalear 2027",
-   "fecha": "2027-04-30",
-   "hora": "09:30",
-   "poblacion": "Ciutadella de Menorca",
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": [
-    40.0004,
-    3.8352
-   ],
-   "modalidad": "trail",
-   "distancias_km": [
-    27.0,
-    44.0,
-    58.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción no indicado en Elitechip"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Municipio no indicado en la FAIB (isla: Menorca)"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "elitechip",
-     "url": "https://www.elitechip.net/es/competiciones/cdc2027"
-    },
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/29325/"
-    }
-   ],
-   "resultados": {
-    "url": "https://www.elitechip.net/es/competiciones/cdc2027/clasificacion",
-    "tipo": "carrera"
-   }
-  },
-  {
    "id": "2027-04-30-ibros-carrera-urbana-villa-de-ibros",
    "nombre": "Carrera Urbana Villa de Ibros",
    "fecha": "2027-04-30",
@@ -59089,6 +57769,52 @@
    "resultados": null
   },
   {
+   "id": "2027-04-30-ciutadella-de-menorca-xv-trail-menorca-cami-de-cavalls-conectabalear-2027",
+   "nombre": "XV Trail Menorca Camí de Cavalls ConectaBalear 2027",
+   "fecha": "2027-04-30",
+   "hora": null,
+   "poblacion": "Ciutadella de Menorca",
+   "provincia": "Baleares",
+   "comunidad": "baleares",
+   "coords": [
+    40.0004,
+    3.8352
+   ],
+   "modalidad": "trail",
+   "distancias_km": [
+    27.0,
+    44.0,
+    58.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en Elitechip"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "elitechip",
+     "url": "https://www.elitechip.net/es/competiciones/cdc2027"
+    }
+   ],
+   "resultados": {
+    "url": "https://www.elitechip.net/es/competiciones/cdc2027/clasificacion",
+    "tipo": "carrera"
+   }
+  },
+  {
    "id": "2027-05-01-anon-de-moncayo-ultra-trail-moncayo-2027",
    "nombre": "Ultra Trail Moncayo 2027",
    "fecha": "2027-05-01",
@@ -59127,6 +57853,43 @@
    ],
    "resultados": {
     "url": "https://web.rockthesport.com/es/event/ultra-trail-moncayo-2027",
+    "tipo": "carrera"
+   }
+  },
+  {
+   "id": "2027-05-01-gines-sede-gines-2027",
+   "nombre": "Sede: Gines 2027",
+   "fecha": "2027-05-01",
+   "hora": "09:00",
+   "poblacion": "Gines",
+   "provincia": "Sevilla",
+   "comunidad": "andalucia",
+   "coords": [
+    37.3873487,
+    -6.0780749
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": "2026-12-22T19:59",
+   "inscripcion_hasta": "2027-04-28T23:59",
+   "estado_fuente": null,
+   "url_inscripcion": "https://web.rockthesport.com/es/event/sede-gines-2027",
+   "cartel": "https://rtsfiles.blob.core.windows.net/manager/14368/library/root/682eedda-dd94-4ae8-80db-49767e0bdbbd.png",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "rockthesport",
+     "url": "https://web.rockthesport.com/es/event/sede-gines-2027"
+    }
+   ],
+   "resultados": {
+    "url": "https://web.rockthesport.com/es/event/sede-gines-2027",
     "tipo": "carrera"
    }
   },
@@ -59674,6 +58437,51 @@
    }
   },
   {
+   "id": "2027-05-01-massamagrell-xxiv-15k-i-5k-vila-de-massamagrell",
+   "nombre": "XXIV 15K i 5k Vila de Massamagrell",
+   "fecha": "2027-05-01",
+   "hora": null,
+   "poblacion": "Massamagrell",
+   "provincia": "Valencia",
+   "comunidad": "valenciana",
+   "coords": [
+    39.5704,
+    -0.3302
+   ],
+   "modalidad": "asfalto",
+   "distancias_km": [
+    5.0,
+    15.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://inscripciones.cronorunner.com/evento/xxiv-15k-i-5k-vila-de-massamagrell",
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Hora y cierre de inscripción en la ficha de Cronorunner"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "cronorunner",
+     "url": "https://inscripciones.cronorunner.com/evento/xxiv-15k-i-5k-vila-de-massamagrell"
+    }
+   ],
+   "resultados": {
+    "url": "https://inscripciones.cronorunner.com/eventos-pasados",
+    "tipo": "listado"
+   }
+  },
+  {
    "id": "2027-05-02-caudiel-maraton-del-santo-grial-2027",
    "nombre": "Maratón del Santo Grial 2027",
    "fecha": "2027-05-02",
@@ -59979,6 +58787,47 @@
    "resultados": {
     "url": "https://inscripciones.cronorunner.com/eventos-pasados",
     "tipo": "listado"
+   }
+  },
+  {
+   "id": "2027-05-08-cornudella-de-montsant-montsant360-2027",
+   "nombre": "Montsant360 2027",
+   "fecha": "2027-05-08",
+   "hora": "06:00",
+   "poblacion": "Cornudella de Montsant",
+   "provincia": "Tarragona",
+   "comunidad": "cataluna",
+   "coords": [
+    41.265391,
+    0.9050659
+   ],
+   "modalidad": "trail",
+   "distancias_km": [
+    24.0,
+    42.0,
+    72.0
+   ],
+   "inscripcion_desde": "2027-01-01T00:00",
+   "inscripcion_hasta": "2027-05-08T00:00",
+   "estado_fuente": null,
+   "url_inscripcion": "https://web.rockthesport.com/es/event/montsant360-2027",
+   "cartel": "https://rtsfiles.blob.core.windows.net/manager/14083/library/root/f78260ac-5840-469b-b7bb-acef85a57051.png",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "no_abierta",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "rockthesport",
+     "url": "https://web.rockthesport.com/es/event/montsant360-2027"
+    }
+   ],
+   "resultados": {
+    "url": "https://web.rockthesport.com/es/event/montsant360-2027",
+    "tipo": "carrera"
    }
   },
   {
@@ -61740,43 +60589,43 @@
     },
     {
      "nombre": "Corta Btt/gravel",
-     "euros": 0.0
+     "euros": 43.0
     },
     {
      "nombre": "Corta BTT Ebike",
-     "euros": 0.0
+     "euros": 43.0
     },
     {
      "nombre": "Maraton BTT",
-     "euros": 0.0
+     "euros": 48.0
     },
     {
      "nombre": "Maraton BTT Ebike",
-     "euros": 0.0
+     "euros": 48.0
     },
     {
      "nombre": "Maraton BTT Parejas",
-     "euros": 0.0
+     "euros": 48.0
     },
     {
      "nombre": "Maraton BTT Equipos",
-     "euros": 0.0
+     "euros": 48.0
     },
     {
      "nombre": "Ultramaraton BTT",
-     "euros": 0.0
+     "euros": 58.0
     },
     {
      "nombre": "Ultramaraton BTT Parejas",
-     "euros": 0.0
+     "euros": 58.0
     },
     {
      "nombre": "Ultramaraton BTT Equipos",
-     "euros": 0.0
+     "euros": 58.0
     },
     {
      "nombre": "Gravel Gran Fondo",
-     "euros": 0.0
+     "euros": 45.0
     }
    ],
    "previos": [],
@@ -62132,45 +60981,6 @@
     "url": "https://web.rockthesport.com/es/event/run-festival-tossa-de-mar-2027",
     "tipo": "carrera"
    }
-  },
-  {
-   "id": "2027-05-16-manacor-trail-ciutat-de-manacor",
-   "nombre": "Trail ciutat de Manacor",
-   "fecha": "2027-05-16",
-   "hora": "09:30",
-   "poblacion": "Manacor",
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": [
-    39.5696,
-    3.2106
-   ],
-   "modalidad": "trail",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/29350/"
-    }
-   ],
-   "resultados": null
   },
   {
    "id": "2027-05-16-eibar-xvii-galdaramino-mendi-lasterketa",
@@ -63173,46 +61983,6 @@
     "url": "https://web.rockthesport.com/es/event/ii-etxtrail",
     "tipo": "carrera"
    }
-  },
-  {
-   "id": "2027-05-29-tramuntanya-summer-2027",
-   "nombre": "Tramuntanya Summer 2027",
-   "fecha": "2027-05-29",
-   "hora": "09:13",
-   "poblacion": null,
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": null,
-   "modalidad": "cross",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Municipio no indicado en la FAIB (isla: Mallorca)"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/29330/"
-    }
-   ],
-   "resultados": null
   },
   {
    "id": "2027-05-29-zaragoza-wop-challenge-zaragoza-2027",
@@ -64280,6 +63050,43 @@
     }
    ],
    "resultados": null
+  },
+  {
+   "id": "2027-06-06-nerpio-ix-nerpio-juglans-trail",
+   "nombre": "IX Nerpio Juglans Trail",
+   "fecha": "2027-06-06",
+   "hora": "09:30",
+   "poblacion": "Nerpio",
+   "provincia": "Albacete",
+   "comunidad": "castilla-la-mancha",
+   "coords": [
+    38.1477676,
+    -2.2987502
+   ],
+   "modalidad": "trail",
+   "distancias_km": [],
+   "inscripcion_desde": "2027-04-05T08:00",
+   "inscripcion_hasta": "2027-06-02T22:00",
+   "estado_fuente": null,
+   "url_inscripcion": "https://web.rockthesport.com/es/event/ix-nerpio-juglans-trail",
+   "cartel": "https://rtsfiles.blob.core.windows.net/manager/14242/library/root/cacb4849-2ff2-4bda-9149-9260a162fc0e.jpeg",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "no_abierta",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "rockthesport",
+     "url": "https://web.rockthesport.com/es/event/ix-nerpio-juglans-trail"
+    }
+   ],
+   "resultados": {
+    "url": "https://web.rockthesport.com/es/event/ix-nerpio-juglans-trail",
+    "tipo": "carrera"
+   }
   },
   {
    "id": "2027-06-06-terrades-cursa-de-la-cirera",
@@ -65543,51 +64350,6 @@
    }
   },
   {
-   "id": "2027-06-19-san-fernando-xi-fan-pin",
-   "nombre": "XI Fan-Pin",
-   "fecha": "2027-06-19",
-   "hora": "09:30",
-   "poblacion": "San Fernando",
-   "provincia": "Cádiz",
-   "comunidad": "andalucia",
-   "coords": [
-    36.4647,
-    -6.1983
-   ],
-   "modalidad": "obstáculos",
-   "distancias_km": [
-    8.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.runnink.com/evento/xi-fan-pin/139",
-   "cartel": "https://www.runnink.com/assets/cartel/fanpin-2026.jpg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Precio y cierre de inscripción en la ficha de Runnink"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "runnink",
-     "url": "https://www.runnink.com/evento/xi-fan-pin/139"
-    },
-    {
-     "id": "carmonapaez",
-     "url": "https://www.clubcarmonapaez.com/carrera/1750"
-    }
-   ],
-   "resultados": null
-  },
-  {
    "id": "2027-06-19-palas-de-rei-os-21-do-camino",
    "nombre": "Os 21 do Camiño",
    "fecha": "2027-06-19",
@@ -65793,6 +64555,42 @@
     "url": "https://www.lineadesalida.net/resultados/ii-carrera-familiar-animal-el-campo-en-marcha",
     "tipo": "carrera"
    }
+  },
+  {
+   "id": "2027-06-19-san-fernando-xi-fan-pin",
+   "nombre": "XI Fan-pin",
+   "fecha": "2027-06-19",
+   "hora": null,
+   "poblacion": "San Fernando",
+   "provincia": "Cádiz",
+   "comunidad": "andalucia",
+   "coords": [
+    36.4647,
+    -6.1983
+   ],
+   "modalidad": null,
+   "distancias_km": [
+    8.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "carmonapaez",
+     "url": "https://www.clubcarmonapaez.com/carrera/1750"
+    }
+   ],
+   "resultados": null
   },
   {
    "id": "2027-06-19-almussafes-xxxviii-volta-a-peu-almussafes",
@@ -66570,6 +65368,43 @@
    ],
    "resultados": {
     "url": "https://web.rockthesport.com/es/event/marimurumendimarathon-2027",
+    "tipo": "carrera"
+   }
+  },
+  {
+   "id": "2027-07-10-nerpio-ii-ayna-amanece-trail",
+   "nombre": "II Ayna Amanece Trail",
+   "fecha": "2027-07-10",
+   "hora": "21:00",
+   "poblacion": "Nerpio",
+   "provincia": "Albacete",
+   "comunidad": "castilla-la-mancha",
+   "coords": [
+    38.1477676,
+    -2.2987502
+   ],
+   "modalidad": "trail",
+   "distancias_km": [],
+   "inscripcion_desde": "2027-05-03T08:00",
+   "inscripcion_hasta": "2027-07-07T22:00",
+   "estado_fuente": null,
+   "url_inscripcion": "https://web.rockthesport.com/es/event/ii-ayna-amanece-trail",
+   "cartel": "https://rtsfiles.blob.core.windows.net/manager/14242/library/root/cacb4849-2ff2-4bda-9149-9260a162fc0e.jpeg",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "no_abierta",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "rockthesport",
+     "url": "https://web.rockthesport.com/es/event/ii-ayna-amanece-trail"
+    }
+   ],
+   "resultados": {
+    "url": "https://web.rockthesport.com/es/event/ii-ayna-amanece-trail",
     "tipo": "carrera"
    }
   },
@@ -69733,6 +68568,48 @@
    }
   },
   {
+   "id": "2027-09-26-marbella-40-sierra-blanca-estates-marbella-half-marathon-by-run-on",
+   "nombre": "40º Sierra Blanca Estates Marbella Half Marathon by RUN-On",
+   "fecha": "2027-09-26",
+   "hora": null,
+   "poblacion": "Marbella",
+   "provincia": "Málaga",
+   "comunidad": "andalucia",
+   "coords": [
+    36.5075,
+    -4.8047
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://gesconchip.es/prueba/informacion/40o-sierra-blanca-estates-marbella-half-marathon-by-run-on",
+   "cartel": "https://gesconchip.es/app/files/campusvirtual/pruebas/00000000000000000584/cartel/Cartel GENÉRICO 2026 REDUCIDO.jpg",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de Gesconchip"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "gesconchip",
+     "url": "https://gesconchip.es/prueba/informacion/40o-sierra-blanca-estates-marbella-half-marathon-by-run-on"
+    }
+   ],
+   "resultados": {
+    "url": "https://gesconchip.es/prueba/informacion/40o-sierra-blanca-estates-marbella-half-marathon-by-run-on",
+    "tipo": "carrera"
+   }
+  },
+  {
    "id": "2027-09-26-chiclana-de-la-frontera-iv-carrera-chiclana-por-la-igualdad",
    "nombre": "IV Carrera Chiclana por la Igualdad",
    "fecha": "2027-09-26",
@@ -70298,48 +69175,6 @@
    }
   },
   {
-   "id": "2027-10-03-marbella-40-sierra-blanca-estates-marbella-half-marathon-by-run-on",
-   "nombre": "40º Sierra Blanca Estates Marbella Half Marathon by RUN-On",
-   "fecha": "2027-10-03",
-   "hora": null,
-   "poblacion": "Marbella",
-   "provincia": "Málaga",
-   "comunidad": "andalucia",
-   "coords": [
-    36.5075,
-    -4.8047
-   ],
-   "modalidad": null,
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://gesconchip.es/prueba/informacion/40o-sierra-blanca-estates-marbella-half-marathon-by-run-on",
-   "cartel": "https://gesconchip.es/app/files/campusvirtual/pruebas/00000000000000000584/cartel/Cartel GENÉRICO 2026 REDUCIDO.jpg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en la ficha de Gesconchip"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "gesconchip",
-     "url": "https://gesconchip.es/prueba/informacion/40o-sierra-blanca-estates-marbella-half-marathon-by-run-on"
-    }
-   ],
-   "resultados": {
-    "url": "https://gesconchip.es/prueba/informacion/40o-sierra-blanca-estates-marbella-half-marathon-by-run-on",
-    "tipo": "carrera"
-   }
-  },
-  {
    "id": "2027-10-03-malaga-carrera-hero-run-malaga-el-torcal-la-paz-2027",
    "nombre": "Carrera Hero Run Malaga — el Torcal - la Paz · 2027",
    "fecha": "2027-10-03",
@@ -70568,6 +69403,43 @@
    ],
    "resultados": {
     "url": "https://www.dorsalchip.es/carrera/2027/10/3/XX_Carrera_Popular_Villa_de_Casabermeja.aspx#PanelResultados",
+    "tipo": "carrera"
+   }
+  },
+  {
+   "id": "2027-10-09-pollenca-la-maleida-swimrun-pollenca-2027",
+   "nombre": "La Maleïda Swimrun Pollença 2027",
+   "fecha": "2027-10-09",
+   "hora": "08:00",
+   "poblacion": "Pollença",
+   "provincia": "Baleares",
+   "comunidad": "baleares",
+   "coords": [
+    39.919649165461614,
+    3.057283628190257
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": "2026-12-01T00:00",
+   "inscripcion_hasta": "2027-10-08T23:59",
+   "estado_fuente": null,
+   "url_inscripcion": "https://web.rockthesport.com/es/event/la-maleida-swimrun-pollenca-2027",
+   "cartel": "https://rtsfiles.blob.core.windows.net/manager/15694/library/root/6e2bd258-c8e9-4e3b-a521-47ed5271c044.jpg",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "rockthesport",
+     "url": "https://web.rockthesport.com/es/event/la-maleida-swimrun-pollenca-2027"
+    }
+   ],
+   "resultados": {
+    "url": "https://web.rockthesport.com/es/event/la-maleida-swimrun-pollenca-2027",
     "tipo": "carrera"
    }
   },
@@ -71070,46 +69942,6 @@
     "url": "https://web.rockthesport.com/es/event/campionat-autonomic-individual-i-per-clubs-femecv-2027-elx",
     "tipo": "carrera"
    }
-  },
-  {
-   "id": "2027-10-16-tramuntanya-winter-2027",
-   "nombre": "Tramuntanya Winter 2027",
-   "fecha": "2027-10-16",
-   "hora": "09:14",
-   "poblacion": null,
-   "provincia": "Baleares",
-   "comunidad": "baleares",
-   "coords": null,
-   "modalidad": "cross",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Municipio no indicado en la FAIB (isla: Mallorca)"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento de la FAIB"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "faib",
-     "url": "https://www.faib.es/competicions/29331/"
-    }
-   ],
-   "resultados": null
   },
   {
    "id": "2027-10-16-bilbao-bilbao-night-run-fest-2027",
@@ -72959,48 +71791,6 @@
     {
      "id": "circuitos",
      "url": "https://www.carreraspopularescordoba.com"
-    }
-   ],
-   "resultados": null
-  },
-  {
-   "id": "2027-11-13-novelda-novelda-modernista-2027",
-   "nombre": "Novelda Modernista 2027",
-   "fecha": "2027-11-13",
-   "hora": null,
-   "poblacion": "Novelda",
-   "provincia": "Alicante",
-   "comunidad": "valenciana",
-   "coords": [
-    38.3842,
-    -0.7674
-   ],
-   "modalidad": null,
-   "distancias_km": [
-    7.5,
-    15.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.babelsport.com/evento/novelda-modernista-2027/",
-   "cartel": "https://www.dorsal21.com/carteles/novelda_modernista_2027.jpg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Hora y plazo de inscripción en la ficha de BabelSport/Dorsal21"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "dorsal21",
-     "url": "https://www.babelsport.com/evento/novelda-modernista-2027/"
     }
    ],
    "resultados": null
@@ -76343,6 +75133,23 @@
   }
  ],
  "pasadas": [
+  {
+   "id": "2026-12-23-colunga-4-nocturna-de-la-triasica-2026",
+   "nombre": "4ª Nocturna de la Triásica 2026",
+   "fecha": "2026-12-23",
+   "hora": "20:00",
+   "poblacion": "Colunga",
+   "provincia": "Asturias",
+   "comunidad": "asturias",
+   "modalidad": "asfalto",
+   "fuentes": [
+    {
+     "id": "empat",
+     "url": "https://www.avaibooksports.com/inscripcion/4a-nocturna-de-la-triasica-2026/"
+    }
+   ],
+   "resultados": null
+  },
   {
    "id": "2026-12-22-naquera-runcancer-en-mi-cole-ceip-emilio-lluch-naquera",
    "nombre": "Runcancer en MI Cole Ceip Emilio Lluch Náquera",

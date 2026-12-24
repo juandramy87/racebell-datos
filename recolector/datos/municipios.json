@@ -571,6 +571,11 @@
   "lat": 38.3461,
   "lon": -0.7692
  },
+ "astillero el|cantabria": {
+  "provincia": "Cantabria",
+  "lat": 43.4008,
+  "lon": -3.8248
+ },
  "atapuerca burgos|burgos": {
   "provincia": "Burgos",
   "lat": 42.3768,
@@ -1069,6 +1074,11 @@
   "lat": 39.5496,
   "lon": 2.5184
  },
+ "calzada de oropesa|toledo": {
+  "provincia": "Toledo",
+  "lat": 39.8979,
+  "lon": -5.2785
+ },
  "camarena|toledo": {
   "provincia": "Toledo",
   "lat": 40.0926,
@@ -1216,6 +1226,11 @@
   "provincia": "Málaga",
   "lat": 36.7852,
   "lon": -4.8431
+ },
+ "casares|malaga": {
+  "provincia": "Málaga",
+  "lat": 36.4433,
+  "lon": -5.2729
  },
  "casariche|sevilla": {
   "provincia": "Sevilla",
@@ -1560,6 +1575,11 @@
   "lat": 42.1333,
   "lon": -1.1366
  },
+ "ejido el|almeria": {
+  "provincia": "Almería",
+  "lat": 36.7819,
+  "lon": -2.8145
+ },
  "el algar|murcia": {
   "provincia": "Murcia",
   "lat": 37.6549,
@@ -1751,6 +1771,11 @@
   "provincia": "Huelva",
   "lat": 37.4088,
   "lon": -6.3896
+ },
+ "escala l 039|girona": {
+  "provincia": "Girona",
+  "lat": 42.1135,
+  "lon": 3.1387
  },
  "escorca|baleares": {
   "provincia": "Baleares",
@@ -2862,6 +2887,11 @@
   "lat": 39.5579,
   "lon": -0.3259
  },
+ "massamagrell|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.5704,
+  "lon": -0.3302
+ },
  "mataelpino|madrid": {
   "provincia": "Madrid",
   "lat": 40.7358,
@@ -2979,6 +3009,11 @@
   "provincia": "Pontevedra",
   "lat": 42.2194,
   "lon": -8.4714
+ },
+ "mont roig del camp|tarragona": {
+  "provincia": "Tarragona",
+  "lat": 41.0847,
+  "lon": 0.9613
  },
  "montalban de cordoba|cordoba": {
   "provincia": "Córdoba",
@@ -3145,6 +3180,11 @@
   "lat": 39.8915,
   "lon": -5.5407
  },
+ "navalmorales los|toledo": {
+  "provincia": "Toledo",
+  "lat": 39.7228,
+  "lon": -4.6392
+ },
  "navarcles|barcelona": {
   "provincia": "Barcelona",
   "lat": 41.7532,
@@ -3252,6 +3292,11 @@
   "lon": -2.4222
  },
  "onda|castellon": null,
+ "ontinyent|valencia": {
+  "provincia": "Valencia",
+  "lat": 38.8209,
+  "lon": -0.61
+ },
  "ordes|a coruna": null,
  "orduna|bizkaia": {
   "provincia": "Bizkaia",
@@ -4851,6 +4896,11 @@
   "provincia": "Burgos",
   "lat": 43.1005,
   "lon": -3.283
+ },
+ "villaseca de la sagra|toledo": {
+  "provincia": "Toledo",
+  "lat": 39.9658,
+  "lon": -3.8646
  },
  "villaverde del rio|sevilla": {
   "provincia": "Sevilla",
