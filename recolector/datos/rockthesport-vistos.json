@@ -2874,6 +2874,11 @@
   "provincia": "Asturias",
   "fecha": "2027-01-10"
  },
+ "castarun-2027": {
+  "espana": true,
+  "provincia": "Barcelona",
+  "fecha": "2027-04-25"
+ },
  "castello-de-rugat-contra-el-cancer-2026": {
   "espana": true,
   "provincia": "Valencia",
@@ -7397,6 +7402,11 @@
   "espana": true,
   "provincia": "Barcelona",
   "fecha": "2026-10-03"
+ },
+ "mi-evento": {
+  "espana": true,
+  "provincia": "Navarra",
+  "fecha": "2028-01-24"
  },
  "milla-del-bergueda-2026": {
   "espana": true,
