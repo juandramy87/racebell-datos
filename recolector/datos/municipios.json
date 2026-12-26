@@ -4,6 +4,7 @@
   "lat": 43.3455,
   "lon": -8.4139
  },
+ "a pobra do caraminal|a coruna": null,
  "a rua|ourense": {
   "provincia": "Ourense",
   "lat": 42.4165,
@@ -362,6 +363,11 @@
   "provincia": "Málaga",
   "lat": 37.0025,
   "lon": -5.0218
+ },
+ "almazan|soria": {
+  "provincia": "Soria",
+  "lat": 41.4871,
+  "lon": -2.5336
  },
  "almedijar|castellon": null,
  "almenara de tormes|salamanca": null,
@@ -1405,6 +1411,11 @@
   "lon": 3.8352
  },
  "coana|asturias": null,
+ "collado villalba|madrid": {
+  "provincia": "Madrid",
+  "lat": 40.6483,
+  "lon": -3.982
+ },
  "colldejou|tarragona": {
   "provincia": "Tarragona",
   "lat": 41.0992,
@@ -1979,6 +1990,11 @@
   "lat": 40.1185,
   "lon": -3.1603
  },
+ "galapagar|madrid": {
+  "provincia": "Madrid",
+  "lat": 40.5774,
+  "lon": -4.0037
+ },
  "galaroza|huelva": {
   "provincia": "Huelva",
   "lat": 37.9263,
@@ -2251,6 +2267,11 @@
   "provincia": "Bizkaia",
   "lat": 43.1642,
   "lon": -2.7783
+ },
+ "illescas|toledo": {
+  "provincia": "Toledo",
+  "lat": 40.1248,
+  "lon": -3.8493
  },
  "inca|baleares": {
   "provincia": "Baleares",
@@ -2540,6 +2561,11 @@
   "provincia": "Sevilla",
   "lat": 36.9193,
   "lon": -6.0764
+ },
+ "leganes|madrid": {
+  "provincia": "Madrid",
+  "lat": 40.3282,
+  "lon": -3.7653
  },
  "leioa|bizkaia": {
   "provincia": "Bizkaia",
@@ -3404,6 +3430,11 @@
   "provincia": "Barcelona",
   "lat": 41.5729,
   "lon": 2.2338
+ },
+ "parla|madrid": {
+  "provincia": "Madrid",
+  "lat": 40.2374,
+  "lon": -3.7719
  },
  "parque de los bajos|almeria": null,
  "pasaia|gipuzkoa": {
