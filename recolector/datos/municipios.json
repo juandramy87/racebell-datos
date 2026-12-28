@@ -91,6 +91,11 @@
   "lat": 39.7062,
   "lon": 2.7907
  },
+ "albacete|albacete": {
+  "provincia": "Albacete",
+  "lat": 38.9951,
+  "lon": -1.8559
+ },
  "albalat de la ribera|valencia": {
   "provincia": "Valencia",
   "lat": 39.2013,
@@ -1475,6 +1480,11 @@
   "provincia": "Baleares",
   "lat": 39.6576,
   "lon": 2.9497
+ },
+ "cozvijar|granada": {
+  "provincia": "Granada",
+  "lat": 36.9909,
+  "lon": -3.5891
  },
  "co|granada": {
   "provincia": "Granada",
@@ -3123,6 +3133,11 @@
   "lat": 42.5626,
   "lon": -8.5852
  },
+ "morata de tajuna|madrid": {
+  "provincia": "Madrid",
+  "lat": 40.2294,
+  "lon": -3.4367
+ },
  "moratalla|murcia": {
   "provincia": "Murcia",
   "lat": 38.1884,
@@ -4196,6 +4211,11 @@
   "provincia": "Barcelona",
   "lat": 41.5343,
   "lon": 2.1836
+ },
+ "santa pola|alicante": {
+  "provincia": "Alicante",
+  "lat": 38.1924,
+  "lon": -0.5555
  },
  "santa susanna|barcelona": {
   "provincia": "Barcelona",
