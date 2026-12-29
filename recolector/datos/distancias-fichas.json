@@ -79,12 +79,6 @@
 "km": [],
 "visto": "2026-12-28"
 },
-"https://alcanzatumeta.es/x-san-silvestre-ciudad-de-molina-de-segura-2026": {
-"km": [
-5.0
-],
-"visto": "2026-12-28"
-},
 "https://alcanzatumeta.es/xii-carrera-del-nino-2027": {
 "km": [
 5.0,
@@ -296,10 +290,6 @@
 "visto": "2026-12-28"
 },
 "https://fcatletisme.cat/event/campionat-de-catalunya-master-trail-cerdanyola-cmt/": {
-"km": [],
-"visto": "2026-12-28"
-},
-"https://fcatletisme.cat/event/lo-port-vertical-2/": {
 "km": [],
 "visto": "2026-12-28"
 },
@@ -517,10 +507,6 @@
 ],
 "visto": "2026-12-21"
 },
-"https://gotrail.run/es/carrera/cros-de-sant-pau": {
-"km": [],
-"visto": "2026-12-28"
-},
 "https://gotrail.run/es/carrera/cross-de-navidad-puertollano": {
 "km": [],
 "visto": "2026-12-28"
@@ -649,10 +635,6 @@
 "km": [],
 "visto": "2026-12-28"
 },
-"https://gotrail.run/es/carrera/la-cursa-dels-biberons": {
-"km": [],
-"visto": "2026-12-28"
-},
 "https://gotrail.run/es/carrera/la-maasaiada": {
 "km": [
 5.0,
@@ -762,6 +744,10 @@
 "https://gotrail.run/es/carrera/trail-dos-penedos": {
 "km": [],
 "visto": "2026-12-28"
+},
+"https://gotrail.run/es/carrera/trail-montes-comunales-adamuz": {
+"km": [],
+"visto": "2026-12-29"
 },
 "https://gotrail.run/es/carrera/trail-montgri": {
 "km": [
@@ -941,10 +927,6 @@
 "km": [],
 "visto": "2026-12-23"
 },
-"https://inscripciones.cronorunner.com/evento/x-sant-silvestre-ciutat-de-carlet": {
-"km": [],
-"visto": "2026-12-27"
-},
 "https://inscripciones.cronorunner.com/evento/xiii-aledua-trail-memorial-mj": {
 "km": [],
 "visto": "2026-12-23"
@@ -1104,12 +1086,6 @@
 ],
 "visto": "2026-12-27"
 },
-"https://montureventos.com/eventos/carrera-de-navidad-de-olula-del-rio/": {
-"km": [
-5.0
-],
-"visto": "2026-12-28"
-},
 "https://montureventos.com/eventos/iii-cxm-vertical-el-saliente/": {
 "km": [],
 "visto": "2026-12-28"
@@ -1117,6 +1093,18 @@
 "https://montureventos.com/eventos/iv-cxm-en-edad-escolar-y-ii-cxm-el-saliente/": {
 "km": [],
 "visto": "2026-12-28"
+},
+"https://olarivers.com/eventos/cxm-el-burgo-turon-trail/": {
+"km": [
+32.0
+],
+"visto": "2026-12-29"
+},
+"https://olarivers.com/eventos/i-carrera-san-silvestre-de-ecija/": {
+"km": [
+5.0
+],
+"visto": "2026-12-29"
 },
 "https://olarivers.com/eventos/iii-carrera-infantil-trail-villa-de-el-bosque/": {
 "km": [],
@@ -1126,6 +1114,37 @@
 "km": [],
 "visto": "2026-12-24"
 },
+"https://olarivers.com/eventos/vi-carrera-popular-ilipula-minor/": {
+"km": [
+9.0
+],
+"visto": "2026-12-29"
+},
+"https://olarivers.com/eventos/viii-san-silvestre-real-club-mediterraneo-2026/": {
+"km": [
+7.5
+],
+"visto": "2026-12-29"
+},
+"https://olarivers.com/eventos/xiii-cxm-alhaurin-de-la-torre-la-conquista-del-paraiso/": {
+"km": [
+12.63,
+25.0
+],
+"visto": "2026-12-29"
+},
+"https://olarivers.com/eventos/xx-carrera-popular-villa-de-casabermeja/": {
+"km": [
+6.0
+],
+"visto": "2026-12-29"
+},
+"https://olarivers.com/eventos/xxxiv-carrera-popular-ruta-carlos-iii/": {
+"km": [
+26.0
+],
+"visto": "2026-12-29"
+},
 "https://soriatletismo.com/competiciones/ver/570/x-san-vilviestre-royana": {
 "km": [],
 "visto": "2026-12-27"
@@ -1133,12 +1152,6 @@
 "https://time2run.es/fuentelapena-2027/": {
 "km": [],
 "visto": "2026-12-27"
-},
-"https://time2run.es/iv-x-treme-sierra-sur-2027/": {
-"km": [
-23.0
-],
-"visto": "2026-12-22"
 },
 "https://time2run.es/riders-omega-benamocarra/": {
 "km": [],
@@ -1186,6 +1199,245 @@
 4.8
 ],
 "visto": "2026-12-23"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1271": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1305": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1307": {
+"km": [
+12.5,
+24.0
+],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1309": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1310": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1316": {
+"km": [
+15.0,
+30.0
+],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1317": {
+"km": [
+26.0
+],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1319": {
+"km": [
+12.0,
+21.0
+],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1320": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1327": {
+"km": [
+10.0,
+25.0,
+50.0
+],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1332": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1333": {
+"km": [
+7.0,
+13.0
+],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1337": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1338": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1339": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1340": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1345": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1348": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1352": {
+"km": [
+18.0,
+24.0
+],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1354": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1356": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1357": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1358": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1359": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1360": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1361": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1362": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1364": {
+"km": [
+6.0
+],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1367": {
+"km": [
+5.0
+],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1368": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1369": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1371": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1372": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1373": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1378": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1379": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1380": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1381": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1382": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1383": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1384": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1385": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1388": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1389": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1390": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1393": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1395": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1396": {
+"km": [
+12.0,
+20.0
+],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1398": {
+"km": [
+11.0,
+16.0
+],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1402": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1403": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.9hsports.cat/ca/informacio_cursa/1406": {
+"km": [],
+"visto": "2026-12-29"
 },
 "https://www.alcanzatumeta.es/inscrip-previa.php?id=1291494": {
 "km": [],
@@ -1403,6 +1655,12 @@
 ],
 "visto": "2026-12-20"
 },
+"https://www.buscametas.com/ticket/errota-morea-27-2027/": {
+"km": [
+5.0
+],
+"visto": "2026-12-29"
+},
 "https://www.buscametas.com/ticket/kv-valdezcaray-2027/": {
 "km": [
 5.0
@@ -1415,6 +1673,13 @@
 26.0
 ],
 "visto": "2026-12-23"
+},
+"https://www.buscametas.com/ticket/lurretza-guenes-skyrace-2027/": {
+"km": [
+13.0,
+20.0
+],
+"visto": "2026-12-29"
 },
 "https://www.buscametas.com/ticket/picos-de-la-demanda-2027/": {
 "km": [
@@ -1651,13 +1916,29 @@
 "km": [],
 "visto": "2026-12-27"
 },
+"https://www.dorsalchip.es/carrera/2026/12/30/VIII_SAN_SILVESTRE_REAL_CLUB_MEDITERRANEO_2026.aspx": {
+"km": [],
+"visto": "2026-12-29"
+},
 "https://www.dorsalchip.es/carrera/2026/12/31/I_Carrera_San_Silvestre_Solidaria_Villanueva_de_Algaidas.aspx": {
 "km": [],
 "visto": "2026-12-27"
 },
+"https://www.dorsalchip.es/carrera/2027/1/10/XIII_CxM_Alhaurin_de_la_Torre_La_Conquista_del_Paraiso.aspx": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.dorsalchip.es/carrera/2027/1/17/XXXIV_CARRERA_POPULAR_RUTA_CARLOS_III.aspx": {
+"km": [],
+"visto": "2026-12-29"
+},
 "https://www.dorsalchip.es/carrera/2027/1/23/CARRERA_NOCTURNA_SAN_ANTON.aspx": {
 "km": [],
 "visto": "2026-12-27"
+},
+"https://www.dorsalchip.es/carrera/2027/1/3/I_Carrera_San_Silvestre_de_Ecija.aspx": {
+"km": [],
+"visto": "2026-12-29"
 },
 "https://www.dorsalchip.es/carrera/2027/1/3/I_Carrera_de_Reyes.aspx": {
 "km": [],
@@ -1681,7 +1962,7 @@
 },
 "https://www.dorsalchip.es/carrera/2027/12/1/Inscripcion_Renovacion_CD_Fuente_del_Acebuche_2027.aspx": {
 "km": [],
-"visto": "2026-12-22"
+"visto": "2026-12-29"
 },
 "https://www.dorsalchip.es/carrera/2027/12/1/Renovacion_Socios_Club_Atletismo_Torremolinos.aspx": {
 "km": [],
@@ -1698,6 +1979,14 @@
 "https://www.dorsalchip.es/carrera/2027/2/14/Carrera_091_Huelva.aspx": {
 "km": [],
 "visto": "2026-12-27"
+},
+"https://www.dorsalchip.es/carrera/2027/2/21/El_Burgo_Turon_Trail_2027.aspx": {
+"km": [],
+"visto": "2026-12-29"
+},
+"https://www.dorsalchip.es/carrera/2027/2/21/VI_Carrera_Popular_Ilipula_Minor.aspx": {
+"km": [],
+"visto": "2026-12-29"
 },
 "https://www.dorsalchip.es/carrera/2027/2/6/CxM_Acebuche_Kids.aspx": {
 "km": [],
@@ -1833,13 +2122,6 @@
 ],
 "visto": "2026-12-20"
 },
-"https://www.elitechip.net/es/competiciones/porti-trail-2027": {
-"km": [
-14.0,
-28.0
-],
-"visto": "2026-12-23"
-},
 "https://www.elitechip.net/es/competiciones/sa-llego-minyona-2027": {
 "km": [],
 "visto": "2026-12-27"
@@ -1854,6 +2136,14 @@
 "https://www.elitechip.net/es/competiciones/sant-silvestre-llorencina-2026": {
 "km": [],
 "visto": "2026-12-27"
+},
+"https://www.elitechip.net/es/competiciones/trail-cross-homenaje-m-a-montojo-2027": {
+"km": [
+4.5,
+7.5,
+10.5
+],
+"visto": "2026-12-29"
 },
 "https://www.elitechip.net/es/competiciones/veoliasantsilvestre26": {
 "km": [
@@ -2073,10 +2363,6 @@
 "km": [],
 "visto": "2026-12-27"
 },
-"https://www.fetacyl.org/pucela-sansil-2/": {
-"km": [],
-"visto": "2026-12-27"
-},
 "https://www.fetacyl.org/riano-trail-run-2027/": {
 "km": [],
 "visto": "2026-12-27"
@@ -2163,7 +2449,7 @@
 },
 "https://www.fetacyl.org/xxviii-carrera-popular-don-bosco-2/": {
 "km": [],
-"visto": "2026-12-22"
+"visto": "2026-12-29"
 },
 "https://www.fetacyl.org/xxviii-carrera-popular-torre-de-moron/": {
 "km": [],
@@ -2194,10 +2480,6 @@
 "visto": "2026-12-27"
 },
 "https://www.global-tempo.com/carreras.php?id=3322": {
-"km": [],
-"visto": "2026-12-27"
-},
-"https://www.global-tempo.com/carreras.php?id=3326": {
 "km": [],
 "visto": "2026-12-27"
 },
@@ -2243,7 +2525,7 @@
 },
 "https://www.holaislascanarias.com/eventos/la-palma/brena-baja-survive-trail/": {
 "km": [],
-"visto": "2026-12-22"
+"visto": "2026-12-29"
 },
 "https://www.holaislascanarias.com/eventos/la-palma/reventon-kids/": {
 "km": [],
@@ -2317,17 +2599,15 @@
 ],
 "visto": "2026-12-20"
 },
+"https://www.lineadesalida.net/carreras/san-silvestre-infantil-torrelamata-2026": {
+"km": [],
+"visto": "2026-12-29"
+},
 "https://www.lineadesalida.net/carreras/v-backyard-ultra-cartagena": {
 "km": [
 6.706
 ],
 "visto": "2026-12-20"
-},
-"https://www.lineadesalida.net/carreras/vii-king-of-the-mountain-2027": {
-"km": [
-14.0
-],
-"visto": "2026-12-28"
 },
 "https://www.lineadesalida.net/carreras/vrutrail-cxm-2027": {
 "km": [

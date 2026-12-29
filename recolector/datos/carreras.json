@@ -1,214 +1,10 @@
 {
  "version": 1,
- "generado": "2026-12-28T15:24",
+ "generado": "2026-12-29T14:36",
  "zona": "Europe/Madrid",
- "desde": "2026-12-28",
- "hasta": "2028-02-01",
+ "desde": "2026-12-29",
+ "hasta": "2028-02-02",
  "carreras": [
-  {
-   "id": "2026-12-28-alhendin-pasacalles-andarines-alhendin-no-competitiva",
-   "nombre": "Pasacalles Andarines Alhendin (no Competitiva)",
-   "fecha": "2026-12-28",
-   "hora": "17:00",
-   "poblacion": "Alhendin",
-   "provincia": "Granada",
-   "comunidad": "andalucia",
-   "coords": [
-    37.0608,
-    -3.709
-   ],
-   "modalidad": null,
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.global-tempo.com/carreras.php?id=3326",
-   "cartel": "https://www.global-tempo.com/portadas_carreras/3326aplzado alhendin.jpeg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en la normativa (PDF) de la ficha"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "globaltempo",
-     "url": "https://www.global-tempo.com/carreras.php?id=3326"
-    }
-   ],
-   "resultados": {
-    "url": "https://www.global-tempo.com/servicios.php#resultados",
-    "tipo": "listado"
-   }
-  },
-  {
-   "id": "2026-12-28-parres-xii-carrera-de-los-inocentes-2026",
-   "nombre": "XII Carrera de los Inocentes 2026",
-   "fecha": "2026-12-28",
-   "hora": "17:00",
-   "poblacion": "Parres",
-   "provincia": "Asturias",
-   "comunidad": "asturias",
-   "coords": [
-    43.3885119364132,
-    -5.186097390074167
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [],
-   "inscripcion_desde": "2026-11-12T00:00",
-   "inscripcion_hasta": "2026-12-27T22:00",
-   "estado_fuente": null,
-   "url_inscripcion": "https://web.rockthesport.com/es/event/xii-carrera-de-los-inocentes-2026",
-   "cartel": "https://rtsfiles.blob.core.windows.net/manager/1203/library/root/8a318e4a-d38a-4331-a931-1984d6806085.jpeg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "cerrada",
-   "calidad": "fuente",
-   "fuentes": [
-    {
-     "id": "rockthesport",
-     "url": "https://web.rockthesport.com/es/event/xii-carrera-de-los-inocentes-2026"
-    }
-   ],
-   "resultados": {
-    "url": "https://web.rockthesport.com/es/event/xii-carrera-de-los-inocentes-2026",
-    "tipo": "carrera"
-   }
-  },
-  {
-   "id": "2026-12-28-alhendin-vii-carrera-san-silvestre-alhendin-2026",
-   "nombre": "VII Carrera San Silvestre Alhendin 2026",
-   "fecha": "2026-12-28",
-   "hora": "18:00",
-   "poblacion": "Alhendin",
-   "provincia": "Granada",
-   "comunidad": "andalucia",
-   "coords": [
-    37.0608,
-    -3.709
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    3.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.global-tempo.com/carreras.php?id=3325",
-   "cartel": "https://www.global-tempo.com/portadas_carreras/3325aplzado alhendin.jpeg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en la normativa (PDF) de la ficha"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "globaltempo",
-     "url": "https://www.global-tempo.com/carreras.php?id=3325"
-    }
-   ],
-   "resultados": {
-    "url": "https://www.global-tempo.com/servicios.php#resultados",
-    "tipo": "listado"
-   }
-  },
-  {
-   "id": "2026-12-28-valladolid-pucela-sansil",
-   "nombre": "Pucela Sansil",
-   "fecha": "2026-12-28",
-   "hora": null,
-   "poblacion": "Valladolid",
-   "provincia": "Valladolid",
-   "comunidad": "castilla-y-leon",
-   "coords": null,
-   "modalidad": null,
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción en el reglamento (la FETACYL no lo da)"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "fetacyl",
-     "url": "https://www.fetacyl.org/pucela-sansil-2/"
-    }
-   ],
-   "resultados": {
-    "url": "https://www.fetacyl.org/listado-resultados/",
-    "tipo": "listado"
-   }
-  },
-  {
-   "id": "2026-12-28-carlet-x-sant-silvestre-ciutat-de-carlet",
-   "nombre": "X Sant Silvestre Ciutat de Carlet",
-   "fecha": "2026-12-28",
-   "hora": null,
-   "poblacion": "Carlet",
-   "provincia": "Valencia",
-   "comunidad": "valenciana",
-   "coords": [
-    39.2252,
-    -0.5202
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://inscripciones.cronorunner.com/evento/x-sant-silvestre-ciutat-de-carlet",
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Hora y cierre de inscripción en la ficha de Cronorunner"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "cronorunner",
-     "url": "https://inscripciones.cronorunner.com/evento/x-sant-silvestre-ciutat-de-carlet"
-    }
-   ],
-   "resultados": {
-    "url": "https://inscripciones.cronorunner.com/eventos-pasados",
-    "tipo": "listado"
-   }
-  },
   {
    "id": "2026-12-29-chipiona-xxxiii-san-silvestre-chipionera",
    "nombre": "XXXIII San Silvestre Chipionera",
@@ -330,7 +126,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -483,7 +279,7 @@
     10.0
    ],
    "inscripcion_desde": "2026-12-01T12:00",
-   "inscripcion_hasta": "2026-12-28T17:00",
+   "inscripcion_hasta": "2026-12-29T17:00",
    "estado_fuente": null,
    "url_inscripcion": "https://www.avaibooksports.com/inscripcion/san-silvestre-macedonica-2026/",
    "cartel": null,
@@ -580,7 +376,7 @@
     6.5
    ],
    "inscripcion_desde": "2026-11-30T00:00",
-   "inscripcion_hasta": "2026-12-29T14:00",
+   "inscripcion_hasta": "2026-12-29T23:59",
    "estado_fuente": "abierta",
    "url_inscripcion": "https://www.orycronsport.com/competiciones/52201",
    "cartel": null,
@@ -616,7 +412,9 @@
    "url_inscripcion": "https://deportime.es/events/xii-san-silvestre-mengibarena-memorial-ruben/",
    "cartel": null,
    "precios": [],
-   "previos": [],
+   "previos": [
+    "Inscripciones agotadas"
+   ],
    "avisos_calidad": [
     {
      "tipo": "pendiente_cartel",
@@ -735,7 +533,7 @@
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
-   "estado_fuente": "abierta",
+   "estado_fuente": "cerrada",
    "url_inscripcion": "https://alcanzatumeta.es/vi-capt-san-silvestre-torrevejense-2026",
    "cartel": "https://alcanzatumeta.es/uploads/Cartel/7a418db550f58e991821c4526e113204887825896a6e69b3.jpg",
    "precios": [],
@@ -743,7 +541,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -773,7 +571,7 @@
     5.0
    ],
    "inscripcion_desde": "2026-12-05T10:00",
-   "inscripcion_hasta": "2026-12-27T23:58",
+   "inscripcion_hasta": "2026-12-29T12:00",
    "estado_fuente": null,
    "url_inscripcion": "https://web.rockthesport.com/es/event/xvii-sant-silvestre-algemesi-2026",
    "cartel": "https://rtsfiles.blob.core.windows.net/manager/2048/custom/root/e25a53d6-aa88-4f93-94c3-6fc1d23a491b_custom1.jpg",
@@ -874,7 +672,7 @@
    "precios": [
     {
      "nombre": "5K - Niños Hasta 13 Años Incluidos",
-     "euros": 5.0
+     "euros": 8.0
     },
     {
      "nombre": "5K - MAYORES DE 13 AÑOS (14 años en adelante)",
@@ -1050,6 +848,45 @@
    }
   },
   {
+   "id": "2026-12-30-torrelamata-torrevieja-san-silvestre-infantil-torrelamata-2026",
+   "nombre": "San Silvestre Infantil Torrelamata 2026",
+   "fecha": "2026-12-30",
+   "hora": null,
+   "poblacion": "Torrelamata (Torrevieja)",
+   "provincia": "Murcia",
+   "comunidad": "murcia",
+   "coords": null,
+   "modalidad": "asfalto",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.lineadesalida.net/carreras/san-silvestre-infantil-torrelamata-2026",
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Hora y plazo de inscripción en la ficha de Línea de Salida"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "lineadesalida",
+     "url": "https://www.lineadesalida.net/carreras/san-silvestre-infantil-torrelamata-2026"
+    }
+   ],
+   "resultados": {
+    "url": "https://www.lineadesalida.net/resultados/san-silvestre-infantil-torrelamata-2026",
+    "tipo": "carrera"
+   }
+  },
+  {
    "id": "2026-12-30-denia-sant-silvestre-denia",
    "nombre": "Sant Silvestre Dénia",
    "fecha": "2026-12-30",
@@ -1086,6 +923,45 @@
     {
      "id": "somesport",
      "url": "https://www.somesport.com/sant-silvestre-denia/adults-26.php"
+    }
+   ],
+   "resultados": null
+  },
+  {
+   "id": "2026-12-30-torello-sant-silvestre-terra-endins",
+   "nombre": "Sant Silvestre Terra Endins",
+   "fecha": "2026-12-30",
+   "hora": null,
+   "poblacion": "Torelló",
+   "provincia": "Barcelona",
+   "comunidad": "cataluna",
+   "coords": [
+    42.0478,
+    2.2643
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1373",
+   "cartel": "https://www.9hsports.cat/uploads/images/9hSports-6b151d3e9cc01.jpeg?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1373"
     }
    ],
    "resultados": null
@@ -1155,17 +1031,22 @@
     8.0
    ],
    "inscripcion_desde": null,
-   "inscripcion_hasta": "2026-12-29T14:00",
+   "inscripcion_hasta": null,
    "estado_fuente": null,
    "url_inscripcion": "https://gesconchip.es/prueba/informacion/xiv-san-silvestre-chiclanera",
    "cartel": "https://gesconchip.es/app/files/campusvirtual/pruebas/00000000000000000528/cartel/cartel ss.png",
    "precios": [],
    "previos": [],
-   "avisos_calidad": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de Gesconchip"
+    }
+   ],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
-   "calidad": "fuente",
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
    "fuentes": [
     {
      "id": "gesconchip",
@@ -1418,7 +1299,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -1506,7 +1387,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -1608,86 +1489,6 @@
    "resultados": {
     "url": "https://www.lineadesalida.net/resultados/san-silvestre-cartagena-2026",
     "tipo": "carrera"
-   }
-  },
-  {
-   "id": "2026-12-31-puigcerda-sant-silvestre-puigcerda-2026",
-   "nombre": "Sant Silvestre Puigcerdà 2026",
-   "fecha": "2026-12-31",
-   "hora": "10:00",
-   "poblacion": "Puigcerdà",
-   "provincia": "Girona",
-   "comunidad": "cataluna",
-   "coords": [
-    42.4318,
-    1.9279
-   ],
-   "modalidad": null,
-   "distancias_km": [
-    5.0
-   ],
-   "inscripcion_desde": "2026-12-01T00:00",
-   "inscripcion_hasta": "2026-12-30T00:00",
-   "estado_fuente": null,
-   "url_inscripcion": "https://cronosports.com/evento/sant-silvestre-puigcerda-2026",
-   "cartel": "https://cronosports.com/evento/sant-silvestre-puigcerda-2026/poster",
-   "precios": [
-    {
-     "nombre": "Desde",
-     "euros": 10.0
-    }
-   ],
-   "previos": [],
-   "avisos_calidad": [],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "abierta",
-   "calidad": "fuente",
-   "fuentes": [
-    {
-     "id": "cronosports",
-     "url": "https://cronosports.com/evento/sant-silvestre-puigcerda-2026"
-    }
-   ],
-   "resultados": null
-  },
-  {
-   "id": "2026-12-31-molina-de-segura-x-san-silvestre-ciudad-de-molina-de-segura-2026",
-   "nombre": "X San Silvestre Ciudad de Molina de Segura 2026",
-   "fecha": "2026-12-31",
-   "hora": "10:00",
-   "poblacion": "Molina De Segura",
-   "provincia": "Murcia",
-   "comunidad": "murcia",
-   "coords": [
-    38.0572,
-    -1.2095
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    5.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": "abierta",
-   "url_inscripcion": "https://alcanzatumeta.es/x-san-silvestre-ciudad-de-molina-de-segura-2026",
-   "cartel": "https://alcanzatumeta.es/uploads/Cartel/8d6cf38b2b6ec8f2c8bd0b6e2f227ede51678fee8b6ffd8e.jpg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "abierta",
-   "calidad": "fuente",
-   "fuentes": [
-    {
-     "id": "alcanzatumeta",
-     "url": "https://alcanzatumeta.es/x-san-silvestre-ciudad-de-molina-de-segura-2026"
-    }
-   ],
-   "resultados": {
-    "url": "https://alcanzatumeta.es/resultados",
-    "tipo": "listado"
    }
   },
   {
@@ -1815,7 +1616,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -2240,7 +2041,7 @@
     3.5
    ],
    "inscripcion_desde": "2026-12-11T08:00",
-   "inscripcion_hasta": "2026-12-29T11:00",
+   "inscripcion_hasta": "2026-12-29T23:59",
    "estado_fuente": null,
    "url_inscripcion": "https://web.rockthesport.com/es/event/xii-san-silvestre-de-gallur-2026",
    "cartel": "https://rtsfiles.blob.core.windows.net/manager/10347/library/root/95cbfda0-8490-47ce-97bc-e36952fe8211.jpg",
@@ -2437,7 +2238,7 @@
    ],
    "inscripcion_desde": "2026-11-30T00:00",
    "inscripcion_hasta": "2026-12-28T23:59",
-   "estado_fuente": "abierta",
+   "estado_fuente": null,
    "url_inscripcion": "https://www.orycronsport.com/competiciones/52198",
    "cartel": null,
    "precios": [],
@@ -2445,7 +2246,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -2479,7 +2280,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -2827,7 +2628,7 @@
    "modalidad": "asfalto",
    "distancias_km": [],
    "inscripcion_desde": "2026-11-15T00:00",
-   "inscripcion_hasta": "2026-12-28T15:00",
+   "inscripcion_hasta": "2026-12-29T15:00",
    "estado_fuente": null,
    "url_inscripcion": "https://www.avaibooksports.com/inscripcion/v-san-silvestre-villareja/",
    "cartel": null,
@@ -2836,7 +2637,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "cerrada",
+   "estado": "abierta",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -2866,7 +2667,7 @@
     5.0
    ],
    "inscripcion_desde": "2026-12-11T18:00",
-   "inscripcion_hasta": "2026-12-30T09:00",
+   "inscripcion_hasta": "2026-12-30T11:00",
    "estado_fuente": null,
    "url_inscripcion": "https://web.rockthesport.com/es/event/x-san-silvestre-leturena",
    "cartel": "https://rtsfiles.blob.core.windows.net/manager/14242/custom/root/5e3c97ea-1a8c-4318-8121-fce27d18030f_custom1.jpeg",
@@ -2903,7 +2704,7 @@
    "modalidad": "asfalto",
    "distancias_km": [],
    "inscripcion_desde": "2026-12-11T12:00",
-   "inscripcion_hasta": "2026-12-28T23:59",
+   "inscripcion_hasta": "2026-12-29T23:59",
    "estado_fuente": null,
    "url_inscripcion": "https://www.avaibooksports.com/inscripcion/san-silvestre-iscariense-2026/",
    "cartel": null,
@@ -3060,7 +2861,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -3300,7 +3101,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -3389,7 +3190,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -3501,7 +3302,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -3538,7 +3339,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -3585,10 +3386,6 @@
     {
      "id": "rockthesport",
      "url": "https://web.rockthesport.com/es/event/xli-urte-zaharrezko-krosa-villabona-zizurkil"
-    },
-    {
-     "id": "gotrail",
-     "url": "https://gotrail.run/es/carrera/urte-zaharrezko-krosa-villabona-zizurkil"
     }
    ],
    "resultados": {
@@ -3883,7 +3680,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -3994,7 +3791,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -4036,7 +3833,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -4652,7 +4449,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -5075,7 +4872,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -5593,11 +5390,11 @@
    "precios": [
     {
      "nombre": "Menores",
-     "euros": 6.0
+     "euros": 0.0
     },
     {
      "nombre": "Mayores",
-     "euros": 9.0
+     "euros": 0.0
     }
    ],
    "previos": [],
@@ -5910,27 +5707,35 @@
    "provincia": "Barcelona",
    "comunidad": "cataluna",
    "coords": [
-    41.8749392,
-    2.28642
+    41.8763,
+    2.286
    ],
-   "modalidad": null,
+   "modalidad": "asfalto",
    "distancias_km": [
-    6.0,
     9.0
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
    "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1363",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
    "precios": [],
    "previos": [],
-   "avisos_calidad": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
    "fecha_estimada": false,
    "prueba": null,
    "estado": "desconocido",
-   "calidad": "fuente",
+   "calidad": "pendiente_cartel",
    "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1363"
+    },
     {
      "id": "gotrail",
      "url": "https://gotrail.run/es/carrera/cursa-sant-silvestre-taradell"
@@ -6264,57 +6069,6 @@
     }
    ],
    "resultados": null
-  },
-  {
-   "id": "2026-12-31-telde-liga-ocr-canaria-2026",
-   "nombre": "Liga OCR Canaria 2026",
-   "fecha": "2026-12-31",
-   "hora": null,
-   "poblacion": "Telde",
-   "provincia": "Las Palmas",
-   "comunidad": "canarias",
-   "coords": [
-    27.9985,
-    -15.4167
-   ],
-   "modalidad": "obstáculos",
-   "distancias_km": [],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://sportmaniacs.com/es/races/liga-ocr-canaria-2026",
-   "cartel": "https://s3.eu-west-1.amazonaws.com/sm-fotos.sportmaniacs.com/back/resize/1920x410x0_header_694fbb65-ce68-4402-9c89-4d2eac1f0071.png",
-   "precios": [
-    {
-     "nombre": "Cuota de inscripción Liga OCR Canaria",
-     "euros": 20.0
-    }
-   ],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "dudoso",
-     "texto": "La fuente da inicio (31/12 00:00) y fin (03/11 00:00) en días distintos: confirmar el día de la carrera"
-    },
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Cierre de inscripción no indicado en la ficha"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "dudoso",
-   "fuentes": [
-    {
-     "id": "sportmaniacs",
-     "url": "https://sportmaniacs.com/es/races/liga-ocr-canaria-2026"
-    }
-   ],
-   "resultados": {
-    "url": "https://sportmaniacs.com/es/races/liga-ocr-canaria-2026#results",
-    "tipo": "carrera"
-   }
   },
   {
    "id": "2026-12-31-lillo-lillo-christmas-race",
@@ -7738,6 +7492,45 @@
    "resultados": null
   },
   {
+   "id": "2026-12-31-ribes-de-freser-sant-silvestre-ribetana",
+   "nombre": "Sant Silvestre Ribetana",
+   "fecha": "2026-12-31",
+   "hora": null,
+   "poblacion": "Ribes de Freser",
+   "provincia": "Girona",
+   "comunidad": "cataluna",
+   "coords": [
+    42.3057,
+    2.1678
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1368",
+   "cartel": "https://www.9hsports.cat/uploads/images/9hSports-6b041f07194fa.jfif?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1368"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2026-12-31-alcudia-sant-silvestre-d-alcudia-2026",
    "nombre": "Sant Silvestre d'Alcúdia 2026",
    "fecha": "2026-12-31",
@@ -7781,6 +7574,88 @@
     "url": "https://www.elitechip.net/es/competiciones/sant-silvestre-d-alcudia-2026/clasificacion",
     "tipo": "carrera"
    }
+  },
+  {
+   "id": "2026-12-31-bellver-de-cerdanya-sant-silvestre-de-bellver",
+   "nombre": "Sant Silvestre de Bellver",
+   "fecha": "2026-12-31",
+   "hora": null,
+   "poblacion": "Bellver de Cerdanya",
+   "provincia": "Lleida",
+   "comunidad": "cataluna",
+   "coords": [
+    42.3702,
+    1.7745
+   ],
+   "modalidad": null,
+   "distancias_km": [
+    6.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1364",
+   "cartel": "https://www.9hsports.cat/uploads/images/9hSports-6b04930a92c1e.jpeg?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1364"
+    }
+   ],
+   "resultados": null
+  },
+  {
+   "id": "2026-12-31-manlleu-sant-silvestre-de-manlleu",
+   "nombre": "Sant Silvestre de Manlleu",
+   "fecha": "2026-12-31",
+   "hora": null,
+   "poblacion": "Manlleu",
+   "provincia": "Barcelona",
+   "comunidad": "cataluna",
+   "coords": [
+    42.0,
+    2.2841
+   ],
+   "modalidad": null,
+   "distancias_km": [
+    5.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1367",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1367"
+    }
+   ],
+   "resultados": null
   },
   {
    "id": "2026-12-31-tinajo-trail-munique-cross",
@@ -7922,8 +7797,8 @@
     9.0
    ],
    "inscripcion_desde": null,
-   "inscripcion_hasta": "2026-12-28T23:59",
-   "estado_fuente": "abierta",
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
    "url_inscripcion": "https://www.cruzandolameta.es/pruebas/vi-san-silvestrail-villa-de-fines/",
    "cartel": "https://www.cruzandolameta.es/media-clm/carteles/vi-san-silvestrail-villa-de-fines-87a1c3ece7.webp",
    "precios": [],
@@ -7931,7 +7806,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "desconocido",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -8145,17 +8020,26 @@
     5.0
    ],
    "inscripcion_desde": null,
-   "inscripcion_hasta": "2026-12-28T23:59",
-   "estado_fuente": "abierta",
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
    "url_inscripcion": "https://www.cronofinisher.com/evento/xii-san-silvestre-montijana-5-km/",
    "cartel": "https://www.cronofinisher.com/images/biblioteca_eventos/766/cartel-xii-san-silvestre-montijana.jpg",
    "precios": [],
    "previos": [],
-   "avisos_calidad": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en el calendario"
+    },
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Hora y cierre de inscripción en el reglamento de la FAEX"
+    }
+   ],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
-   "calidad": "fuente",
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
    "fuentes": [
     {
      "id": "cronofinisher",
@@ -8389,17 +8273,22 @@
     8.0
    ],
    "inscripcion_desde": null,
-   "inscripcion_hasta": "2026-12-28T23:59",
-   "estado_fuente": "abierta",
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
    "url_inscripcion": "https://www.cronofinisher.com/evento/xl-cross-san-silvestre-burguillano/",
    "cartel": "https://www.cronofinisher.com/images/biblioteca_eventos/744/cartel-jpeg.jpg",
    "precios": [],
    "previos": [],
-   "avisos_calidad": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en el calendario"
+    }
+   ],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
-   "calidad": "fuente",
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
    "fuentes": [
     {
      "id": "cronofinisher",
@@ -8426,17 +8315,22 @@
    "modalidad": "cross",
    "distancias_km": [],
    "inscripcion_desde": null,
-   "inscripcion_hasta": "2026-12-28T23:59",
-   "estado_fuente": "abierta",
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
    "url_inscripcion": "https://www.cronofinisher.com/evento/xl-cross-san-silvestre-burguillano-2026-menores/",
    "cartel": "https://www.cronofinisher.com/images/biblioteca_eventos/773/cartel-jpeg.jpg",
    "precios": [],
    "previos": [],
-   "avisos_calidad": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en el calendario"
+    }
+   ],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
-   "calidad": "fuente",
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
    "fuentes": [
     {
      "id": "cronofinisher",
@@ -9301,47 +9195,6 @@
    "resultados": null
   },
   {
-   "id": "2027-01-02-alquerias-i-carrera-la-de-invierno-alquerias",
-   "nombre": "I Carrera LA DE INVIERNO Alquerías",
-   "fecha": "2027-01-02",
-   "hora": null,
-   "poblacion": "Alquerias",
-   "provincia": "Murcia",
-   "comunidad": "murcia",
-   "coords": [
-    38.0146,
-    -1.0366
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    5.4
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.babelsport.com/evento/invierno-alquerias-2027/",
-   "cartel": "https://www.dorsal21.com/carteles/WhatsApp%20Image%202026-11-12%20at%2017.55.48.jpeg",
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Hora y plazo de inscripción en la ficha de BabelSport/Dorsal21"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "dorsal21",
-     "url": "https://www.babelsport.com/evento/invierno-alquerias-2027/"
-    }
-   ],
-   "resultados": null
-  },
-  {
    "id": "2027-01-02-trasmulas-i-carrera-de-reyes-trasmulas",
    "nombre": "I Carrera de Reyes Trasmulas",
    "fecha": "2027-01-02",
@@ -9481,7 +9334,7 @@
    ],
    "modalidad": "cross",
    "distancias_km": [
-    3.0
+    6.0
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
@@ -9927,7 +9780,7 @@
     10.0
    ],
    "inscripcion_desde": "2026-11-03T00:00",
-   "inscripcion_hasta": "2026-12-28T23:59",
+   "inscripcion_hasta": "2026-12-29T09:45",
    "estado_fuente": null,
    "url_inscripcion": "https://web.rockthesport.com/es/event/x-san-silvestre-ciudad-de-guadalajara",
    "cartel": "https://rtsfiles.blob.core.windows.net/manager/2893/library/root/d4261595-f2a8-4efb-9150-5822e209716e.jpeg",
@@ -9936,7 +9789,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "abierta",
+   "estado": "cerrada",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -10634,6 +10487,47 @@
    "resultados": null
   },
   {
+   "id": "2027-01-03-masquefa-cursa-de-nadal-5k-vila-de-masquefa",
+   "nombre": "Cursa de Nadal 5K Vila de Masquefa",
+   "fecha": "2027-01-03",
+   "hora": null,
+   "poblacion": "Masquefa",
+   "provincia": "Barcelona",
+   "comunidad": "cataluna",
+   "coords": [
+    41.5026,
+    1.8111
+   ],
+   "modalidad": "asfalto",
+   "distancias_km": [
+    5.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1346",
+   "cartel": "https://www.9hsports.cat/uploads/images/9hSports-6af5c002e85a1.jpg?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1346"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-01-03-tormos-cursa-del-rosco-de-reis-tormos",
    "nombre": "Cursa del Roscó de Reis - Tormos",
    "fecha": "2027-01-03",
@@ -10815,6 +10709,45 @@
     "url": "https://www.cronofinisher.com/evento/ix-san-silvestre-talaverana/#info_clasificaciones",
     "tipo": "carrera"
    }
+  },
+  {
+   "id": "2027-01-03-ogassa-surroca-amunt-1-0",
+   "nombre": "Surroca Amunt 1.0",
+   "fecha": "2027-01-03",
+   "hora": null,
+   "poblacion": "Ogassa",
+   "provincia": "Girona",
+   "comunidad": "cataluna",
+   "coords": [
+    42.2656,
+    2.2778
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1362",
+   "cartel": "https://www.9hsports.cat/uploads/images/9hSports-6b047a216670e-foto.jpg?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1362"
+    }
+   ],
+   "resultados": null
   },
   {
    "id": "2027-01-04-huesca-jugando-contra-el-cancer-2027",
@@ -11093,6 +11026,10 @@
     {
      "id": "rockthesport",
      "url": "https://web.rockthesport.com/es/event/xiv-trail-zoquetes"
+    },
+    {
+     "id": "gotrail",
+     "url": "https://gotrail.run/es/carrera/trail-zoquetes"
     }
    ],
    "resultados": {
@@ -12038,7 +11975,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "no_abierta",
+   "estado": "abierta",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -13382,8 +13319,8 @@
    "provincia": "Barcelona",
    "comunidad": "cataluna",
    "coords": [
-    41.5048954,
-    2.3458198
+    41.5056,
+    2.3459
    ],
    "modalidad": null,
    "distancias_km": [
@@ -13391,17 +13328,26 @@
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1295",
+   "cartel": "https://www.9hsports.cat/uploads/images/9hSports-6ac3458863f5b-foto.jpg?v1.75",
    "precios": [],
    "previos": [],
-   "avisos_calidad": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "desconocido",
-   "calidad": "fuente",
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
    "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1295"
+    },
     {
      "id": "gotrail",
      "url": "https://gotrail.run/es/carrera/sant-mateu-xtrail"
@@ -15732,8 +15678,8 @@
    "provincia": "Girona",
    "comunidad": "cataluna",
    "coords": [
-    41.7850237,
-    3.031659
+    41.7839,
+    3.0283
    ],
    "modalidad": null,
    "distancias_km": [
@@ -15741,17 +15687,28 @@
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1329",
+   "cartel": "https://www.9hsports.cat/uploads/images/9hSports-6af04f07e04ec-foto.jpg?v1.75",
    "precios": [],
-   "previos": [],
-   "avisos_calidad": [],
+   "previos": [
+    "Puntúa en: Campionat Ardenya"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "desconocido",
-   "calidad": "fuente",
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
    "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1329"
+    },
     {
      "id": "gotrail",
      "url": "https://gotrail.run/es/carrera/ganxotrail"
@@ -17176,6 +17133,47 @@
    "resultados": null
   },
   {
+   "id": "2027-01-23-alquerias-i-carrera-la-de-invierno-alquerias",
+   "nombre": "I Carrera LA DE INVIERNO Alquerías",
+   "fecha": "2027-01-23",
+   "hora": null,
+   "poblacion": "Alquerias",
+   "provincia": "Murcia",
+   "comunidad": "murcia",
+   "coords": [
+    38.0146,
+    -1.0366
+   ],
+   "modalidad": "asfalto",
+   "distancias_km": [
+    5.4
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.babelsport.com/evento/invierno-alquerias-2027/",
+   "cartel": "https://www.dorsal21.com/carteles/f8a86ca2926d76141995368e189469fdec413fd1487eb3fb84723715ceee3cb3.jpg",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Hora y plazo de inscripción en la ficha de BabelSport/Dorsal21"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "dorsal21",
+     "url": "https://www.babelsport.com/evento/invierno-alquerias-2027/"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-01-23-salamanca-iii-trofeo-atletismo-ciudad-de-salamanca",
    "nombre": "III Trofeo Atletismo Ciudad de Salamanca",
    "fecha": "2027-01-23",
@@ -17271,10 +17269,7 @@
     -4.5224821
    ],
    "modalidad": "trail",
-   "distancias_km": [
-    14.0,
-    27.0
-   ],
+   "distancias_km": [],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
    "estado_fuente": null,
@@ -18112,6 +18107,45 @@
     "url": "https://www.youevent.es/sport/Clasificaciones.asp",
     "tipo": "listado"
    }
+  },
+  {
+   "id": "2027-01-24-ceuta-carrera-solidaria-ruta-091-ceuta-2027",
+   "nombre": "Carrera Solidaria Ruta 091 Ceuta 2027",
+   "fecha": "2027-01-24",
+   "hora": "11:00",
+   "poblacion": "Ceuta",
+   "provincia": "Ceuta",
+   "comunidad": "ceuta",
+   "coords": null,
+   "modalidad": "asfalto",
+   "distancias_km": [
+    1.0,
+    6.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://inscripciones.runrunsports.com/eventos/iv-carrera-solidaria-ruta-091-de-ciudad-de-ceuta",
+   "cartel": "https://ruta091.es/storage/app/uploads/public/6b3/2c5/f21/6b32c5f212536509149982.webp",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado (ver el reglamento)"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "ruta091",
+     "url": "https://ruta091.es/carreras"
+    }
+   ],
+   "resultados": null
   },
   {
    "id": "2027-01-24-valladolid-cross-contiendas-club-raqueta",
@@ -19845,8 +19879,7 @@
    ],
    "modalidad": "trail",
    "distancias_km": [
-    13.0,
-    23.0
+    7.0
    ],
    "inscripcion_desde": "2026-11-02T20:00",
    "inscripcion_hasta": "2026-12-31T23:55",
@@ -21539,29 +21572,33 @@
    }
   },
   {
-   "id": "2027-01-31-l-escala-cursa-de-la-dona-l-escala",
-   "nombre": "Cursa de la Dona l'Escala",
+   "id": "2027-01-31-sant-iscle-de-vallalta-cursa-de-la-dona-trail",
+   "nombre": "Cursa de la Dona Trail",
    "fecha": "2027-01-31",
    "hora": null,
-   "poblacion": "L'Escala",
-   "provincia": "Girona",
+   "poblacion": "Sant Iscle de Vallalta",
+   "provincia": "Barcelona",
    "comunidad": "cataluna",
    "coords": [
-    42.1135,
-    3.1387
+    41.6243,
+    2.5691
    ],
-   "modalidad": "asfalto",
+   "modalidad": "trail",
    "distancias_km": [
     5.0
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1347",
+   "cartel": "https://www.9hsports.cat/uploads/images/9hSports-6af429031ded4.jpeg?v1.75",
    "precios": [],
    "previos": [],
    "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    },
     {
      "tipo": "pendiente_cartel",
      "texto": "Inscripción y cierre en la web de la carrera"
@@ -21569,9 +21606,13 @@
    ],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "desconocido",
+   "estado": "abierta",
    "calidad": "pendiente_cartel",
    "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1347"
+    },
     {
      "id": "cursescat",
      "url": "https://www.curses.cat/calendari/"
@@ -21713,24 +21754,38 @@
    "provincia": "Tarragona",
    "comunidad": "cataluna",
    "coords": [
-    41.0161996,
-    0.5145594
+    41.0171,
+    0.5152
    ],
-   "modalidad": null,
-   "distancias_km": [],
+   "modalidad": "asfalto",
+   "distancias_km": [
+    18.0,
+    24.0
+   ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
    "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1352",
+   "cartel": "https://www.9hsports.cat/uploads/images/9hSports-6b1a7bd05152b.jpeg?v1.75",
    "precios": [],
-   "previos": [],
-   "avisos_calidad": [],
+   "previos": [
+    "Puntúa en: Circuït de Curses per Muntanya de Terres de l'Ebre"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
    "fecha_estimada": false,
    "prueba": null,
    "estado": "desconocido",
-   "calidad": "fuente",
+   "calidad": "pendiente_cartel",
    "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1352"
+    },
     {
      "id": "gotrail",
      "url": "https://gotrail.run/es/carrera/la-cursa-dels-biberons"
@@ -22991,6 +23046,8 @@
    ],
    "modalidad": "trail",
    "distancias_km": [
+    4.5,
+    7.5,
     10.5
    ],
    "inscripcion_desde": null,
@@ -23039,8 +23096,7 @@
    ],
    "modalidad": "trail",
    "distancias_km": [
-    21.0,
-    42.0
+    9.0
    ],
    "inscripcion_desde": "2026-11-15T17:00",
    "inscripcion_hasta": "2026-12-20T23:55",
@@ -23659,7 +23715,7 @@
    "inscripcion_hasta": "2027-02-05T23:59",
    "estado_fuente": null,
    "url_inscripcion": "https://web.rockthesport.com/es/event/xiii-tradeinn-cursa-girona-en-marxa-contra-el-cancer",
-   "cartel": "https://rtsfiles.blob.core.windows.net/manager/7690/library/root/c29efa6b-c3e9-4090-aec3-642e8d4b6dbc.png",
+   "cartel": "https://rtsfiles.blob.core.windows.net/manager/7690/library/root/ed0e5ad4-813e-4e41-87ab-22a2baa39ae7.png",
    "precios": [],
    "previos": [],
    "avisos_calidad": [],
@@ -25522,6 +25578,10 @@
     {
      "id": "lineadesalida",
      "url": "https://www.lineadesalida.net/carreras/vii-king-of-the-mountain-2027"
+    },
+    {
+     "id": "gotrail",
+     "url": "https://gotrail.run/es/carrera/king-of-the-mountain-cartagena"
     }
    ],
    "resultados": {
@@ -26670,7 +26730,7 @@
     10.0
    ],
    "inscripcion_desde": "2026-07-01T00:01",
-   "inscripcion_hasta": "2027-02-13T18:00",
+   "inscripcion_hasta": "2027-02-12T15:00",
    "estado_fuente": null,
    "url_inscripcion": "https://web.rockthesport.com/es/event/xv_carreramonumental",
    "cartel": "https://rtsfiles.blob.core.windows.net/manager/1585/library/root/b69f64af-cb58-4a1f-9335-8cca9da2b6ce.png",
@@ -27215,26 +27275,37 @@
    "provincia": "Tarragona",
    "comunidad": "cataluna",
    "coords": [
-    40.9064364,
-    0.4905047
+    40.908,
+    0.4911
    ],
-   "modalidad": null,
+   "modalidad": "asfalto",
    "distancias_km": [
     25.5
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
    "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1353",
+   "cartel": "https://www.9hsports.cat/uploads/images/9hSports-6b337b63bbf3f.jpeg?v1.75",
    "precios": [],
-   "previos": [],
-   "avisos_calidad": [],
+   "previos": [
+    "Puntúa en: Circuït de Curses per Muntanya de Terres de l'Ebre"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
    "fecha_estimada": false,
    "prueba": null,
    "estado": "desconocido",
-   "calidad": "fuente",
+   "calidad": "pendiente_cartel",
    "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1353"
+    },
     {
      "id": "gotrail",
      "url": "https://gotrail.run/es/carrera/cursa-de-les-fonts"
@@ -27256,9 +27327,7 @@
    ],
    "modalidad": "trail",
    "distancias_km": [
-    9.0,
-    11.74,
-    21.0
+    9.0
    ],
    "inscripcion_desde": "2026-11-01T20:00",
    "inscripcion_hasta": "2027-01-31T23:55",
@@ -27454,8 +27523,8 @@
    "provincia": "Barcelona",
    "comunidad": "cataluna",
    "coords": [
-    41.910644,
-    2.1886294
+    41.911,
+    2.1886
    ],
    "modalidad": "trail",
    "distancias_km": [
@@ -27464,17 +27533,26 @@
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1322",
+   "cartel": "https://www.9hsports.cat/uploads/images/9hSports-6b00ab5683b46.jpeg?v1.75",
    "precios": [],
    "previos": [],
-   "avisos_calidad": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "desconocido",
-   "calidad": "fuente",
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
    "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1322"
+    },
     {
      "id": "gotrail",
      "url": "https://gotrail.run/es/carrera/runprimer-360-trail-dels-senglars"
@@ -27798,10 +27876,6 @@
     {
      "id": "rockthesport",
      "url": "https://web.rockthesport.com/es/event/travessa-trail-2027"
-    },
-    {
-     "id": "gotrail",
-     "url": "https://gotrail.run/es/carrera/travessa-trail"
     }
    ],
    "resultados": {
@@ -29077,6 +29151,10 @@
     {
      "id": "masatletismo",
      "url": "https://www.masatletismoinscripciones.com/carreras/cmy48lunn000alb07sswibc7l"
+    },
+    {
+     "id": "gotrail",
+     "url": "https://gotrail.run/es/carrera/trail-los-agujetas-de-villafranca"
     }
    ],
    "resultados": null
@@ -29971,7 +30049,10 @@
     1.7757916
    ],
    "modalidad": null,
-   "distancias_km": [],
+   "distancias_km": [
+    13.0,
+    23.0
+   ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
    "estado_fuente": null,
@@ -30516,6 +30597,43 @@
     "url": "https://sportmaniacs.com/es/races/i-10k-coles-con-buche---arroyo-de-la-luz-2027#results",
     "tipo": "carrera"
    }
+  },
+  {
+   "id": "2027-02-21-sant-marti-sarroca-lokamunia-42k",
+   "nombre": "Lokamunia 42K",
+   "fecha": "2027-02-21",
+   "hora": null,
+   "poblacion": "Sant Martí Sarroca",
+   "provincia": "Barcelona",
+   "comunidad": "cataluna",
+   "coords": [
+    41.3858273,
+    1.6116052
+   ],
+   "modalidad": null,
+   "distancias_km": [
+    20.0,
+    40.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "gotrail",
+     "url": "https://gotrail.run/es/carrera/lokamunia-42k"
+    }
+   ],
+   "resultados": null
   },
   {
    "id": "2027-02-21-caldes-de-malavella-marxa-solidaria-contra-el-cancer-infantil-pels-valents",
@@ -31711,17 +31829,20 @@
    }
   },
   {
-   "id": "2027-02-27-iv-x-treme-sierra-sur-2027",
+   "id": "2027-02-27-alcala-la-real-iv-x-treme-sierra-sur-2027",
    "nombre": "IV X-Treme Sierra Sur 2027",
    "fecha": "2027-02-27",
    "hora": null,
-   "poblacion": null,
-   "provincia": null,
-   "comunidad": null,
-   "coords": null,
-   "modalidad": null,
+   "poblacion": "Alcalá la Real",
+   "provincia": "Jaén",
+   "comunidad": "andalucia",
+   "coords": [
+    37.4645203,
+    -3.9241021
+   ],
+   "modalidad": "montaña",
    "distancias_km": [
-    23.0
+    10.0
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
@@ -31752,6 +31873,10 @@
     {
      "id": "time2run",
      "url": "https://time2run.es/iv-x-treme-sierra-sur-2027/"
+    },
+    {
+     "id": "gotrail",
+     "url": "https://gotrail.run/es/carrera/cxm-x-treme-sierra-sur"
     }
    ],
    "resultados": null
@@ -33362,24 +33487,35 @@
    "provincia": "Tarragona",
    "comunidad": "cataluna",
    "coords": [
-    40.8743104,
-    0.7112495
+    40.8754,
+    0.7124
    ],
    "modalidad": null,
    "distancias_km": [],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1348",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
    "precios": [],
-   "previos": [],
-   "avisos_calidad": [],
+   "previos": [
+    "Puntúa en: Circuït de Curses per Muntanya de Terres de l'Ebre"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "desconocido",
-   "calidad": "fuente",
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
    "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1348"
+    },
     {
      "id": "gotrail",
      "url": "https://gotrail.run/es/carrera/la-bufavents"
@@ -33773,6 +33909,66 @@
     }
    ],
    "resultados": null
+  },
+  {
+   "id": "2027-02-28-alcudia-de-crespins-l-039-xii-trail-alcudia-de-crespins",
+   "nombre": "XII Trail Alcudia de Crespins",
+   "fecha": "2027-02-28",
+   "hora": null,
+   "poblacion": "Alcúdia de Crespins (l&#039;)",
+   "provincia": "Valencia",
+   "comunidad": "valenciana",
+   "coords": null,
+   "modalidad": "trail",
+   "distancias_km": [
+    10.0,
+    21.0,
+    41.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://sportmaniacs.com/es/races/xii-trail-alcudia-de-crespins",
+   "cartel": null,
+   "precios": [
+    {
+     "nombre": "Maraton",
+     "euros": 40.0
+    },
+    {
+     "nombre": "Trail",
+     "euros": 26.0
+    },
+    {
+     "nombre": "Sprint",
+     "euros": 22.0
+    },
+    {
+     "nombre": "Caminata",
+     "euros": 22.0
+    }
+   ],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en la ficha"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "sportmaniacs",
+     "url": "https://sportmaniacs.com/es/races/xii-trail-alcudia-de-crespins"
+    }
+   ],
+   "resultados": {
+    "url": "https://sportmaniacs.com/es/races/xii-trail-alcudia-de-crespins#results",
+    "tipo": "carrera"
+   }
   },
   {
    "id": "2027-02-28-aitona-xiii-volta-al-panta-d-utxesa",
@@ -35014,6 +35210,43 @@
     "url": "https://web.rockthesport.com/es/event/viii-avenc-trail-quatretonda",
     "tipo": "carrera"
    }
+  },
+  {
+   "id": "2027-03-07-quart-de-les-valls-trail-moviment-sego",
+   "nombre": "Trail Moviment Segó",
+   "fecha": "2027-03-07",
+   "hora": "08:00",
+   "poblacion": "Quart de les Valls",
+   "provincia": "Valencia",
+   "comunidad": "valenciana",
+   "coords": [
+    39.7399,
+    -0.2728
+   ],
+   "modalidad": "trail",
+   "distancias_km": [
+    10.0,
+    21.0
+   ],
+   "inscripcion_desde": "2026-12-20T00:00",
+   "inscripcion_hasta": "2027-03-01T23:59",
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.runatica.com/event/trail-moviment-sego-quart-de-les-valls-2027",
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "runatica",
+     "url": "https://www.runatica.com/event/trail-moviment-sego-quart-de-les-valls-2027"
+    }
+   ],
+   "resultados": null
   },
   {
    "id": "2027-03-07-malaga-totalenergies-media-maraton-ciudad-de-malaga-2027",
@@ -36433,6 +36666,39 @@
    "resultados": null
   },
   {
+   "id": "2027-03-07-vitoria-gasteiz-errota-morea-27",
+   "nombre": "Errota Morea' 27",
+   "fecha": "2027-03-07",
+   "hora": null,
+   "poblacion": "Vitoria-Gasteiz",
+   "provincia": "Álava",
+   "comunidad": "pais-vasco",
+   "coords": null,
+   "modalidad": null,
+   "distancias_km": [
+    5.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.buscametas.com/ticket/errota-morea-27-2027/",
+   "cartel": "https://www.buscametas.com/datos/ticket/1411_cartel_20261228182259.jpg",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "buscametas",
+     "url": "https://www.buscametas.com/ticket/errota-morea-27-2027/"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-03-07-calvia-galatzo-trail-2027",
    "nombre": "Galatzó Trail 2027",
    "fecha": "2027-03-07",
@@ -36611,6 +36877,45 @@
    }
   },
   {
+   "id": "2027-03-07-olost-sant-isidret",
+   "nombre": "Sant Isidret",
+   "fecha": "2027-03-07",
+   "hora": null,
+   "poblacion": "Olost",
+   "provincia": "Barcelona",
+   "comunidad": "cataluna",
+   "coords": [
+    41.9852,
+    2.0941
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1369",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1369"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-03-07-el-barraco-trail-la-cebrera",
    "nombre": "Trail La Cebrera",
    "fecha": "2027-03-07",
@@ -36625,7 +36930,9 @@
    "modalidad": "trail",
    "distancias_km": [
     3.0,
-    6.0
+    6.0,
+    15.0,
+    28.0
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
@@ -37566,6 +37873,43 @@
    }
   },
   {
+   "id": "2027-03-13-cabrales-cabrales-vertical-2027",
+   "nombre": "Cabrales Vertical 2027",
+   "fecha": "2027-03-13",
+   "hora": "11:00",
+   "poblacion": "Cabrales",
+   "provincia": "Asturias",
+   "comunidad": "asturias",
+   "coords": [
+    43.3160493,
+    -4.845985499999999
+   ],
+   "modalidad": "trail",
+   "distancias_km": [],
+   "inscripcion_desde": "2026-12-28T11:00",
+   "inscripcion_hasta": "2027-03-07T23:59",
+   "estado_fuente": null,
+   "url_inscripcion": "https://web.rockthesport.com/es/event/cabrales-vertical-2027",
+   "cartel": "https://rtsfiles.blob.core.windows.net/manager/1203/custom/root/df4d1fd2-e9db-4ba8-a0aa-02980af5791f_custom1.jpeg",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "rockthesport",
+     "url": "https://web.rockthesport.com/es/event/cabrales-vertical-2027"
+    }
+   ],
+   "resultados": {
+    "url": "https://web.rockthesport.com/es/event/cabrales-vertical-2027",
+    "tipo": "carrera"
+   }
+  },
+  {
    "id": "2027-03-13-malacuera-x-trail-de-la-alcarruela",
    "nombre": "X Trail de la Alcarruela",
    "fecha": "2027-03-13",
@@ -37960,27 +38304,36 @@
    "provincia": "Tarragona",
    "comunidad": "cataluna",
    "coords": [
-    41.0865513,
-    0.9606138
+    41.0847,
+    0.9613
    ],
-   "modalidad": null,
+   "modalidad": "asfalto",
    "distancias_km": [
     12.5,
     32.0
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1306",
+   "cartel": "https://www.9hsports.cat/uploads/images/9hSports-6b0f33911fb6d-foto.jpg?v1.75",
    "precios": [],
    "previos": [],
-   "avisos_calidad": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "desconocido",
-   "calidad": "fuente",
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
    "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1306"
+    },
     {
      "id": "gotrail",
      "url": "https://gotrail.run/es/carrera/cursa-4-termes"
@@ -39049,8 +39402,8 @@
    }
   },
   {
-   "id": "2027-03-14-el-puerto-de-santa-maria-sube-de-precio-en-3-dias-fungo-race",
-   "nombre": "🔥 Sube de precio en 3 días | Fungo Race",
+   "id": "2027-03-14-el-puerto-de-santa-maria-sube-de-precio-en-2-dias-fungo-race",
+   "nombre": "🔥 Sube de precio en 2 días | Fungo Race",
    "fecha": "2027-03-14",
    "hora": "09:00",
    "poblacion": "El Puerto de Santa María",
@@ -39497,17 +39850,17 @@
    "distancias_km": [
     5.0
    ],
-   "inscripcion_desde": "2026-12-31T00:00",
+   "inscripcion_desde": "2026-12-29T00:00",
    "inscripcion_hasta": "2027-03-10T23:59",
    "estado_fuente": null,
    "url_inscripcion": "https://web.rockthesport.com/es/event/vi-mou-te-per-lepilepsia-2027",
-   "cartel": "https://rtsfiles.blob.core.windows.net/manager/1785/library/root/7ee5dafd-bdec-4399-8163-c68553793b04.png",
+   "cartel": "https://rtsfiles.blob.core.windows.net/manager/1785/library/root/ef59e5ba-d7a5-4891-ab6b-d4461f41b3f0.jpeg",
    "precios": [],
    "previos": [],
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "no_abierta",
+   "estado": "abierta",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -39983,6 +40336,43 @@
    }
   },
   {
+   "id": "2027-03-14-subirats-correbocs",
+   "nombre": "Correbocs",
+   "fecha": "2027-03-14",
+   "hora": null,
+   "poblacion": "Subirats",
+   "provincia": "Barcelona",
+   "comunidad": "cataluna",
+   "coords": [
+    41.3847459,
+    1.7971611
+   ],
+   "modalidad": null,
+   "distancias_km": [
+    10.0,
+    18.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": null,
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "gotrail",
+     "url": "https://gotrail.run/es/carrera/correbocs"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-03-14-mutxamel-cross-urba-el-calvari",
    "nombre": "Cross Urbà El Calvari",
    "fecha": "2027-03-14",
@@ -40014,6 +40404,48 @@
     {
      "id": "gotrail",
      "url": "https://gotrail.run/es/carrera/cross-urba-el-calvari"
+    }
+   ],
+   "resultados": null
+  },
+  {
+   "id": "2027-03-14-mont-roig-del-camp-cursa-4-termes",
+   "nombre": "Cursa 4 Termes",
+   "fecha": "2027-03-14",
+   "hora": null,
+   "poblacion": "Mont-roig del Camp",
+   "provincia": "Tarragona",
+   "comunidad": "cataluna",
+   "coords": [
+    41.0847,
+    0.9613
+   ],
+   "modalidad": "asfalto",
+   "distancias_km": [
+    12.5,
+    24.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1307",
+   "cartel": "https://www.9hsports.cat/uploads/images/9hSports-6b0f33981a948-foto.jpg?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1307"
     }
    ],
    "resultados": null
@@ -40328,6 +40760,48 @@
    "resultados": null
   },
   {
+   "id": "2027-03-14-els-hostalets-de-balenya-roc-gros",
+   "nombre": "Roc Gros",
+   "fecha": "2027-03-14",
+   "hora": null,
+   "poblacion": "Els Hostalets de Balenya",
+   "provincia": "Barcelona",
+   "comunidad": "cataluna",
+   "coords": [
+    41.8124,
+    2.235
+   ],
+   "modalidad": null,
+   "distancias_km": [
+    12.0,
+    21.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1319",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1319"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-03-14-ullastrell-trail-serralavella",
    "nombre": "Trail Serralavella",
    "fecha": "2027-03-14",
@@ -40336,8 +40810,8 @@
    "provincia": "Barcelona",
    "comunidad": "cataluna",
    "coords": [
-    41.5265024,
-    1.959412
+    41.5266,
+    1.956
    ],
    "modalidad": "trail",
    "distancias_km": [
@@ -40346,17 +40820,26 @@
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1391",
+   "cartel": "https://www.9hsports.cat/uploads/images/9hSports-6b218d96efd10-foto.jpg?v1.75",
    "precios": [],
    "previos": [],
-   "avisos_calidad": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "desconocido",
-   "calidad": "fuente",
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
    "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1391"
+    },
     {
      "id": "gotrail",
      "url": "https://gotrail.run/es/carrera/trail-serralavella"
@@ -41466,6 +41949,45 @@
    "resultados": null
   },
   {
+   "id": "2027-03-20-puig-reig-pugo-regis-trail-minimus",
+   "nombre": "Pugo Regis Trail Minimus",
+   "fecha": "2027-03-20",
+   "hora": null,
+   "poblacion": "Puig-reig",
+   "provincia": "Barcelona",
+   "comunidad": "cataluna",
+   "coords": [
+    41.9735,
+    1.8775
+   ],
+   "modalidad": "trail",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1310",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1310"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-03-20-vitoria-gasteiz-unda-armikelo-mendi-lasterketa",
    "nombre": "Unda-Armikelo Mendi Lasterketa",
    "fecha": "2027-03-20",
@@ -42032,8 +42554,8 @@
    "provincia": "Girona",
    "comunidad": "cataluna",
    "coords": [
-    41.9535511,
-    3.2025608
+    41.9542,
+    3.2088
    ],
    "modalidad": "trail",
    "distancias_km": [
@@ -42041,17 +42563,26 @@
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1252",
+   "cartel": "https://www.9hsports.cat/uploads/images/9hSports-6b2423688fce3.jpeg?v1.75",
    "precios": [],
    "previos": [],
-   "avisos_calidad": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "desconocido",
-   "calidad": "fuente",
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
    "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1252"
+    },
     {
      "id": "gotrail",
      "url": "https://gotrail.run/es/carrera/bacanard-trail"
@@ -42222,6 +42753,47 @@
    }
   },
   {
+   "id": "2027-03-21-alfara-de-carles-cursa-de-la-uec-tortosa-alfara",
+   "nombre": "Cursa de la UEC Tortosa Alfara",
+   "fecha": "2027-03-21",
+   "hora": null,
+   "poblacion": "Alfara de Carles",
+   "provincia": "Tarragona",
+   "comunidad": "cataluna",
+   "coords": [
+    40.8739,
+    0.4
+   ],
+   "modalidad": "asfalto",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1354",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [
+    "Puntúa en: Circuït de Curses per Muntanya de Terres de l'Ebre"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1354"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-03-21-riotuerto-ix-trail-riotuerto-2027",
    "nombre": "IX Trail Riotuerto 2027",
    "fecha": "2027-03-21",
@@ -42282,6 +42854,45 @@
     "url": "https://sportmaniacs.com/es/races/ix-trail-riotuerto-2027#results",
     "tipo": "carrera"
    }
+  },
+  {
+   "id": "2027-03-21-puig-reig-pugo-regis-trail",
+   "nombre": "Pugo Regis Trail",
+   "fecha": "2027-03-21",
+   "hora": null,
+   "poblacion": "Puig-reig",
+   "provincia": "Barcelona",
+   "comunidad": "cataluna",
+   "coords": [
+    41.9735,
+    1.8775
+   ],
+   "modalidad": "trail",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1309",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1309"
+    }
+   ],
+   "resultados": null
   },
   {
    "id": "2027-03-21-villasana-de-mena-burgos-xliv-carrera-de-san-jose-gp-diputacion-de-burgos",
@@ -42530,18 +43141,18 @@
    "resultados": null
   },
   {
-   "id": "2027-03-27-mas-de-barberans-cursa-de-l-airosa",
-   "nombre": "Cursa de L'Airosa",
+   "id": "2027-03-27-mas-de-barberans-cursa-de-l-airosa-memorial-felip-adell",
+   "nombre": "Cursa de L'Airosa (Memorial Felip Adell)",
    "fecha": "2027-03-27",
    "hora": null,
    "poblacion": "Mas de Barberans",
    "provincia": "Tarragona",
    "comunidad": "cataluna",
    "coords": [
-    40.7348171,
-    0.3738815
+    40.7346,
+    0.3742
    ],
-   "modalidad": null,
+   "modalidad": "asfalto",
    "distancias_km": [
     4.3,
     21.0
@@ -42549,16 +43160,27 @@
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
    "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1355",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
    "precios": [],
-   "previos": [],
-   "avisos_calidad": [],
+   "previos": [
+    "Puntúa en: Circuït de Curses per Muntanya de Terres de l'Ebre"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
    "fecha_estimada": false,
    "prueba": null,
    "estado": "desconocido",
-   "calidad": "fuente",
+   "calidad": "pendiente_cartel",
    "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1355"
+    },
     {
      "id": "gotrail",
      "url": "https://gotrail.run/es/carrera/cursa-de-lairosa"
@@ -42589,7 +43211,7 @@
    ],
    "inscripcion_desde": "2026-12-28T22:00",
    "inscripcion_hasta": "2027-03-19T23:55",
-   "estado_fuente": null,
+   "estado_fuente": "abierta",
    "url_inscripcion": "https://www.dorsalchip.es/carrera/2027/3/27/X_CxM_Villa_de_Casares.aspx",
    "cartel": "https://www.dorsalchip.es/cmsfiles/2027/03/14255/cartel_thumbnail_X200.jpg",
    "precios": [],
@@ -42597,7 +43219,7 @@
    "avisos_calidad": [],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "no_abierta",
+   "estado": "abierta",
    "calidad": "fuente",
    "fuentes": [
     {
@@ -44426,7 +45048,7 @@
    "inscripcion_hasta": null,
    "estado_fuente": null,
    "url_inscripcion": "https://www.runnink.com/evento/iv-carrera-popular-tu-meta-m-s-solidaria/144",
-   "cartel": "https://www.runnink.com/assets/cartel/proximamente.png",
+   "cartel": "https://www.runnink.com/assets/cartel/iv-carrera-popular-tu-meta-m-s-solidaria.png",
    "precios": [],
    "previos": [],
    "avisos_calidad": [
@@ -44573,6 +45195,45 @@
     "url": "https://www.fetacyl.org/listado-resultados/",
     "tipo": "listado"
    }
+  },
+  {
+   "id": "2027-04-04-ulldemolins-cursa-de-la-dona-del-priorat-ulldemolins",
+   "nombre": "Cursa de la Dona del Priorat Ulldemolins",
+   "fecha": "2027-04-04",
+   "hora": null,
+   "poblacion": "Ulldemolins",
+   "provincia": "Tarragona",
+   "comunidad": "cataluna",
+   "coords": [
+    41.3223,
+    0.8761
+   ],
+   "modalidad": "asfalto",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1320",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1320"
+    }
+   ],
+   "resultados": null
   },
   {
    "id": "2027-04-04-verin-demo-trail-verin",
@@ -45006,6 +45667,45 @@
    "resultados": null
   },
   {
+   "id": "2027-04-04-la-nou-de-bergueda-trail-sobrepuny",
+   "nombre": "Trail Sobrepuny",
+   "fecha": "2027-04-04",
+   "hora": null,
+   "poblacion": "La Nou de Berguedà",
+   "provincia": "Barcelona",
+   "comunidad": "cataluna",
+   "coords": [
+    42.1666,
+    1.885
+   ],
+   "modalidad": "trail",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1393",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1393"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-04-04-lloret-de-mar-trail-de-lloret-de-mar",
    "nombre": "Trail de Lloret de Mar",
    "fecha": "2027-04-04",
@@ -45051,16 +45751,16 @@
    }
   },
   {
-   "id": "2027-04-04-canoves-i-samalus-trail-de-vallforners",
+   "id": "2027-04-04-canoves-trail-de-vallforners",
    "nombre": "Trail de Vallforners",
    "fecha": "2027-04-04",
    "hora": null,
-   "poblacion": "Cànoves i Samalús",
+   "poblacion": "Canoves",
    "provincia": "Barcelona",
    "comunidad": "cataluna",
    "coords": [
-    41.6939748,
-    2.3532739
+    41.7073,
+    2.3383
    ],
    "modalidad": "trail",
    "distancias_km": [
@@ -45070,17 +45770,26 @@
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1331",
+   "cartel": "https://www.9hsports.cat/uploads/images/9hSports-6b0b3933dc3d5-foto.jpg?v1.75",
    "precios": [],
    "previos": [],
-   "avisos_calidad": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "desconocido",
-   "calidad": "fuente",
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
    "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1331"
+    },
     {
      "id": "gotrail",
      "url": "https://gotrail.run/es/carrera/trail-de-vallforners"
@@ -46205,8 +46914,7 @@
    ],
    "modalidad": "asfalto",
    "distancias_km": [
-    15.0,
-    50.0
+    52.0
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
@@ -47880,7 +48588,9 @@
    "url_inscripcion": "https://web.rockthesport.com/es/event/costa-brava-stage-run-2027",
    "cartel": "https://rtsfiles.blob.core.windows.net/manager/10701/library/root/51840e34-780f-4afa-9b2f-bea912898a5f.jpeg",
    "precios": [],
-   "previos": [],
+   "previos": [
+    "Puntúa en: COSTA BRAVA STAGE RUN"
+   ],
    "avisos_calidad": [
     {
      "tipo": "dudoso",
@@ -47895,6 +48605,10 @@
     {
      "id": "rockthesport",
      "url": "https://web.rockthesport.com/es/event/costa-brava-stage-run-2027"
+    },
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1377"
     },
     {
      "id": "gotrail",
@@ -48162,6 +48876,43 @@
     "url": "https://web.rockthesport.com/es/event/i-casti-trail-bailadera-el-baile-de-la-bailadera",
     "tipo": "carrera"
    }
+  },
+  {
+   "id": "2027-04-17-frias-de-albarracin-vii-trail-friolero",
+   "nombre": "VII Trail Friolero",
+   "fecha": "2027-04-17",
+   "hora": "09:00",
+   "poblacion": "Frías de Albarracín",
+   "provincia": "Teruel",
+   "comunidad": "aragon",
+   "coords": [
+    40.3389,
+    -1.6174
+   ],
+   "modalidad": "trail",
+   "distancias_km": [
+    11.0,
+    20.0
+   ],
+   "inscripcion_desde": "2026-12-29T00:00",
+   "inscripcion_hasta": "2027-04-15T23:59",
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.runatica.com/event/vii-trail-friolero-frias-albarracin-2027",
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "runatica",
+     "url": "https://www.runatica.com/event/vii-trail-friolero-frias-albarracin-2027"
+    }
+   ],
+   "resultados": null
   },
   {
    "id": "2027-04-17-allande-allande-extremo-2027",
@@ -48475,6 +49226,47 @@
    }
   },
   {
+   "id": "2027-04-17-blanes-costa-brava-stage-run-sabado",
+   "nombre": "Costa Brava Stage Run Sabado",
+   "fecha": "2027-04-17",
+   "hora": null,
+   "poblacion": "Blanes",
+   "provincia": "Girona",
+   "comunidad": "cataluna",
+   "coords": [
+    41.6756,
+    2.7932
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1378",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [
+    "Puntúa en: COSTA BRAVA STAGE RUN"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1378"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-04-17-cursa-medijocs",
    "nombre": "Cursa Medijocs",
    "fecha": "2027-04-17",
@@ -48604,6 +49396,69 @@
    ],
    "resultados": {
     "url": "https://www.lineadesalida.net/resultados/iii-cross-solidario-vedruna",
+    "tipo": "carrera"
+   }
+  },
+  {
+   "id": "2027-04-17-pola-de-gordon-la-iv-senenchallenge-trail",
+   "nombre": "IV Senenchallenge Trail",
+   "fecha": "2027-04-17",
+   "hora": null,
+   "poblacion": "Pola de Gordón (La)",
+   "provincia": "León",
+   "comunidad": "castilla-y-leon",
+   "coords": [
+    42.855,
+    -5.6712
+   ],
+   "modalidad": "trail",
+   "distancias_km": [
+    10.0,
+    21.0,
+    31.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://sportmaniacs.com/es/races/iv-senenchallenge-trail",
+   "cartel": null,
+   "precios": [
+    {
+     "nombre": "10 km",
+     "euros": 15.0
+    },
+    {
+     "nombre": "21 km",
+     "euros": 25.0
+    },
+    {
+     "nombre": "Combinada 10 km + 21 km",
+     "euros": 30.0
+    }
+   ],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "dudoso",
+     "texto": "La fuente da inicio (17/04 00:00) y fin (18/04 00:00) en días distintos: confirmar el día de la carrera"
+    },
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en la ficha"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "dudoso",
+   "fuentes": [
+    {
+     "id": "sportmaniacs",
+     "url": "https://sportmaniacs.com/es/races/iv-senenchallenge-trail"
+    }
+   ],
+   "resultados": {
+    "url": "https://sportmaniacs.com/es/races/iv-senenchallenge-trail#results",
     "tipo": "carrera"
    }
   },
@@ -49480,6 +50335,47 @@
    }
   },
   {
+   "id": "2027-04-18-blanes-costa-brava-stage-run-domingo",
+   "nombre": "Costa Brava Stage Run Domingo",
+   "fecha": "2027-04-18",
+   "hora": null,
+   "poblacion": "Blanes",
+   "provincia": "Girona",
+   "comunidad": "cataluna",
+   "coords": [
+    41.6756,
+    2.7932
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1379",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [
+    "Puntúa en: COSTA BRAVA STAGE RUN"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1379"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-04-18-san-juan-del-puerto-cross-san-juan-bautista",
    "nombre": "Cross San Juan Bautista",
    "fecha": "2027-04-18",
@@ -49681,8 +50577,8 @@
    "provincia": "Tarragona",
    "comunidad": "cataluna",
    "coords": [
-    41.191845,
-    0.626318
+    41.1918,
+    0.6263
    ],
    "modalidad": "trail",
    "distancias_km": [
@@ -49690,17 +50586,26 @@
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1374",
+   "cartel": "https://www.9hsports.cat/uploads/images/9hSports-6b0efe665b6eb.jpeg?v1.75",
    "precios": [],
    "previos": [],
-   "avisos_calidad": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "desconocido",
-   "calidad": "fuente",
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
    "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1374"
+    },
     {
      "id": "gotrail",
      "url": "https://gotrail.run/es/carrera/trail-transrabosenca"
@@ -49766,8 +50671,7 @@
    ],
    "modalidad": "montaña",
    "distancias_km": [
-    14.5,
-    22.0
+    14.5
    ],
    "inscripcion_desde": "2026-12-10T12:00",
    "inscripcion_hasta": "2027-04-04T23:55",
@@ -49785,6 +50689,10 @@
     {
      "id": "dorsalchip",
      "url": "https://www.dorsalchip.es/carrera/2027/4/18/V_CxM_Sierras_de_Baena.aspx"
+    },
+    {
+     "id": "olarivers",
+     "url": "https://olarivers.com/eventos/v-cxm-sierras-de-baena/"
     },
     {
      "id": "gotrail",
@@ -49850,26 +50758,35 @@
    "provincia": "Barcelona",
    "comunidad": "cataluna",
    "coords": [
-    41.5132248,
-    2.3622582
+    41.5164,
+    2.3593
    ],
    "modalidad": null,
    "distancias_km": [
-    10.0
+    21.0
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
    "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1321",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
    "precios": [],
    "previos": [],
-   "avisos_calidad": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
    "fecha_estimada": false,
    "prueba": null,
    "estado": "desconocido",
-   "calidad": "fuente",
+   "calidad": "pendiente_cartel",
    "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1321"
+    },
     {
      "id": "gotrail",
      "url": "https://gotrail.run/es/carrera/vilatrail"
@@ -50033,6 +50950,7 @@
    ],
    "modalidad": null,
    "distancias_km": [
+    10.0,
     80.0
    ],
    "inscripcion_desde": null,
@@ -50697,7 +51615,7 @@
    ],
    "modalidad": "trail",
    "distancias_km": [
-    14.0,
+    11.0,
     28.0
    ],
    "inscripcion_desde": null,
@@ -50721,6 +51639,10 @@
     {
      "id": "elitechip",
      "url": "https://www.elitechip.net/es/competiciones/porti-trail-2027"
+    },
+    {
+     "id": "gotrail",
+     "url": "https://gotrail.run/es/carrera/porti-trail"
     }
    ],
    "resultados": {
@@ -50737,8 +51659,8 @@
    "provincia": "Girona",
    "comunidad": "cataluna",
    "coords": [
-    42.3057487,
-    2.1683571
+    42.3057,
+    2.1678
    ],
    "modalidad": "trail",
    "distancias_km": [
@@ -50749,17 +51671,28 @@
    ],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": null,
-   "cartel": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1318",
+   "cartel": "https://www.9hsports.cat/uploads/images/9hSports-6aef9a439e2b2-foto.jpg?v1.75",
    "precios": [],
-   "previos": [],
-   "avisos_calidad": [],
+   "previos": [
+    "Puntúa en: Xtrail Cup"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "desconocido",
-   "calidad": "fuente",
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
    "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1318"
+    },
     {
      "id": "gotrail",
      "url": "https://gotrail.run/es/carrera/trail-vall-de-ribes"
@@ -50878,7 +51811,6 @@
    ],
    "modalidad": "trail",
    "distancias_km": [
-    15.0,
     30.0
    ],
    "inscripcion_desde": "2026-11-26T00:00",
@@ -52044,6 +52976,43 @@
    "resultados": null
   },
   {
+   "id": "2027-04-25-guenes-lurretza-guenes-skyrace",
+   "nombre": "Lurretza Güeñes Skyrace",
+   "fecha": "2027-04-25",
+   "hora": null,
+   "poblacion": "Güeñes",
+   "provincia": "Bizkaia",
+   "comunidad": "pais-vasco",
+   "coords": [
+    43.209,
+    -3.0945
+   ],
+   "modalidad": "montaña",
+   "distancias_km": [
+    13.0,
+    20.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.buscametas.com/ticket/lurretza-guenes-skyrace-2027/",
+   "cartel": "https://www.buscametas.com/datos/ticket/1408_cartel_20261216155013.jpg",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "buscametas",
+     "url": "https://www.buscametas.com/ticket/lurretza-guenes-skyrace-2027/"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-04-25-nueva-carteya-milla-popular-villa-de-nueva-carteya",
    "nombre": "Milla Popular Villa de Nueva Carteya",
    "fecha": "2027-04-25",
@@ -53022,6 +53991,47 @@
    }
   },
   {
+   "id": "2027-05-02-horta-de-sant-joan-cursa-de-les-roques",
+   "nombre": "Cursa de les Roques",
+   "fecha": "2027-05-02",
+   "hora": null,
+   "poblacion": "Horta de Sant Joan",
+   "provincia": "Tarragona",
+   "comunidad": "cataluna",
+   "coords": [
+    40.9555,
+    0.3154
+   ],
+   "modalidad": "asfalto",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1356",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [
+    "Puntúa en: Circuït de Curses per Muntanya de Terres de l'Ebre"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1356"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-05-02-algeciras-ii-cxm-algeciras-capitan-trail",
    "nombre": "II CxM Algeciras Capitán Trail",
    "fecha": "2027-05-02",
@@ -53939,6 +54949,45 @@
    }
   },
   {
+   "id": "2027-05-08-berga-les-classiques-de-berga",
+   "nombre": "Les Clàssiques de Berga",
+   "fecha": "2027-05-08",
+   "hora": null,
+   "poblacion": "Berga",
+   "provincia": "Barcelona",
+   "comunidad": "cataluna",
+   "coords": [
+    42.1011,
+    1.8455
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1340",
+   "cartel": "https://www.9hsports.cat/uploads/images/9hSports-6ae3ba1147b2f-foto.jpg?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1340"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-05-08-palma-milla-verde-ultima-hora-2027",
    "nombre": "Milla Verde Ultima Hora 2027",
    "fecha": "2027-05-08",
@@ -53981,6 +55030,49 @@
     "url": "https://www.elitechip.net/es/competiciones/milla-verde-ultima-hora-2027/clasificacion",
     "tipo": "carrera"
    }
+  },
+  {
+   "id": "2027-05-08-vilamur-skyrace-pic-de-l-orri",
+   "nombre": "Skyrace Pic de l´Orri",
+   "fecha": "2027-05-08",
+   "hora": null,
+   "poblacion": "Vilamur",
+   "provincia": "Lleida",
+   "comunidad": "cataluna",
+   "coords": [
+    42.3797,
+    1.1614
+   ],
+   "modalidad": "montaña",
+   "distancias_km": [
+    10.0,
+    25.0,
+    50.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1327",
+   "cartel": "https://www.9hsports.cat/uploads/images/9hSports-6aec7c89774a2-foto.jpg?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1327"
+    }
+   ],
+   "resultados": null
   },
   {
    "id": "2027-05-08-palma-vii-binter-nightrun-palma-ultima-hora-2027",
@@ -54505,6 +55597,45 @@
    }
   },
   {
+   "id": "2027-05-09-arbucies-cm-vall-d-arbucies",
+   "nombre": "CM Vall d’Arbúcies",
+   "fecha": "2027-05-09",
+   "hora": null,
+   "poblacion": "Arbúcies",
+   "provincia": "Girona",
+   "comunidad": "cataluna",
+   "coords": [
+    41.8161,
+    2.5141
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1395",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1395"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-05-09-sevilla-carrera-parque-de-maria-luisa",
    "nombre": "Carrera Parque de María Luisa",
    "fecha": "2027-05-09",
@@ -54583,50 +55714,6 @@
     }
    ],
    "resultados": null
-  },
-  {
-   "id": "2027-05-09-silla-iii-10k-ciutat-de-silla",
-   "nombre": "III 10K Ciutat de Silla",
-   "fecha": "2027-05-09",
-   "hora": null,
-   "poblacion": "Silla",
-   "provincia": "Valencia",
-   "comunidad": "valenciana",
-   "coords": [
-    39.3632,
-    -0.4113
-   ],
-   "modalidad": "asfalto",
-   "distancias_km": [
-    10.0
-   ],
-   "inscripcion_desde": null,
-   "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://inscripciones.cronorunner.com/evento/iii-10k-ciutat-de-silla",
-   "cartel": null,
-   "precios": [],
-   "previos": [],
-   "avisos_calidad": [
-    {
-     "tipo": "pendiente_cartel",
-     "texto": "Hora y cierre de inscripción en la ficha de Cronorunner"
-    }
-   ],
-   "fecha_estimada": false,
-   "prueba": null,
-   "estado": "desconocido",
-   "calidad": "pendiente_cartel",
-   "fuentes": [
-    {
-     "id": "cronorunner",
-     "url": "https://inscripciones.cronorunner.com/evento/iii-10k-ciutat-de-silla"
-    }
-   ],
-   "resultados": {
-    "url": "https://inscripciones.cronorunner.com/eventos-pasados",
-    "tipo": "listado"
-   }
   },
   {
    "id": "2027-05-09-yebenes-los-monttrail-los-yebenes-2027",
@@ -55059,6 +56146,47 @@
     "url": "https://sportmaniacs.com/es/races/gigante-de-la-mancha-2027#results",
     "tipo": "carrera"
    }
+  },
+  {
+   "id": "2027-05-15-planoles-km-vertical-batega-al-bac",
+   "nombre": "Km Vertical Batega al bac",
+   "fecha": "2027-05-15",
+   "hora": null,
+   "poblacion": "Planoles",
+   "provincia": "Girona",
+   "comunidad": "cataluna",
+   "coords": [
+    42.3148,
+    2.103
+   ],
+   "modalidad": "montaña",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1372",
+   "cartel": "https://www.9hsports.cat/uploads/images/9hSports-6b2827451bbb1.jpeg?v1.75",
+   "precios": [],
+   "previos": [
+    "Puntúa en: Campionat BSIDE PIRINEU VERTICAL"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1372"
+    }
+   ],
+   "resultados": null
   },
   {
    "id": "2027-05-15-pampaneira-veinte-leguas-alpujarra-2027",
@@ -55505,6 +56633,60 @@
    "resultados": null
   },
   {
+   "id": "2027-05-16-tortosa-21k-lo-port",
+   "nombre": "21K Lo Port",
+   "fecha": "2027-05-16",
+   "hora": null,
+   "poblacion": "Tortosa",
+   "provincia": "Tarragona",
+   "comunidad": "cataluna",
+   "coords": [
+    40.811,
+    0.5209
+   ],
+   "modalidad": "montaña",
+   "distancias_km": [
+    21.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1351",
+   "cartel": "https://www.9hsports.cat/uploads/images/9hSports-6b151cf10844f.jpeg?v1.75",
+   "precios": [],
+   "previos": [
+    "Puntúa en: Circuït de Curses per Muntanya de Terres de l'Ebre"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    },
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Inscripción y cierre en la web de la carrera"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1351"
+    },
+    {
+     "id": "fca",
+     "url": "https://fcatletisme.cat/event/lo-port-vertical-2/"
+    }
+   ],
+   "resultados": {
+    "url": "https://fcatletisme.cat/event/lo-port-vertical-2/",
+    "tipo": "carrera"
+   }
+  },
+  {
    "id": "2027-05-16-barcelona-40a-cursa-popular-nou-barris-5-i-10-km",
    "nombre": "40a Cursa Popular Nou Barris (5 i 10 km)",
    "fecha": "2027-05-16",
@@ -55636,6 +56818,50 @@
    "resultados": null
   },
   {
+   "id": "2027-05-16-silla-iii-10k-ciutat-de-silla",
+   "nombre": "III 10K Ciutat de Silla",
+   "fecha": "2027-05-16",
+   "hora": null,
+   "poblacion": "Silla",
+   "provincia": "Valencia",
+   "comunidad": "valenciana",
+   "coords": [
+    39.3632,
+    -0.4113
+   ],
+   "modalidad": "asfalto",
+   "distancias_km": [
+    10.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://inscripciones.cronorunner.com/evento/iii-10k-ciutat-de-silla",
+   "cartel": null,
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Hora y cierre de inscripción en la ficha de Cronorunner"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "cronorunner",
+     "url": "https://inscripciones.cronorunner.com/evento/iii-10k-ciutat-de-silla"
+    }
+   ],
+   "resultados": {
+    "url": "https://inscripciones.cronorunner.com/eventos-pasados",
+    "tipo": "listado"
+   }
+  },
+  {
    "id": "2027-05-16-velez-blanco-iv-maimon-trail",
    "nombre": "IV Maimon Trail",
    "fecha": "2027-05-16",
@@ -55672,46 +56898,45 @@
    "resultados": null
   },
   {
-   "id": "2027-05-16-tortosa-lo-port-vertical",
-   "nombre": "Lo Port Vertical",
+   "id": "2027-05-16-planoles-la-batega-al-bac",
+   "nombre": "La Batega al bac",
    "fecha": "2027-05-16",
    "hora": null,
-   "poblacion": "Tortosa",
-   "provincia": "Tarragona",
+   "poblacion": "Planoles",
+   "provincia": "Girona",
    "comunidad": "cataluna",
    "coords": [
-    40.811,
-    0.5209
+    42.3148,
+    2.103
    ],
-   "modalidad": "montaña",
+   "modalidad": null,
    "distancias_km": [],
    "inscripcion_desde": null,
    "inscripcion_hasta": null,
-   "estado_fuente": null,
-   "url_inscripcion": "https://www.21kloport.cat/ca/lovertical-2/",
-   "cartel": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1371",
+   "cartel": "https://www.9hsports.cat/uploads/images/9hSports-6b28272c0210c.jpeg?v1.75",
    "precios": [],
-   "previos": [],
+   "previos": [
+    "Puntúa en: Campionat del Ripollès de Curses de Muntanya"
+   ],
    "avisos_calidad": [
     {
      "tipo": "pendiente_cartel",
-     "texto": "Inscripción y cierre en la web de la carrera"
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
     }
    ],
    "fecha_estimada": false,
    "prueba": null,
-   "estado": "desconocido",
+   "estado": "abierta",
    "calidad": "pendiente_cartel",
    "fuentes": [
     {
-     "id": "fca",
-     "url": "https://fcatletisme.cat/event/lo-port-vertical-2/"
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1371"
     }
    ],
-   "resultados": {
-    "url": "https://fcatletisme.cat/event/lo-port-vertical-2/",
-    "tipo": "carrera"
-   }
+   "resultados": null
   },
   {
    "id": "2027-05-16-posadas-san-isidro-running-de-posadas",
@@ -55750,6 +56975,87 @@
     {
      "id": "circuitos",
      "url": "https://www.carreraspopularescordoba.com"
+    }
+   ],
+   "resultados": null
+  },
+  {
+   "id": "2027-05-16-sant-gregori-sant-grau-trail",
+   "nombre": "Sant Grau Trail",
+   "fecha": "2027-05-16",
+   "hora": null,
+   "poblacion": "Sant Gregori",
+   "provincia": "Girona",
+   "comunidad": "cataluna",
+   "coords": [
+    41.991,
+    2.7565
+   ],
+   "modalidad": "trail",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1345",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1345"
+    }
+   ],
+   "resultados": null
+  },
+  {
+   "id": "2027-05-16-oris-trail-oris",
+   "nombre": "Trail Orís",
+   "fecha": "2027-05-16",
+   "hora": null,
+   "poblacion": "Orís",
+   "provincia": "Barcelona",
+   "comunidad": "cataluna",
+   "coords": [
+    42.0656,
+    2.2121
+   ],
+   "modalidad": "trail",
+   "distancias_km": [
+    12.0,
+    20.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1396",
+   "cartel": "https://www.9hsports.cat/uploads/images/9hSports-6b1eef67d6367.jpeg?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1396"
     }
    ],
    "resultados": null
@@ -56088,6 +57394,45 @@
    }
   },
   {
+   "id": "2027-05-22-barruera-caraamon-vertical-absoluta",
+   "nombre": "Caraamon Vertical Absoluta",
+   "fecha": "2027-05-22",
+   "hora": null,
+   "poblacion": "Barruera",
+   "provincia": "Lleida",
+   "comunidad": "cataluna",
+   "coords": [
+    42.5054,
+    0.8009
+   ],
+   "modalidad": "montaña",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1332",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1332"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-05-22-olula-del-rio-carrera-popular-de-olula-del-rio",
    "nombre": "Carrera Popular de Olula del Río",
    "fecha": "2027-05-22",
@@ -56124,6 +57469,84 @@
     {
      "id": "circuitos",
      "url": "https://carreraspopularesalmeria.com/"
+    }
+   ],
+   "resultados": null
+  },
+  {
+   "id": "2027-05-22-barruera-combo-trail-barruera",
+   "nombre": "Combo Trail Barruera",
+   "fecha": "2027-05-22",
+   "hora": null,
+   "poblacion": "Barruera",
+   "provincia": "Lleida",
+   "comunidad": "cataluna",
+   "coords": [
+    42.5054,
+    0.8009
+   ],
+   "modalidad": "trail",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1338",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1338"
+    }
+   ],
+   "resultados": null
+  },
+  {
+   "id": "2027-05-22-barruera-crono-escalada-boi-taull",
+   "nombre": "Crono Escalada Boí - Taüll",
+   "fecha": "2027-05-22",
+   "hora": null,
+   "poblacion": "Barruera",
+   "provincia": "Lleida",
+   "comunidad": "cataluna",
+   "coords": [
+    42.5054,
+    0.8009
+   ],
+   "modalidad": "montaña",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1337",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1337"
     }
    ],
    "resultados": null
@@ -56186,6 +57609,45 @@
     "url": "https://sportmaniacs.com/es/races/cross-de-santiso-2027#results",
     "tipo": "carrera"
    }
+  },
+  {
+   "id": "2027-05-22-barruera-repte-vertical-vall-de-boi",
+   "nombre": "Repte Vertical Vall de Boí",
+   "fecha": "2027-05-22",
+   "hora": null,
+   "poblacion": "Barruera",
+   "provincia": "Lleida",
+   "comunidad": "cataluna",
+   "coords": [
+    42.5054,
+    0.8009
+   ],
+   "modalidad": "montaña",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1339",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1339"
+    }
+   ],
+   "resultados": null
   },
   {
    "id": "2027-05-22-alberic-xxxi-volta-a-peu-alberic-la-carrera-de-la-mona",
@@ -56264,6 +57726,48 @@
     {
      "id": "circuitos",
      "url": "https://www.dipujaen.es"
+    }
+   ],
+   "resultados": null
+  },
+  {
+   "id": "2027-05-23-barruera-trail-comaminyana",
+   "nombre": "Trail Comaminyana",
+   "fecha": "2027-05-23",
+   "hora": null,
+   "poblacion": "Barruera",
+   "provincia": "Lleida",
+   "comunidad": "cataluna",
+   "coords": [
+    42.5054,
+    0.8009
+   ],
+   "modalidad": "trail",
+   "distancias_km": [
+    7.0,
+    13.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1333",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1333"
     }
    ],
    "resultados": null
@@ -57217,6 +58721,91 @@
    }
   },
   {
+   "id": "2027-05-30-ripoll-sant-amand-trail",
+   "nombre": "Sant Amand Trail",
+   "fecha": "2027-05-30",
+   "hora": null,
+   "poblacion": "Ripoll",
+   "provincia": "Girona",
+   "comunidad": "cataluna",
+   "coords": [
+    42.1982,
+    2.1932
+   ],
+   "modalidad": "trail",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1406",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [
+    "Puntúa en: Campionat del Ripollès de Curses de Muntanya"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1406"
+    }
+   ],
+   "resultados": null
+  },
+  {
+   "id": "2027-05-30-sant-hilari-sacalm-trail-guilleries",
+   "nombre": "Trail Guilleries",
+   "fecha": "2027-05-30",
+   "hora": null,
+   "poblacion": "Sant Hilari Sacalm",
+   "provincia": "Girona",
+   "comunidad": "cataluna",
+   "coords": [
+    41.8781,
+    2.5132
+   ],
+   "modalidad": "trail",
+   "distancias_km": [
+    11.0,
+    16.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1398",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [
+    "Puntúa en: Xtrail Cup"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1398"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-05-30-burgos-xii-carrera-10-km-cajaviva",
    "nombre": "XII Carrera 10 km Cajaviva",
    "fecha": "2027-05-30",
@@ -58145,6 +59734,50 @@
     "url": "https://www.dorsalchip.es/carrera/2027/6/12/Backyard_Ultra_Tragamillas.aspx#PanelResultados",
     "tipo": "carrera"
    }
+  },
+  {
+   "id": "2027-06-12-lles-lles-xtrail",
+   "nombre": "Lles Xtrail",
+   "fecha": "2027-06-12",
+   "hora": null,
+   "poblacion": "Lles",
+   "provincia": "Lleida",
+   "comunidad": "cataluna",
+   "coords": [
+    42.3904,
+    1.6876
+   ],
+   "modalidad": null,
+   "distancias_km": [
+    15.0,
+    30.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": "abierta",
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1316",
+   "cartel": "https://www.9hsports.cat/uploads/images/9hSports-6b17303b0c62f-foto.jpg?v1.75",
+   "precios": [],
+   "previos": [
+    "Puntúa en: Xtrail Cup"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "abierta",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1316"
+    }
+   ],
+   "resultados": null
   },
   {
    "id": "2027-06-12-chiva-x-amanece-por-chiva-maraton-nocturno",
@@ -59089,6 +60722,45 @@
     "url": "https://www.lineadesalida.net/resultados/ii-carrera-familiar-animal-el-campo-en-marcha",
     "tipo": "carrera"
    }
+  },
+  {
+   "id": "2027-06-19-pauls-nocturna-fredes-pauls",
+   "nombre": "Nocturna Fredes-Pauls",
+   "fecha": "2027-06-19",
+   "hora": null,
+   "poblacion": "Paüls",
+   "provincia": "Tarragona",
+   "comunidad": "cataluna",
+   "coords": [
+    40.9222,
+    0.3999
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1403",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1403"
+    }
+   ],
+   "resultados": null
   },
   {
    "id": "2027-06-19-almussafes-xxxviii-volta-a-peu-almussafes",
@@ -60487,6 +62159,45 @@
    }
   },
   {
+   "id": "2027-07-18-la-coma-port-del-comte-skyrace",
+   "nombre": "Port del Comte SkyRace",
+   "fecha": "2027-07-18",
+   "hora": null,
+   "poblacion": "La Coma",
+   "provincia": "Lleida",
+   "comunidad": "cataluna",
+   "coords": [
+    42.1758,
+    1.5914
+   ],
+   "modalidad": "montaña",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1305",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1305"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-07-18-chiclana-de-la-frontera-xxv-carrera-popular-playa-de-la-barrosa",
    "nombre": "XXV Carrera Popular Playa de la Barrosa",
    "fecha": "2027-07-18",
@@ -61840,6 +63551,47 @@
    "resultados": null
   },
   {
+   "id": "2027-08-28-ribes-de-freser-psr-st1-ribes-de-freser-nuria",
+   "nombre": "PSR ST1 | Ribes de Freser – Núria",
+   "fecha": "2027-08-28",
+   "hora": null,
+   "poblacion": "Ribes de Freser",
+   "provincia": "Girona",
+   "comunidad": "cataluna",
+   "coords": [
+    42.3057,
+    2.1678
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1383",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [
+    "Puntúa en: Pyrenees Stage Run"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1383"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-08-28-moron-de-almazan-soria-xi-carrera-popular-torre-de-moron",
    "nombre": "XI Carrera Popular Torre de Morón",
    "fecha": "2027-08-28",
@@ -61921,6 +63673,88 @@
    }
   },
   {
+   "id": "2027-08-29-queralbs-psr-st2-nuria-la-masella",
+   "nombre": "PSR ST2 | Núria – La Masella",
+   "fecha": "2027-08-29",
+   "hora": null,
+   "poblacion": "Queralbs",
+   "provincia": "Girona",
+   "comunidad": "cataluna",
+   "coords": [
+    42.3496,
+    2.1633
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1384",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [
+    "Puntúa en: Pyrenees Stage Run"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1384"
+    }
+   ],
+   "resultados": null
+  },
+  {
+   "id": "2027-08-30-guils-de-cerdanya-psr-st3-guils-de-cerdanya-encamp",
+   "nombre": "PSR ST3 | Guils de Cerdanya – Encamp",
+   "fecha": "2027-08-30",
+   "hora": null,
+   "poblacion": "Guils de Cerdanya",
+   "provincia": "Girona",
+   "comunidad": "cataluna",
+   "coords": [
+    42.4479,
+    1.8797
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1385",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [
+    "Puntúa en: Pyrenees Stage Run"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1385"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-08-31-pamplona-xxx-juegos-navarros-de-equitacion-adaptada-2026-27",
    "nombre": "XXX Juegos Navarros de Equitación Adaptada 2026-27",
    "fecha": "2027-08-31",
@@ -61956,6 +63790,88 @@
     "url": "https://web.rockthesport.com/es/event/xxx-juegos-navarros-de-equitacion-adaptada-2026-27",
     "tipo": "carrera"
    }
+  },
+  {
+   "id": "2027-09-02-tavascan-psr-st6-arinsal-tavascan",
+   "nombre": "PSR ST6 | Arinsal – Tavascan",
+   "fecha": "2027-09-02",
+   "hora": null,
+   "poblacion": "Tavascan",
+   "provincia": "Lleida",
+   "comunidad": "cataluna",
+   "coords": [
+    42.6437,
+    1.2565
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1388",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [
+    "Puntúa en: Pyrenees Stage Run"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1388"
+    }
+   ],
+   "resultados": null
+  },
+  {
+   "id": "2027-09-03-esterri-d-aneu-psr-st7-tavascan-esterri-d-aneu",
+   "nombre": "PSR ST7 | Tavascan – Esterri d’Àneu",
+   "fecha": "2027-09-03",
+   "hora": null,
+   "poblacion": "Esterri d'Àneu",
+   "provincia": "Lleida",
+   "comunidad": "cataluna",
+   "coords": [
+    42.6275,
+    1.1229
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1389",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [
+    "Puntúa en: Pyrenees Stage Run"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1389"
+    }
+   ],
+   "resultados": null
   },
   {
    "id": "2027-09-04-bollullos-par-del-condado-carrera-nocturna-ciudad-del-vino",
@@ -62154,6 +64070,90 @@
     {
      "id": "circuitos",
      "url": "https://fadmes.es/wp-content/uploads/2026/12/Calendario-Oficial-2027-V2.pdf"
+    }
+   ],
+   "resultados": null
+  },
+  {
+   "id": "2027-09-04-esterri-d-aneu-psr-st8-esterri-d-aneu-salardu",
+   "nombre": "PSR ST8 | Esterri d’Àneu – Salardú",
+   "fecha": "2027-09-04",
+   "hora": null,
+   "poblacion": "Esterri d'Àneu",
+   "provincia": "Lleida",
+   "comunidad": "cataluna",
+   "coords": [
+    42.6275,
+    1.1229
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1390",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [
+    "Puntúa en: Pyrenees Stage Run"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1390"
+    }
+   ],
+   "resultados": null
+  },
+  {
+   "id": "2027-09-04-saldes-pedraforca-xtrail",
+   "nombre": "Pedraforca Xtrail",
+   "fecha": "2027-09-04",
+   "hora": null,
+   "poblacion": "Saldes",
+   "provincia": "Barcelona",
+   "comunidad": "cataluna",
+   "coords": [
+    42.2288,
+    1.7349
+   ],
+   "modalidad": null,
+   "distancias_km": [
+    26.0
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1317",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [
+    "Puntúa en: Xtrail Cup"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1317"
     }
    ],
    "resultados": null
@@ -63227,6 +65227,47 @@
    "resultados": null
   },
   {
+   "id": "2027-09-26-alcanar-pujada-al-montsia",
+   "nombre": "Pujada al Montsià",
+   "fecha": "2027-09-26",
+   "hora": null,
+   "poblacion": "Alcanar",
+   "provincia": "Tarragona",
+   "comunidad": "cataluna",
+   "coords": [
+    40.5439,
+    0.4808
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1357",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [
+    "Puntúa en: Circuït de Curses per Muntanya de Terres de l'Ebre"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1357"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-09-26-picassent-x-picatrail",
    "nombre": "X Picatrail",
    "fecha": "2027-09-26",
@@ -63880,7 +65921,9 @@
     -4.4288
    ],
    "modalidad": "asfalto",
-   "distancias_km": [],
+   "distancias_km": [
+    6.0
+   ],
    "inscripcion_desde": "2026-10-06T00:00",
    "inscripcion_hasta": "2027-09-30T14:00",
    "estado_fuente": "abierta",
@@ -63897,6 +65940,10 @@
     {
      "id": "dorsalchip",
      "url": "https://www.dorsalchip.es/carrera/2027/10/3/XX_Carrera_Popular_Villa_de_Casabermeja.aspx"
+    },
+    {
+     "id": "olarivers",
+     "url": "https://olarivers.com/eventos/xx-carrera-popular-villa-de-casabermeja/"
     }
    ],
    "resultados": {
@@ -64021,6 +66068,117 @@
    "resultados": null
   },
   {
+   "id": "2027-10-09-navacerrada-gtp-2027",
+   "nombre": "Gtp 2027",
+   "fecha": "2027-10-09",
+   "hora": null,
+   "poblacion": "Navacerrada",
+   "provincia": "Madrid",
+   "comunidad": "madrid",
+   "coords": [
+    40.7285661,
+    -4.0146372
+   ],
+   "modalidad": "trail",
+   "distancias_km": [],
+   "inscripcion_desde": "2027-02-10T11:00",
+   "inscripcion_hasta": "2027-09-30T23:59",
+   "estado_fuente": null,
+   "url_inscripcion": "https://web.rockthesport.com/es/event/gtp-2027",
+   "cartel": "https://rtsfiles.blob.core.windows.net/manager/2549/library/root/c744e00f-1146-4da0-a1c9-225415b21a26.png",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "no_abierta",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "rockthesport",
+     "url": "https://web.rockthesport.com/es/event/gtp-2027"
+    }
+   ],
+   "resultados": {
+    "url": "https://web.rockthesport.com/es/event/gtp-2027",
+    "tipo": "carrera"
+   }
+  },
+  {
+   "id": "2027-10-09-navacerrada-gtp-relevos-2027",
+   "nombre": "Gtp Relevos 2027",
+   "fecha": "2027-10-09",
+   "hora": null,
+   "poblacion": "Navacerrada",
+   "provincia": "Madrid",
+   "comunidad": "madrid",
+   "coords": [
+    40.7285661,
+    -4.0146372
+   ],
+   "modalidad": "trail",
+   "distancias_km": [],
+   "inscripcion_desde": "2027-02-10T11:00",
+   "inscripcion_hasta": "2027-09-30T23:59",
+   "estado_fuente": null,
+   "url_inscripcion": "https://web.rockthesport.com/es/event/gtp-relevos-2027",
+   "cartel": "https://rtsfiles.blob.core.windows.net/manager/2549/library/root/ab955949-415c-4d18-b270-2424298869fd.png",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "no_abierta",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "rockthesport",
+     "url": "https://web.rockthesport.com/es/event/gtp-relevos-2027"
+    }
+   ],
+   "resultados": {
+    "url": "https://web.rockthesport.com/es/event/gtp-relevos-2027",
+    "tipo": "carrera"
+   }
+  },
+  {
+   "id": "2027-10-10-miraflores-de-la-sierra-tp60-2027",
+   "nombre": "Tp60 2027",
+   "fecha": "2027-10-10",
+   "hora": "07:30",
+   "poblacion": "Miraflores de la Sierra",
+   "provincia": "Madrid",
+   "comunidad": "madrid",
+   "coords": [
+    40.8114262,
+    -3.7657848
+   ],
+   "modalidad": "trail",
+   "distancias_km": [],
+   "inscripcion_desde": "2027-02-01T00:00",
+   "inscripcion_hasta": "2027-02-07T23:59",
+   "estado_fuente": null,
+   "url_inscripcion": "https://web.rockthesport.com/es/event/tp60-2027",
+   "cartel": "https://rtsfiles.blob.core.windows.net/manager/2549/library/root/caeb5531-385d-48d1-bc2c-1013cb982afc.png",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "no_abierta",
+   "calidad": "fuente",
+   "fuentes": [
+    {
+     "id": "rockthesport",
+     "url": "https://web.rockthesport.com/es/event/tp60-2027"
+    }
+   ],
+   "resultados": {
+    "url": "https://web.rockthesport.com/es/event/tp60-2027",
+    "tipo": "carrera"
+   }
+  },
+  {
    "id": "2027-10-10-estepona-maraton-de-estepona-jardin-de-la-costa-del-sol",
    "nombre": "Maratón de Estepona Jardin de la Costa del Sol",
    "fecha": "2027-10-10",
@@ -64116,6 +66274,47 @@
     "url": "https://sportmaniacs.com/es/races/22ordm-circuit-de-carreres-caixa-popular-ciutat-de-valncia#results",
     "tipo": "carrera"
    }
+  },
+  {
+   "id": "2027-10-10-la-pobla-de-massaluca-cursa-serra-de-les-fites",
+   "nombre": "Cursa Serra de les Fites",
+   "fecha": "2027-10-10",
+   "hora": null,
+   "poblacion": "La Pobla de Massaluca",
+   "provincia": "Tarragona",
+   "comunidad": "cataluna",
+   "coords": [
+    41.1822,
+    0.3539
+   ],
+   "modalidad": "asfalto",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1358",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [
+    "Puntúa en: Circuït de Curses per Muntanya de Terres de l'Ebre"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1358"
+    }
+   ],
+   "resultados": null
   },
   {
    "id": "2027-10-10-carratraca-cxm-alcaparain-trail",
@@ -64367,6 +66566,47 @@
    }
   },
   {
+   "id": "2027-10-15-ribes-de-freser-brama-stage-1-serra-cavallera",
+   "nombre": "Brama Stage 1 Serra Cavallera",
+   "fecha": "2027-10-15",
+   "hora": null,
+   "poblacion": "Ribes de Freser",
+   "provincia": "Girona",
+   "comunidad": "cataluna",
+   "coords": [
+    42.3057,
+    2.1678
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1380",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [
+    "Puntúa en: Brama Stage Run"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1380"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-10-16-algorfa-campionat-autonomic-individual-i-per-clubs-femecv-2027-elx",
    "nombre": "Campionat Autonòmic Individual i per Clubs FEMECV 2027, Elx",
    "fecha": "2027-10-16",
@@ -64522,6 +66762,47 @@
    }
   },
   {
+   "id": "2027-10-16-ribes-de-freser-brama-stage-2-vall-de-nuria",
+   "nombre": "Brama Stage 2 Vall de Nuria",
+   "fecha": "2027-10-16",
+   "hora": null,
+   "poblacion": "Ribes de Freser",
+   "provincia": "Girona",
+   "comunidad": "cataluna",
+   "coords": [
+    42.3057,
+    2.1678
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1381",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [
+    "Puntúa en: Brama Stage Run"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1381"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-10-16-el-puerto-de-santa-maria-media-maraton-21k-los-torunos",
    "nombre": "Media Maratón 21K - los Toruños",
    "fecha": "2027-10-16",
@@ -64673,6 +66954,47 @@
    "resultados": null
   },
   {
+   "id": "2027-10-17-ribes-de-freser-brama-stage-3-serra-d-estremera",
+   "nombre": "Brama Stage 3 Serra D'estremera",
+   "fecha": "2027-10-17",
+   "hora": null,
+   "poblacion": "Ribes de Freser",
+   "provincia": "Girona",
+   "comunidad": "cataluna",
+   "coords": [
+    42.3057,
+    2.1678
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1382",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [
+    "Puntúa en: Brama Stage Run"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1382"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-10-17-sevilla-carrera-casco-antiguo",
    "nombre": "Carrera Casco Antiguo",
    "fecha": "2027-10-17",
@@ -64798,6 +67120,47 @@
     "url": "https://inscripciones.cronorunner.com/eventos-pasados",
     "tipo": "listado"
    }
+  },
+  {
+   "id": "2027-10-17-roquetes-kmv-roquetes",
+   "nombre": "KMV Roquetes",
+   "fecha": "2027-10-17",
+   "hora": null,
+   "poblacion": "Roquetes",
+   "provincia": "Tarragona",
+   "comunidad": "cataluna",
+   "coords": [
+    40.8204,
+    0.5034
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1359",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [
+    "Puntúa en: Circuït de Curses per Muntanya de Terres de l'Ebre"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1359"
+    }
+   ],
+   "resultados": null
   },
   {
    "id": "2027-10-17-santa-marta-de-tormes-salamanca-xliii-media-maraton-diputacion-de-salamanca",
@@ -65334,6 +67697,86 @@
    "resultados": null
   },
   {
+   "id": "2027-10-24-matadepera-primera-marato-de-muntanya-de-catalunya",
+   "nombre": "Primera Marató de Muntanya de Catalunya",
+   "fecha": "2027-10-24",
+   "hora": null,
+   "poblacion": "Matadepera",
+   "provincia": "Barcelona",
+   "comunidad": "cataluna",
+   "coords": [
+    41.6012,
+    2.0275
+   ],
+   "modalidad": "montaña",
+   "distancias_km": [
+    42.195
+   ],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1349",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1349"
+    }
+   ],
+   "resultados": null
+  },
+  {
+   "id": "2027-10-24-la-selva-del-camp-selva-trail",
+   "nombre": "Selva Trail",
+   "fecha": "2027-10-24",
+   "hora": null,
+   "poblacion": "La Selva del Camp",
+   "provincia": "Tarragona",
+   "comunidad": "cataluna",
+   "coords": [
+    41.2146,
+    1.1378
+   ],
+   "modalidad": "trail",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1271",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1271"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-10-24-cuevas-del-becerro-vi-becerro-trail",
    "nombre": "VI Becerro Trail",
    "fecha": "2027-10-24",
@@ -65800,6 +68243,47 @@
     {
      "id": "circuitos",
      "url": "https://www.carreraspopularescordoba.com"
+    }
+   ],
+   "resultados": null
+  },
+  {
+   "id": "2027-11-07-mora-d-ebre-cursa-cami-de-sirga",
+   "nombre": "Cursa Camí de Sirga",
+   "fecha": "2027-11-07",
+   "hora": null,
+   "poblacion": "Móra d'Ebre",
+   "provincia": "Tarragona",
+   "comunidad": "cataluna",
+   "coords": [
+    41.0893,
+    0.6413
+   ],
+   "modalidad": "asfalto",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1360",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [
+    "Puntúa en: Circuït de Curses per Muntanya de Terres de l'Ebre"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1360"
     }
    ],
    "resultados": null
@@ -66847,6 +69331,45 @@
    "resultados": null
   },
   {
+   "id": "2027-11-20-castell-de-l-areny-roc-de-la-clusa-trail",
+   "nombre": "Roc de la Clusa Trail",
+   "fecha": "2027-11-20",
+   "hora": null,
+   "poblacion": "Castell de l'Areny",
+   "provincia": "Barcelona",
+   "comunidad": "cataluna",
+   "coords": [
+    42.1732,
+    1.9454
+   ],
+   "modalidad": "trail",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1402",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1402"
+    }
+   ],
+   "resultados": null
+  },
+  {
    "id": "2027-11-21-canada-real-soriana",
    "nombre": "Cañada Real Soriana",
    "fecha": "2027-11-21",
@@ -67168,6 +69691,47 @@
     "url": "https://inscripciones.cronorunner.com/eventos-pasados",
     "tipo": "listado"
    }
+  },
+  {
+   "id": "2027-11-28-benifallet-lo-pastisset",
+   "nombre": "Lo Pastisset",
+   "fecha": "2027-11-28",
+   "hora": null,
+   "poblacion": "Benifallet",
+   "provincia": "Tarragona",
+   "comunidad": "cataluna",
+   "coords": [
+    40.9741,
+    0.5173
+   ],
+   "modalidad": null,
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://www.9hsports.cat/ca/informacio_cursa/1361",
+   "cartel": "https://www.9hsports.cat/assets/frontend/images/poster-cursa.png?v1.75",
+   "precios": [],
+   "previos": [
+    "Puntúa en: Curcuït de Curses per Muntanya de Terres de l'Ebre 2023"
+   ],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción en la ficha de 9hSports"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "9hsports",
+     "url": "https://www.9hsports.cat/ca/informacio_cursa/1361"
+    }
+   ],
+   "resultados": null
   },
   {
    "id": "2027-11-28-moncada-xii-10k-y-5k-dinosauris-moncada",
@@ -68174,6 +70738,53 @@
    ],
    "resultados": {
     "url": "https://gesconchip.es/prueba/informacion/xv-san-silvestre-chiclanera",
+    "tipo": "carrera"
+   }
+  },
+  {
+   "id": "2027-12-31-telde-liga-ocr-canaria-2027",
+   "nombre": "Liga OCR Canaria 2027",
+   "fecha": "2027-12-31",
+   "hora": null,
+   "poblacion": "Telde",
+   "provincia": "Las Palmas",
+   "comunidad": "canarias",
+   "coords": [
+    27.9985,
+    -15.4167
+   ],
+   "modalidad": "obstáculos",
+   "distancias_km": [],
+   "inscripcion_desde": null,
+   "inscripcion_hasta": null,
+   "estado_fuente": null,
+   "url_inscripcion": "https://sportmaniacs.com/es/races/liga-ocr-canaria-2027",
+   "cartel": "https://s3.eu-west-1.amazonaws.com/sm-fotos.sportmaniacs.com/back/resize/1920x410x0_header_6b2fb73d-dcf8-4767-8475-fbeeac1f0249.png",
+   "precios": [
+    {
+     "nombre": "Cuota de inscripción Liga OCR Canaria",
+     "euros": 20.0
+    }
+   ],
+   "previos": [],
+   "avisos_calidad": [
+    {
+     "tipo": "pendiente_cartel",
+     "texto": "Cierre de inscripción no indicado en la ficha"
+    }
+   ],
+   "fecha_estimada": false,
+   "prueba": null,
+   "estado": "desconocido",
+   "calidad": "pendiente_cartel",
+   "fuentes": [
+    {
+     "id": "sportmaniacs",
+     "url": "https://sportmaniacs.com/es/races/liga-ocr-canaria-2027"
+    }
+   ],
+   "resultados": {
+    "url": "https://sportmaniacs.com/es/races/liga-ocr-canaria-2027#results",
     "tipo": "carrera"
    }
   },
@@ -69291,7 +71902,7 @@
      "nombre": "Xtreme - Sierra Sur 2027",
      "fecha": "2027-02-27",
      "poblacion": "Alcalá la Real",
-     "id": "2027-02-27-iv-x-treme-sierra-sur-2027",
+     "id": "2027-02-27-alcala-la-real-iv-x-treme-sierra-sur-2027",
      "proxima": null
     },
     {
@@ -69791,6 +72402,105 @@
   }
  ],
  "pasadas": [
+  {
+   "id": "2026-12-28-parres-xii-carrera-de-los-inocentes-2026",
+   "nombre": "XII Carrera de los Inocentes 2026",
+   "fecha": "2026-12-28",
+   "hora": "17:00",
+   "poblacion": "Parres",
+   "provincia": "Asturias",
+   "comunidad": "asturias",
+   "modalidad": "asfalto",
+   "fuentes": [
+    {
+     "id": "rockthesport",
+     "url": "https://web.rockthesport.com/es/event/xii-carrera-de-los-inocentes-2026"
+    }
+   ],
+   "resultados": {
+    "url": "https://web.rockthesport.com/es/event/xii-carrera-de-los-inocentes-2026",
+    "tipo": "carrera"
+   }
+  },
+  {
+   "id": "2026-12-28-carlet-x-sant-silvestre-ciutat-de-carlet",
+   "nombre": "X Sant Silvestre Ciutat de Carlet",
+   "fecha": "2026-12-28",
+   "poblacion": "Carlet",
+   "provincia": "Valencia",
+   "comunidad": "valenciana",
+   "modalidad": "asfalto",
+   "fuentes": [
+    {
+     "id": "cronorunner",
+     "url": "https://inscripciones.cronorunner.com/evento/x-sant-silvestre-ciutat-de-carlet"
+    }
+   ],
+   "resultados": {
+    "url": "https://inscripciones.cronorunner.com/eventos-pasados",
+    "tipo": "listado"
+   }
+  },
+  {
+   "id": "2026-12-28-alhendin-vii-carrera-san-silvestre-alhendin-2026",
+   "nombre": "VII Carrera San Silvestre Alhendin 2026",
+   "fecha": "2026-12-28",
+   "hora": "18:00",
+   "poblacion": "Alhendin",
+   "provincia": "Granada",
+   "comunidad": "andalucia",
+   "modalidad": "asfalto",
+   "distancias_km": [
+    3.0
+   ],
+   "fuentes": [
+    {
+     "id": "globaltempo",
+     "url": "https://www.global-tempo.com/carreras.php?id=3325"
+    }
+   ],
+   "resultados": {
+    "url": "https://www.global-tempo.com/servicios.php#resultados",
+    "tipo": "listado"
+   }
+  },
+  {
+   "id": "2026-12-28-valladolid-pucela-sansil",
+   "nombre": "Pucela Sansil",
+   "fecha": "2026-12-28",
+   "poblacion": "Valladolid",
+   "provincia": "Valladolid",
+   "comunidad": "castilla-y-leon",
+   "fuentes": [
+    {
+     "id": "fetacyl",
+     "url": "https://www.fetacyl.org/pucela-sansil-2/"
+    }
+   ],
+   "resultados": {
+    "url": "https://www.fetacyl.org/listado-resultados/",
+    "tipo": "listado"
+   }
+  },
+  {
+   "id": "2026-12-28-alhendin-pasacalles-andarines-alhendin-no-competitiva",
+   "nombre": "Pasacalles Andarines Alhendin (no Competitiva)",
+   "fecha": "2026-12-28",
+   "hora": "17:00",
+   "poblacion": "Alhendin",
+   "provincia": "Granada",
+   "comunidad": "andalucia",
+   "fuentes": [
+    {
+     "id": "globaltempo",
+     "url": "https://www.global-tempo.com/carreras.php?id=3326"
+    }
+   ],
+   "resultados": {
+    "url": "https://www.global-tempo.com/servicios.php#resultados",
+    "tipo": "listado"
+   }
+  },
   {
    "id": "2026-12-27-monover-xxxvi-san-silvestre-monovera",
    "nombre": "XXXVI San Silvestre Monovera",

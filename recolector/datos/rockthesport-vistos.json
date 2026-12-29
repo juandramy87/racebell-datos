@@ -2261,6 +2261,11 @@
   "provincia": "Barcelona",
   "fecha": "2026-11-15"
  },
+ "cabrales-vertical-2027": {
+  "espana": true,
+  "provincia": "Asturias",
+  "fecha": "2027-03-13"
+ },
  "caco-per-el-tea": {
   "espana": true,
   "provincia": "Barcelona",
@@ -4749,6 +4754,11 @@
   "provincia": "Madrid",
   "fecha": "2026-10-09"
  },
+ "gtp-2027": {
+  "espana": true,
+  "provincia": "Madrid",
+  "fecha": "2027-10-09"
+ },
  "gtp-kids-2026": {
   "espana": true,
   "provincia": "Madrid",
@@ -4758,6 +4768,11 @@
   "espana": true,
   "provincia": "Madrid",
   "fecha": "2026-10-09"
+ },
+ "gtp-relevos-2027": {
+  "espana": true,
+  "provincia": "Madrid",
+  "fecha": "2027-10-09"
  },
  "guadassuar-contra-el-cancer-2025": {
   "espana": true,
@@ -8286,6 +8301,11 @@
   "v3": true,
   "motivo": "fuera de España o sin provincia: Preinscripcion Iroman Lanzarote (None)"
  },
+ "preinscripcion-tp60-2027": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: Preinscripcion Tp60 2027 (None)"
+ },
  "premono-2026": {
   "espana": false,
   "v3": true,
@@ -9829,6 +9849,11 @@
   "espana": true,
   "provincia": "Madrid",
   "fecha": "2026-10-11"
+ },
+ "tp60-2027": {
+  "espana": true,
+  "provincia": "Madrid",
+  "fecha": "2027-10-10"
  },
  "tractorismo-race-2026": {
   "espana": true,
