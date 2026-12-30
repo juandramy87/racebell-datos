@@ -1553,6 +1553,11 @@
   "lon": -0.8111
  },
  "cudillero|asturias": null,
+ "cuerva|toledo": {
+  "provincia": "Toledo",
+  "lat": 39.6639,
+  "lon": -4.2103
+ },
  "cuervo de sevilla el|sevilla": {
   "provincia": "Sevilla",
   "lat": 37.0617,
@@ -4418,6 +4423,11 @@
   "lat": 41.5198,
   "lon": 2.2537
  },
+ "santa maria de palautordera|barcelona": {
+  "provincia": "Barcelona",
+  "lat": 41.6938,
+  "lon": 2.4442
+ },
  "santa marta de tormes salamanca|salamanca": {
   "provincia": "Salamanca",
   "lat": 40.9492,
@@ -4759,6 +4769,11 @@
   "lat": 37.7702,
   "lon": -3.8972
  },
+ "torredembarra|tarragona": {
+  "provincia": "Tarragona",
+  "lat": 41.1462,
+  "lon": 1.396
+ },
  "torreguil|murcia": {
   "provincia": "Murcia",
   "lat": 37.8869,
@@ -5071,6 +5086,11 @@
   "provincia": "Lleida",
   "lat": 42.3797,
   "lon": 1.1614
+ },
+ "vilanova del cami|barcelona": {
+  "provincia": "Barcelona",
+  "lat": 41.5625,
+  "lon": 1.6398
  },
  "vilanova i la geltru|barcelona": {
   "provincia": "Barcelona",

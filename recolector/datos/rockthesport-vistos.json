@@ -1492,6 +1492,11 @@
   "provincia": "Lleida",
   "fecha": "2027-02-07"
  },
+ "akelarre-ml-2027": {
+  "espana": true,
+  "provincia": "Gipuzkoa",
+  "fecha": "2027-04-03"
+ },
  "alameda-trail-2026": {
   "espana": false,
   "motivo": "coordenadas fuera del municipio del nombre"
@@ -6908,6 +6913,11 @@
   "v3": true,
   "motivo": "fuera de España o sin provincia: Lesakako Mendi Lasterketa 2026 (None)"
  },
+ "lesakako-mendi-lasterketa-2027": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: Lesakako Mendi Lasterketa 2027 (None)"
+ },
  "lesakako-vii-zubigaineko-kros-herrikoia": {
   "espana": true,
   "provincia": "Navarra",
@@ -7319,6 +7329,11 @@
   "provincia": "Asturias",
   "fecha": "2026-07-04"
  },
+ "mds-edp-desafio-somiedo-2027": {
+  "espana": true,
+  "provincia": "Asturias",
+  "fecha": "2027-07-03"
+ },
  "medalla-finisher-circuito-nacional-de-running-pdc-sevilla-13-diciembre-2026": {
   "espana": true,
   "provincia": "Sevilla",
@@ -7338,6 +7353,11 @@
   "espana": true,
   "provincia": "Navarra",
   "fecha": "2026-03-29"
+ },
+ "media-extreme-2027": {
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Media Extreme 2027 (Ciclismo)"
  },
  "media-maraton-fundacion-puertos-2025": {
   "espana": true,
@@ -8582,6 +8602,11 @@
   "provincia": "Valladolid",
   "fecha": "2026-11-07"
  },
+ "rocodromo-alvaro-paredes-izquierdo-semana-0401-al-0901": {
+  "espana": true,
+  "provincia": "Valladolid",
+  "fecha": "2027-01-09"
+ },
  "rocodromo-alvaro-paredes-izquierdo-semana-0405-al-0805": {
   "espana": true,
   "provincia": "Valladolid",
@@ -9234,6 +9259,11 @@
   "provincia": "Asturias",
   "fecha": "2026-07-04"
  },
+ "sds-edp-desafio-somiedo-2027": {
+  "espana": true,
+  "provincia": "Asturias",
+  "fecha": "2027-07-03"
+ },
  "sedavi-contra-el-cancer-2026": {
   "espana": true,
   "provincia": "Valencia",
@@ -9415,9 +9445,9 @@
   "fecha": "2026-05-03"
  },
  "socio": {
-  "espana": true,
-  "provincia": "A Coruña",
-  "fecha": "2026-12-31"
+  "espana": false,
+  "v3": true,
+  "motivo": "circuito o temporada, no una carrera: Faite Soci@"
  },
  "solicitud-centro-de-tecnificacion-de-carreras-por-montana-2026": {
   "espana": true,
@@ -10588,6 +10618,11 @@
   "espana": true,
   "provincia": "Asturias",
   "fecha": "2026-07-04"
+ },
+ "utds-edp-desafio-somiedo-2027": {
+  "espana": true,
+  "provincia": "Asturias",
+  "fecha": "2027-07-03"
  },
  "utiel-contra-el-cancer-2026": {
   "espana": true,
