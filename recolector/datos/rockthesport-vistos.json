@@ -5094,6 +5094,11 @@
   "provincia": "Navarra",
   "fecha": "2026-05-02"
  },
+ "ibaigorri27": {
+  "espana": false,
+  "v3": true,
+  "motivo": "no es a pie: Ibaigorri27 (Ciclismo)"
+ },
  "ibarrako-vi-mendi-martxa": {
   "espana": true,
   "provincia": "Gipuzkoa",
@@ -5181,6 +5186,11 @@
   "espana": true,
   "provincia": "Albacete",
   "fecha": "2027-07-10"
+ },
+ "ii-backyard-alcaniz-memorial-rafa-esteruelas": {
+  "espana": true,
+  "provincia": "Teruel",
+  "fecha": "2027-04-17"
  },
  "ii-basotik-zikloturista-martxa-89-km": {
   "espana": true,
@@ -10478,6 +10488,11 @@
   "provincia": "Bizkaia",
   "fecha": "2026-05-30"
  },
+ "ubidestroi-trail-2027": {
+  "espana": true,
+  "provincia": "Bizkaia",
+  "fecha": "2027-05-29"
+ },
  "ultra-trail-bcn": {
   "espana": true,
   "provincia": "Barcelona",
@@ -10989,6 +11004,11 @@
   "espana": true,
   "provincia": "Madrid",
   "fecha": "2026-03-21"
+ },
+ "vi-carrera-popular-el-canaveral-madrid-2026-10k-5k-y-carreras-infantiles-corre-para-dar-vida": {
+  "espana": true,
+  "provincia": "Madrid",
+  "fecha": "2027-10-03"
  },
  "vi-carrera-por-la-ictiosis": {
   "espana": false,

@@ -1,11 +1,84 @@
 {
+"https://alcanzatumeta.es/17a-diez-millas-costa-blanca-2027": {
+"km": [
+8.0,
+16.0,
+16.5
+],
+"visto": "2026-12-31"
+},
+"https://alcanzatumeta.es/carrera-solidaria-corriendo-con-assido-2027": {
+"km": [
+8.3
+],
+"visto": "2026-12-31"
+},
+"https://alcanzatumeta.es/florarun-2027": {
+"km": [
+5.0,
+10.0
+],
+"visto": "2026-12-31"
+},
+"https://alcanzatumeta.es/ii-navirun-santomera": {
+"km": [
+2.5,
+5.0
+],
+"visto": "2026-12-31"
+},
+"https://alcanzatumeta.es/ii-trail-el-aguilon-2027": {
+"km": [
+22.0,
+42.195,
+46.0
+],
+"visto": "2026-12-31"
+},
 "https://alcanzatumeta.es/metcon-bigastro-games-xperience-2027": {
 "km": [],
 "visto": "2026-12-28"
 },
+"https://alcanzatumeta.es/oxox-vertical-chinte-trail-2027": {
+"km": [
+6.0
+],
+"visto": "2026-12-31"
+},
+"https://alcanzatumeta.es/san-silvestre-de-murcia-2026": {
+"km": [
+6.5
+],
+"visto": "2026-12-31"
+},
+"https://alcanzatumeta.es/v-chinte-trail-2027": {
+"km": [
+13.0,
+22.0,
+35.0
+],
+"visto": "2026-12-31"
+},
+"https://alcanzatumeta.es/vii-backyard-los-montesinos-2027": {
+"km": [],
+"visto": "2026-12-31"
+},
+"https://alcanzatumeta.es/xii-carrera-del-nino-2027": {
+"km": [
+5.0,
+10.0
+],
+"visto": "2026-12-31"
+},
 "https://alcanzatumeta.es/xiii-san-jorge-dragon-kid-cross": {
 "km": [],
 "visto": "2026-12-28"
+},
+"https://alcanzatumeta.es/xvii-san-silvestre-cieza-2026": {
+"km": [
+5.8
+],
+"visto": "2026-12-31"
 },
 "https://atletismo.gal/competicions/a-trintaeundoce-san-silvestre-naronesa-2026/": {
 "km": [],
@@ -160,10 +233,6 @@
 ],
 "visto": "2026-12-28"
 },
-"https://deportime.es/events/xii-san-silvestre-mengibarena-memorial-ruben/": {
-"km": [],
-"visto": "2026-12-27"
-},
 "https://deportime.es/events/xiv-legua-urbana-nocturna-la-bellota-aceites-virgen-de-la-encina-banos-de-la-encina-953/": {
 "km": [
 5.25
@@ -194,7 +263,7 @@
 },
 "https://fcatletisme.cat/event/campionat-de-catalunya-de-milla-10a-milla-urbana-ciutat-de-badalona/": {
 "km": [],
-"visto": "2026-12-23"
+"visto": "2026-12-31"
 },
 "https://fcatletisme.cat/event/campionat-de-catalunya-de-trail-pujada-vertical-vertical-trail-bergueda-2/": {
 "km": [],
@@ -260,10 +329,6 @@
 30.0
 ],
 "visto": "2026-12-20"
-},
-"https://gesconchip.es/prueba/informacion/xiv-san-silvestre-chiclanera": {
-"km": [],
-"visto": "2026-12-27"
 },
 "https://gesconchip.es/prueba/informacion/xlv-carrera-urbana-ciudad-de-chiclana": {
 "km": [],
@@ -341,6 +406,17 @@
 23.0
 ],
 "visto": "2026-12-21"
+},
+"https://gotrail.run/es/carrera/backyard-los-montesinos": {
+"km": [
+3.0,
+5.0,
+6.706,
+8.0,
+50.0,
+100.0
+],
+"visto": "2026-12-31"
 },
 "https://gotrail.run/es/carrera/campionato-xunta-de-galicia-de-campo-a-traves-absoluto": {
 "km": [],
@@ -508,7 +584,7 @@
 },
 "https://gotrail.run/es/carrera/eurobec-running-badajoz": {
 "km": [],
-"visto": "2026-12-24"
+"visto": "2026-12-31"
 },
 "https://gotrail.run/es/carrera/extreme-filabres-trail": {
 "km": [],
@@ -680,7 +756,7 @@
 },
 "https://gotrail.run/es/carrera/trofeo-amigos-del-atletismo-de-valdemoro": {
 "km": [],
-"visto": "2026-12-24"
+"visto": "2026-12-31"
 },
 "https://gotrail.run/es/carrera/ultra-mediterrania": {
 "km": [],
@@ -708,10 +784,6 @@
 ],
 "visto": "2026-12-20"
 },
-"https://inscrik.com/evento/san-silvestre-vegas-del-genil-2026/": {
-"km": [],
-"visto": "2026-12-28"
-},
 "https://inscrik.com/evento/sendero-solidario-fines-2027/": {
 "km": [],
 "visto": "2026-12-27"
@@ -719,13 +791,6 @@
 "https://inscrik.com/evento/xiv-carrera-popular-ruta-de-los-secaderos-2027/": {
 "km": [
 7.5
-],
-"visto": "2026-12-20"
-},
-"https://inscripcion.kirolprobak.com/inscripcion/25-azpeitiko-sansilbestrie/": {
-"km": [
-3.0,
-6.0
 ],
 "visto": "2026-12-20"
 },
@@ -744,6 +809,28 @@
 "https://inscripcion.kirolprobak.com/inscripcion/xvii-san-silvestre-sport-mundi-hondarribia/": {
 "km": [],
 "visto": "2026-12-27"
+},
+"https://inscripciones.chronotrackcanarias.com/inscripcion/berserker-xtreme-race-tacoronte-2027/": {
+"km": [
+5.0,
+10.0
+],
+"visto": "2026-12-31"
+},
+"https://inscripciones.chronotrackcanarias.com/inscripcion/carrera-nocturna-santiago-del-teide-2027/": {
+"km": [
+5.0,
+7.0
+],
+"visto": "2026-12-31"
+},
+"https://inscripciones.chronotrackcanarias.com/inscripcion/trail-ruta-del-gofio-mencey-2027/": {
+"km": [
+6.0,
+10.0,
+18.0
+],
+"visto": "2026-12-31"
 },
 "https://inscripciones.croniussport.es/inscripcion/la-sonrisa-de-rafa-vertikal/": {
 "km": [],
@@ -968,17 +1055,19 @@
 ],
 "visto": "2026-12-27"
 },
-"https://olarivers.com/eventos/cxm-el-burgo-turon-trail/": {
-"km": [
-32.0
-],
-"visto": "2026-12-29"
-},
-"https://olarivers.com/eventos/i-carrera-san-silvestre-de-ecija/": {
+"https://montureventos.com/eventos/carrera-de-navidad-de-olula-del-rio/": {
 "km": [
 5.0
 ],
-"visto": "2026-12-29"
+"visto": "2026-12-31"
+},
+"https://montureventos.com/eventos/iii-cxm-vertical-el-saliente/": {
+"km": [],
+"visto": "2026-12-31"
+},
+"https://montureventos.com/eventos/iv-cxm-en-edad-escolar-y-ii-cxm-el-saliente/": {
+"km": [],
+"visto": "2026-12-31"
 },
 "https://olarivers.com/eventos/iii-carrera-infantil-trail-villa-de-el-bosque/": {
 "km": [],
@@ -987,37 +1076,6 @@
 "https://olarivers.com/eventos/iv-carrera-solidaria-ruta-091-huelva/": {
 "km": [],
 "visto": "2026-12-24"
-},
-"https://olarivers.com/eventos/vi-carrera-popular-ilipula-minor/": {
-"km": [
-9.0
-],
-"visto": "2026-12-29"
-},
-"https://olarivers.com/eventos/viii-san-silvestre-real-club-mediterraneo-2026/": {
-"km": [
-7.5
-],
-"visto": "2026-12-29"
-},
-"https://olarivers.com/eventos/xiii-cxm-alhaurin-de-la-torre-la-conquista-del-paraiso/": {
-"km": [
-12.63,
-25.0
-],
-"visto": "2026-12-29"
-},
-"https://olarivers.com/eventos/xx-carrera-popular-villa-de-casabermeja/": {
-"km": [
-6.0
-],
-"visto": "2026-12-29"
-},
-"https://olarivers.com/eventos/xxxiv-carrera-popular-ruta-carlos-iii/": {
-"km": [
-26.0
-],
-"visto": "2026-12-29"
 },
 "https://soriatletismo.com/competiciones/ver/570/x-san-vilviestre-royana": {
 "km": [],
@@ -1039,21 +1097,9 @@
 "km": [],
 "visto": "2026-12-28"
 },
-"https://web.girona.cat/ssilvestre": {
-"km": [
-5.0
-],
-"visto": "2026-12-20"
-},
 "https://web.rockthesport.com/es/event/xiii-san-silvestre-estella-lizarra": {
 "km": [],
 "visto": "2026-12-27"
-},
-"https://www.321go.es/Carrera/Detail/588-xxxixtotalenergiessansilvestreavilesina": {
-"km": [
-5.6
-],
-"visto": "2026-12-20"
 },
 "https://www.321go.es/Carrera/Detail/593-sansilvestreciudaddeoviedo2026": {
 "km": [
@@ -1170,10 +1216,6 @@
 "km": [],
 "visto": "2026-12-29"
 },
-"https://www.9hsports.cat/ca/informacio_cursa/1373": {
-"km": [],
-"visto": "2026-12-29"
-},
 "https://www.9hsports.cat/ca/informacio_cursa/1378": {
 "km": [],
 "visto": "2026-12-29"
@@ -1238,15 +1280,33 @@
 "km": [],
 "visto": "2026-12-29"
 },
+"https://www.alcanzatumeta.es/inscrip-previa.php?id=1291494": {
+"km": [],
+"visto": "2026-12-31"
+},
+"https://www.athleticevents.net/cursa/22a-cursa-sant-silvestre-de-tarragona-542": {
+"km": [
+5.0,
+10.0
+],
+"visto": "2026-12-31"
+},
+"https://www.athleticevents.net/cursa/8a-sant-silvestre-solidaria-l-arboc-banyeres-546": {
+"km": [
+5.0,
+10.0
+],
+"visto": "2026-12-31"
+},
+"https://www.atletismo-ext.com/es/actividad-1207/vii-san-silvestre-montijana": {
+"km": [],
+"visto": "2026-12-31"
+},
 "https://www.atletismo-ext.com/es/actividad-1216/41c2ba-cross-vuelta-al-baluarte": {
 "km": [],
 "visto": "2026-12-27"
 },
 "https://www.atletismo-ext.com/es/actividad-1217/san-silvestre-dombenitense": {
-"km": [],
-"visto": "2026-12-27"
-},
-"https://www.atletismo-ext.com/es/actividad-1219/xviii-san-silvestre-de-merida": {
 "km": [],
 "visto": "2026-12-27"
 },
@@ -1270,14 +1330,6 @@
 "km": [],
 "visto": "2026-12-27"
 },
-"https://www.avaibooksports.com/inscripcion/17o-quedada-runera-portillo/": {
-"km": [],
-"visto": "2026-12-27"
-},
-"https://www.avaibooksports.com/inscripcion/42o-cross-rondilla-las-12-uvas/": {
-"km": [],
-"visto": "2026-12-27"
-},
 "https://www.avaibooksports.com/inscripcion/45-san-silvestre-promueve-palencia/": {
 "km": [],
 "visto": "2026-12-27"
@@ -1286,17 +1338,6 @@
 "km": [
 7.5,
 16.0
-],
-"visto": "2026-12-20"
-},
-"https://www.avaibooksports.com/inscripcion/san-silvestre-iscariense-2026/": {
-"km": [],
-"visto": "2026-12-27"
-},
-"https://www.avaibooksports.com/inscripcion/san-silvestre-macedonica-2026/": {
-"km": [
-5.0,
-10.0
 ],
 "visto": "2026-12-20"
 },
@@ -1311,10 +1352,6 @@
 23.0
 ],
 "visto": "2026-12-20"
-},
-"https://www.avaibooksports.com/inscripcion/v-san-silvestre-villareja/": {
-"km": [],
-"visto": "2026-12-27"
 },
 "https://www.avaibooksports.com/inscripcion/xi-san-silvestre-toresana/": {
 "km": [],
@@ -1331,10 +1368,6 @@
 "visto": "2026-12-27"
 },
 "https://www.avaibooksports.com/inscripcion/xiii-cayon-trail-2027/": {
-"km": [],
-"visto": "2026-12-27"
-},
-"https://www.avaibooksports.com/inscripcion/xiii-san-silvestre-alaejana-2026/": {
 "km": [],
 "visto": "2026-12-27"
 },
@@ -1363,10 +1396,6 @@
 ],
 "visto": "2026-12-27"
 },
-"https://www.avaibooksports.com/inscripcion/xvi-san-silvestre-santibanez-de-vidriales/": {
-"km": [],
-"visto": "2026-12-27"
-},
 "https://www.avaibooksports.com/inscripcion/xx-san-silvestre-arevalense-memorial-noemi-saez-diaz/": {
 "km": [],
 "visto": "2026-12-27"
@@ -1377,7 +1406,63 @@
 },
 "https://www.avaibooksports.com/inscripcion/xxvii-cross-popular-san-blas-fresno-el-viejo/": {
 "km": [],
-"visto": "2026-12-24"
+"visto": "2026-12-31"
+},
+"https://www.babelsport.com/evento/1-carrera-popular-a-golpe-de-timbre-2027/": {
+"km": [
+5.0
+],
+"visto": "2026-12-31"
+},
+"https://www.babelsport.com/evento/Ronald-2027/": {
+"km": [
+5.0
+],
+"visto": "2026-12-31"
+},
+"https://www.babelsport.com/evento/barqueros-2027/": {
+"km": [
+14.0
+],
+"visto": "2026-12-31"
+},
+"https://www.babelsport.com/evento/i-carrera-solidaria-ruta-091-de-alcantarilla/": {
+"km": [
+5.0
+],
+"visto": "2026-12-31"
+},
+"https://www.babelsport.com/evento/invierno-alquerias-2027/": {
+"km": [
+5.4
+],
+"visto": "2026-12-31"
+},
+"https://www.babelsport.com/evento/novelda-modernista-2027/": {
+"km": [
+7.5,
+15.0
+],
+"visto": "2026-12-31"
+},
+"https://www.babelsport.com/evento/quiero-crecer-2026/": {
+"km": [
+5.0
+],
+"visto": "2026-12-31"
+},
+"https://www.babelsport.com/evento/xiii-carrera-popular-solidaria-a-favor-de-prometeo-2027/": {
+"km": [
+7.0
+],
+"visto": "2026-12-31"
+},
+"https://www.babelsport.com/evento/xxviii-carrera-san-silvestre-de-bullas-2026/": {
+"km": [
+3.0,
+5.0
+],
+"visto": "2026-12-31"
 },
 "https://www.biguesiriells.cat/ca/actualitat-2/noticies-2/participa-cursa-igualtat-1881.htm": {
 "km": [
@@ -1522,12 +1607,11 @@
 ],
 "visto": "2026-12-28"
 },
-"https://www.clubcarmonapaez.com/carrera/1638": {
+"https://www.clubcarmonapaez.com/carrera/1750": {
 "km": [
-4.7,
 8.0
 ],
-"visto": "2026-12-20"
+"visto": "2026-12-31"
 },
 "https://www.clubcarmonapaez.com/carrera/1754": {
 "km": [
@@ -1542,6 +1626,12 @@
 54.0
 ],
 "visto": "2026-12-20"
+},
+"https://www.clubcarmonapaez.com/carrera/1757": {
+"km": [
+10.0
+],
+"visto": "2026-12-31"
 },
 "https://www.clubcarmonapaez.com/carrera/1766": {
 "km": [
@@ -1559,11 +1649,35 @@
 },
 "https://www.corredorespopulares.es/inscripcion/circuito_cross_miguel_rios/index.php": {
 "km": [],
-"visto": "2026-12-23"
+"visto": "2026-12-31"
+},
+"https://www.corredorespopulares.es/inscripcion/cross_san_pablo/index.php": {
+"km": [
+5.0
+],
+"visto": "2026-12-31"
+},
+"https://www.corredorespopulares.es/inscripcion/guadajoz/index.php": {
+"km": [
+10.0
+],
+"visto": "2026-12-31"
 },
 "https://www.corredorespopulares.es/inscripcion/milla_urbana_casariche/index.php": {
 "km": [],
 "visto": "2026-12-28"
+},
+"https://www.corredorespopulares.es/inscripcion/muro_filipides/index.php": {
+"km": [
+10.0
+],
+"visto": "2026-12-31"
+},
+"https://www.corredorespopulares.es/inscripcion/santaella_reyes/index.php": {
+"km": [
+7.5
+],
+"visto": "2026-12-31"
 },
 "https://www.cronofinisher.com/evento/44a-san-silvestre-bastetana/": {
 "km": [
@@ -1574,18 +1688,6 @@
 "https://www.cronofinisher.com/evento/ii-ivafit-challenge/": {
 "km": [
 5.5
-],
-"visto": "2026-12-20"
-},
-"https://www.cronofinisher.com/evento/iii-san-silvestre-fuente-de-cantos/": {
-"km": [
-3.8
-],
-"visto": "2026-12-20"
-},
-"https://www.cronofinisher.com/evento/ix-carrera-san-silvestre-huesa-2026/": {
-"km": [
-5.0
 ],
 "visto": "2026-12-20"
 },
@@ -1609,41 +1711,19 @@
 ],
 "visto": "2026-12-20"
 },
-"https://www.cruzandolameta.es/pruebas/san-silvestre-vegas-del-genil-2026/": {
-"km": [
-5.0
-],
-"visto": "2026-12-20"
-},
-"https://www.dorsalchip.es/carrera/2026/12/30/VIII_SAN_SILVESTRE_REAL_CLUB_MEDITERRANEO_2026.aspx": {
+"https://www.dorsal21.com/": {
 "km": [],
-"visto": "2026-12-29"
+"visto": "2026-12-31"
 },
 "https://www.dorsalchip.es/carrera/2026/12/31/I_Carrera_San_Silvestre_Solidaria_Villanueva_de_Algaidas.aspx": {
 "km": [],
 "visto": "2026-12-27"
 },
-"https://www.dorsalchip.es/carrera/2027/1/10/XIII_CxM_Alhaurin_de_la_Torre_La_Conquista_del_Paraiso.aspx": {
-"km": [],
-"visto": "2026-12-29"
-},
-"https://www.dorsalchip.es/carrera/2027/1/17/XXXIV_CARRERA_POPULAR_RUTA_CARLOS_III.aspx": {
-"km": [],
-"visto": "2026-12-29"
-},
 "https://www.dorsalchip.es/carrera/2027/1/23/CARRERA_NOCTURNA_SAN_ANTON.aspx": {
 "km": [],
 "visto": "2026-12-27"
 },
-"https://www.dorsalchip.es/carrera/2027/1/3/I_Carrera_San_Silvestre_de_Ecija.aspx": {
-"km": [],
-"visto": "2026-12-29"
-},
 "https://www.dorsalchip.es/carrera/2027/1/3/I_Carrera_de_Reyes.aspx": {
-"km": [],
-"visto": "2026-12-27"
-},
-"https://www.dorsalchip.es/carrera/2027/10/3/XX_Carrera_Popular_Villa_de_Casabermeja.aspx": {
 "km": [],
 "visto": "2026-12-27"
 },
@@ -1679,14 +1759,6 @@
 "km": [],
 "visto": "2026-12-27"
 },
-"https://www.dorsalchip.es/carrera/2027/2/21/El_Burgo_Turon_Trail_2027.aspx": {
-"km": [],
-"visto": "2026-12-29"
-},
-"https://www.dorsalchip.es/carrera/2027/2/21/VI_Carrera_Popular_Ilipula_Minor.aspx": {
-"km": [],
-"visto": "2026-12-29"
-},
 "https://www.dorsalchip.es/carrera/2027/2/6/CxM_Acebuche_Kids.aspx": {
 "km": [],
 "visto": "2026-12-28"
@@ -1713,7 +1785,7 @@
 },
 "https://www.dorsalchip.es/carrera/2027/3/27/X_CxM_Villa_de_Casares.aspx": {
 "km": [],
-"visto": "2026-12-24"
+"visto": "2026-12-31"
 },
 "https://www.dorsalchip.es/carrera/2027/3/6/Rustica_Race.aspx": {
 "km": [],
@@ -1882,6 +1954,20 @@
 ],
 "visto": "2026-12-20"
 },
+"https://www.elitechip.net/es/competiciones/viii-trailrunning-palma-sky-line-2027": {
+"km": [
+10.0,
+18.6
+],
+"visto": "2026-12-31"
+},
+"https://www.elitechip.net/es/competiciones/x-cursa-son-espases-2027": {
+"km": [
+4.7,
+8.1
+],
+"visto": "2026-12-31"
+},
 "https://www.elitechip.net/es/competiciones/xi-cursa-del-8-i-mig-2027": {
 "km": [
 8.7
@@ -1905,6 +1991,78 @@
 10.2
 ],
 "visto": "2026-12-20"
+},
+"https://www.faib.es/competicions/28449/": {
+"km": [],
+"visto": "2026-12-31"
+},
+"https://www.faib.es/competicions/28725/": {
+"km": [],
+"visto": "2026-12-31"
+},
+"https://www.faib.es/competicions/28984/": {
+"km": [],
+"visto": "2026-12-31"
+},
+"https://www.faib.es/competicions/29108/": {
+"km": [],
+"visto": "2026-12-31"
+},
+"https://www.faib.es/competicions/29109/": {
+"km": [],
+"visto": "2026-12-31"
+},
+"https://www.faib.es/competicions/29137/": {
+"km": [],
+"visto": "2026-12-31"
+},
+"https://www.faib.es/competicions/29231/": {
+"km": [],
+"visto": "2026-12-31"
+},
+"https://www.faib.es/competicions/29282/": {
+"km": [],
+"visto": "2026-12-31"
+},
+"https://www.faib.es/competicions/29327/": {
+"km": [],
+"visto": "2026-12-31"
+},
+"https://www.faib.es/competicions/29328/": {
+"km": [],
+"visto": "2026-12-31"
+},
+"https://www.faib.es/competicions/29329/": {
+"km": [],
+"visto": "2026-12-31"
+},
+"https://www.faib.es/competicions/29330/": {
+"km": [],
+"visto": "2026-12-31"
+},
+"https://www.faib.es/competicions/29331/": {
+"km": [],
+"visto": "2026-12-31"
+},
+"https://www.faib.es/competicions/29350/": {
+"km": [],
+"visto": "2026-12-31"
+},
+"https://www.faib.es/competicions/29357/": {
+"km": [],
+"visto": "2026-12-31"
+},
+"https://www.faib.es/competicions/29362/": {
+"km": [],
+"visto": "2026-12-31"
+},
+"https://www.faib.es/competicions/29390/": {
+"km": [],
+"visto": "2026-12-31"
+},
+"https://www.faib.es/competicions/29393/": {
+"km": [],
+"visto": "2026-12-31"
 },
 "https://www.fcatle.com/evento/31122026/": {
 "km": [],
@@ -2110,10 +2268,6 @@
 "km": [],
 "visto": "2026-12-27"
 },
-"https://www.global-tempo.com/carreras.php?id=3322": {
-"km": [],
-"visto": "2026-12-27"
-},
 "https://www.global-tempo.com/carreras.php?id=3329": {
 "km": [
 12.0,
@@ -2174,6 +2328,12 @@
 ],
 "visto": "2026-12-20"
 },
+"https://www.holaislascanarias.com/eventos/tenerife/san-silvestre-golden-mile-2026/": {
+"km": [
+5.0
+],
+"visto": "2026-12-31"
+},
 "https://www.holaislascanarias.com/eventos/tenerife/xliii-san-silvestre-lagunera/": {
 "km": [
 5.6
@@ -2183,12 +2343,6 @@
 "https://www.iter5.cat/inscripcions/formCursa.php?id=2313": {
 "km": [],
 "visto": "2026-12-27"
-},
-"https://www.jaberga.com/santsilvestre": {
-"km": [
-5.0
-],
-"visto": "2026-12-23"
 },
 "https://www.lineadesalida.net/carreras/animal-archena-paraiso-nocturno": {
 "km": [
@@ -2232,9 +2386,11 @@
 ],
 "visto": "2026-12-20"
 },
-"https://www.lineadesalida.net/carreras/san-silvestre-infantil-torrelamata-2026": {
-"km": [],
-"visto": "2026-12-29"
+"https://www.lineadesalida.net/carreras/san-silvestre-cartagena-2026": {
+"km": [
+5.0
+],
+"visto": "2026-12-31"
 },
 "https://www.lineadesalida.net/carreras/v-backyard-ultra-cartagena": {
 "km": [
@@ -2282,13 +2438,39 @@
 "km": [],
 "visto": "2026-12-27"
 },
+"https://www.pinilladelvalle.org/event/san-silvestre-pinillana/": {
+"km": [],
+"visto": "2026-12-31"
+},
 "https://www.rockthesport.com/es/evento/-san-silvestre-de-lerin-2026": {
 "km": [],
 "visto": "2026-12-27"
 },
+"https://www.runnink.com/evento/iv-carrera-popular-tu-meta-m-s-solidaria/144": {
+"km": [
+6.8
+],
+"visto": "2026-12-31"
+},
+"https://www.runnink.com/evento/iv-cross-virgen-de-f-tima/149": {
+"km": [
+9.0
+],
+"visto": "2026-12-31"
+},
+"https://www.runnink.com/evento/reset-running/138": {
+"km": [
+10.0
+],
+"visto": "2026-12-31"
+},
 "https://www.runnink.com/evento/vii-eco-cross-parque-del-guadalete/153": {
 "km": [],
 "visto": "2026-12-25"
+},
+"https://www.runnink.com/evento/xi-fan-pin/139": {
+"km": [],
+"visto": "2026-12-31"
 },
 "https://www.runnink.com/evento/xiii-carrera-solidaria-don-bosco/145": {
 "km": [],
@@ -2297,6 +2479,10 @@
 "https://www.runnink.com/evento/xlvii-carrera-popular-d-a-de-andaluc-a/152": {
 "km": [],
 "visto": "2026-12-25"
+},
+"https://www.runnink.com/evento/xxxi-carrera-popular-puerto-menesteo/154": {
+"km": [],
+"visto": "2026-12-31"
 },
 "https://www.sansilvestrecolmenarviejo.com/": {
 "km": [
@@ -2313,13 +2499,20 @@
 "km": [],
 "visto": "2026-12-27"
 },
-"https://www.youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8926": {
-"km": [],
-"visto": "2026-12-27"
+"https://www.valdeolmos-alalpardo.org/evento/17-de-enero-xv-edicion-trail-del-serrucho-inscripciones-abiertas/": {
+"km": [
+14.0,
+25.0
+],
+"visto": "2026-12-31"
 },
 "https://www.youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8930": {
 "km": [],
 "visto": "2026-12-27"
+},
+"https://www.youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9006": {
+"km": [],
+"visto": "2026-12-31"
 },
 "https://www.youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9083": {
 "km": [
@@ -2338,5 +2531,9 @@
 "https://xipgroc.cat/ca/curses/OlesaOTM_infantils_2027/sub-20-18/inscripcio/2007-2010?layout=false": {
 "km": [],
 "visto": "2026-12-27"
+},
+"https://xipgroc.cat/ca/curses/Reis2027/yayorun/inscripcio/500m?layout=false": {
+"km": [],
+"visto": "2026-12-31"
 }
 }

@@ -242,6 +242,11 @@
   "lat": 40.54,
   "lon": -3.6358
  },
+ "alcolea del rio|sevilla": {
+  "provincia": "Sevilla",
+  "lat": 37.6146,
+  "lon": -5.6684
+ },
  "alcorcon|madrid": {
   "provincia": "Madrid",
   "lat": 40.3493,
@@ -4107,6 +4112,11 @@
   "lat": 36.6229,
   "lon": -6.36
  },
+ "rua a|ourense": {
+  "provincia": "Ourense",
+  "lat": 42.2878,
+  "lon": -7.8603
+ },
  "rubio el|sevilla": {
   "provincia": "Sevilla",
   "lat": 37.3557,
@@ -4397,6 +4407,7 @@
   "lat": 41.911,
   "lon": 2.1886
  },
+ "santa eularia des riu|baleares": null,
  "santa fe|granada": {
   "provincia": "Granada",
   "lat": 37.1895,
