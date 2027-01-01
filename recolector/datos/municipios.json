@@ -365,6 +365,11 @@
   "lat": 37.0608,
   "lon": -3.709
  },
+ "alicante santa pola|alicante": {
+  "provincia": "Alicante",
+  "lat": 38.1957,
+  "lon": -0.5573
+ },
  "alicante|alicante": {
   "provincia": "Alicante",
   "lat": 38.3436,
@@ -1136,6 +1141,7 @@
   "lat": 40.0926,
   "lon": -4.1213
  },
+ "camarinas|a coruna": null,
  "camas|sevilla": {
   "provincia": "Sevilla",
   "lat": 37.402,
@@ -1347,6 +1353,7 @@
  },
  "castello de la plana|castellon": null,
  "castellon de la plana|castellon": null,
+ "castellon|castellon": null,
  "castelltercol|barcelona": {
   "provincia": "Barcelona",
   "lat": 41.7503,
@@ -3423,6 +3430,11 @@
   "lon": -7.7758
  },
  "o pino|a coruna": null,
+ "o porrino|pontevedra": {
+  "provincia": "Pontevedra",
+  "lat": 42.136,
+  "lon": -8.6265
+ },
  "o porto do son|a coruna": null,
  "ogassa|girona": {
   "provincia": "Girona",
@@ -3490,6 +3502,7 @@
   "lon": -2.4222
  },
  "onda|castellon": null,
+ "onis|asturias": null,
  "ontinyent|valencia": {
   "provincia": "Valencia",
   "lat": 38.8209,
@@ -3518,6 +3531,7 @@
  },
  "oropesa del mar|castellon": null,
  "oroso sigueiro|a coruna": null,
+ "oroso|a coruna": null,
  "osuna|sevilla": {
   "provincia": "Sevilla",
   "lat": 37.2374,
@@ -4081,6 +4095,11 @@
   "lat": 37.3082,
   "lon": -6.5979
  },
+ "rois|a coruna": {
+  "provincia": "A Coruña",
+  "lat": 43.3052,
+  "lon": -8.2456
+ },
  "romancos|guadalajara": null,
  "ronda|malaga": {
   "provincia": "Málaga",
@@ -4148,6 +4167,11 @@
   "lon": -8.2771
  },
  "sagunto sagunt|valencia": {
+  "provincia": "Valencia",
+  "lat": 39.6793,
+  "lon": -0.2786
+ },
+ "sagunto|valencia": {
   "provincia": "Valencia",
   "lat": 39.6793,
   "lon": -0.2786
@@ -4392,6 +4416,7 @@
   "lat": 41.4519,
   "lon": 2.2081
  },
+ "santa comba|a coruna": null,
  "santa cruz de la zarza|toledo": {
   "provincia": "Toledo",
   "lat": 39.9813,
@@ -4866,6 +4891,7 @@
   "lat": 37.7698,
   "lon": -1.5025
  },
+ "touro|a coruna": null,
  "tous|valencia": {
   "provincia": "Valencia",
   "lat": 39.1398,
