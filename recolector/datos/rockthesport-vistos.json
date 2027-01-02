@@ -63,6 +63,11 @@
   "espana": false,
   "motivo": "no es a pie: Galdakaoko II. Akuatloi Txikia"
  },
+ "-iii-trail-del-tornicho": {
+  "espana": false,
+  "v3": true,
+  "motivo": "fuera de España o sin provincia: III Trail del Tornicho (None)"
+ },
  "-iii-y-iv-copa-de-espana-skimo-aramon-cerler-xxvi-cronoescalada-memorial-del-recuerdo-y-iii-open-spr": {
   "espana": false,
   "v3": true,
@@ -5378,6 +5383,11 @@
   "espana": true,
   "provincia": "Zaragoza",
   "fecha": "2026-05-16"
+ },
+ "ii-trail-ojos-negros": {
+  "espana": true,
+  "provincia": "Teruel",
+  "fecha": "2027-04-17"
  },
  "ii-vertical-hermano-pedro": {
   "espana": false,
@@ -12368,6 +12378,11 @@
   "espana": false,
   "v3": true,
   "motivo": "fuera de España o sin provincia: XIX Carrera Solidaria Capitán Duque (None)"
+ },
+ "xix-cross-popular-virgen-de-la-paz-cintruenigo": {
+  "espana": true,
+  "provincia": "Navarra",
+  "fecha": "2027-01-23"
  },
  "xix-media-maraton-comarca-jadraque": {
   "espana": false,

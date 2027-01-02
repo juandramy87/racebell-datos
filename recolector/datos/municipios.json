@@ -4121,6 +4121,11 @@
   "lat": 42.2632,
   "lon": 3.1755
  },
+ "rossello|lleida": {
+  "provincia": "Lleida",
+  "lat": 41.6946,
+  "lon": 0.5923
+ },
  "rota chipiona|cadiz": {
   "provincia": "Cádiz",
   "lat": 36.6138,

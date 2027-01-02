@@ -1,4 +1,10 @@
 {
+"http://www.corresolidaris.org/cursadereis/": {
+"km": [
+5.0
+],
+"visto": "2027-01-02"
+},
 "https://alcanzatumeta.es/17a-diez-millas-costa-blanca-2027": {
 "km": [
 8.0,
@@ -57,6 +63,12 @@
 "km": [],
 "visto": "2026-12-31"
 },
+"https://alcanzatumeta.es/vii-carrera-popular-virgen-del-mar": {
+"km": [
+7.5
+],
+"visto": "2027-01-02"
+},
 "https://alcanzatumeta.es/xii-carrera-del-nino-2027": {
 "km": [
 5.0,
@@ -82,7 +94,7 @@
 },
 "https://atletismo.gal/competicions/campionato-xunta-de-galicia-de-campo-a-traves-sub14-sub12-sub10-2027-xxx-memorial-alejandro-lorenzo/": {
 "km": [],
-"visto": "2026-12-26"
+"visto": "2027-01-02"
 },
 "https://atletismo.gal/competicions/gala-do-trail-running-galego-2026/": {
 "km": [],
@@ -112,6 +124,10 @@
 "km": [],
 "visto": "2027-01-01"
 },
+"https://atletismo.gal/competicions/viii-trail-e-andaina-ribeiras-do-tambre/": {
+"km": [],
+"visto": "2027-01-02"
+},
 "https://atletismo.gal/competicions/xii-campionato-xunta-de-galicia-de-trail-running-classic-absoluto-master/": {
 "km": [],
 "visto": "2027-01-01"
@@ -126,7 +142,7 @@
 },
 "https://atletismo.gal/competicions/xl-campionato-xunta-de-galicia-de-campo-a-traves-master/": {
 "km": [],
-"visto": "2026-12-26"
+"visto": "2027-01-02"
 },
 "https://atletismo.gal/competicions/xliii-carreira-popular-san-xiao/": {
 "km": [],
@@ -451,6 +467,10 @@
 "km": [],
 "visto": "2027-01-01"
 },
+"https://gotrail.run/es/carrera/cross-internacional-juan-muguerza-elgoibar": {
+"km": [],
+"visto": "2027-01-02"
+},
 "https://gotrail.run/es/carrera/cross-mellaria-fuente-obejuna": {
 "km": [
 5.0
@@ -460,20 +480,6 @@
 "https://gotrail.run/es/carrera/cross-popular-do-concello-de-boboras-ourense": {
 "km": [],
 "visto": "2026-12-28"
-},
-"https://gotrail.run/es/carrera/cross-principe-de-espana": {
-"km": [
-5.0,
-15.0,
-21.0,
-29.0,
-214.0
-],
-"visto": "2026-12-21"
-},
-"https://gotrail.run/es/carrera/cursa-i-marxa-mascarats": {
-"km": [],
-"visto": "2026-12-26"
 },
 "https://gotrail.run/es/carrera/cxm-corbones-trail-la-puebla-de-cazalla": {
 "km": [],
@@ -567,15 +573,6 @@
 ],
 "visto": "2026-12-30"
 },
-"https://gotrail.run/es/carrera/iberica-backyard-ultra-masters": {
-"km": [
-5.0,
-12.0,
-20.0,
-29.0
-],
-"visto": "2026-12-27"
-},
 "https://gotrail.run/es/carrera/jimera-tres-trails": {
 "km": [],
 "visto": "2026-12-28"
@@ -597,10 +594,6 @@
 28.0
 ],
 "visto": "2026-12-21"
-},
-"https://gotrail.run/es/carrera/lupiana-trail": {
-"km": [],
-"visto": "2026-12-28"
 },
 "https://gotrail.run/es/carrera/marxa-dels-castells-de-la-segarra": {
 "km": [],
@@ -635,7 +628,7 @@
 },
 "https://gotrail.run/es/carrera/sierra-blanca-trail": {
 "km": [],
-"visto": "2026-12-26"
+"visto": "2027-01-02"
 },
 "https://gotrail.run/es/carrera/sobrepuny-trail": {
 "km": [],
@@ -705,10 +698,6 @@
 "https://gotrail.run/es/carrera/trofeo-amigos-del-atletismo-de-valdemoro": {
 "km": [],
 "visto": "2026-12-31"
-},
-"https://gotrail.run/es/carrera/ultra-mediterrania": {
-"km": [],
-"visto": "2026-12-28"
 },
 "https://gotrail.run/es/carrera/ultra-montseny": {
 "km": [],
@@ -975,15 +964,15 @@
 "km": [],
 "visto": "2027-01-01"
 },
+"https://iter5.cat/inscripcions/formCursa.php?id=1990": {
+"km": [],
+"visto": "2027-01-02"
+},
 "https://iter5.cat/inscripcions/formCursa.php?id=2165": {
 "km": [],
 "visto": "2026-12-27"
 },
 "https://lamitjaasi.org/inici/": {
-"km": [],
-"visto": "2026-12-30"
-},
-"https://llam.cat/crematorrons": {
 "km": [],
 "visto": "2026-12-30"
 },
@@ -1631,6 +1620,12 @@
 "km": [],
 "visto": "2026-12-27"
 },
+"https://www.dorsalchip.es/carrera/2027/3/14/IV_Carrera_Solidaria_McArthurGlen.aspx": {
+"km": [
+5.0
+],
+"visto": "2027-01-02"
+},
 "https://www.dorsalchip.es/carrera/2027/3/14/IX_Trail_Cartama.aspx": {
 "km": [],
 "visto": "2026-12-27"
@@ -1885,10 +1880,6 @@
 "km": [],
 "visto": "2026-12-31"
 },
-"https://www.federacionaragonesadeatletismo.com/22o-carrera-campo-a-traves-castillazuelo-el-pueyo-local/": {
-"km": [],
-"visto": "2026-12-27"
-},
 "https://www.federacionaragonesadeatletismo.com/cross-san-sebastian-la-almunia-auton-3/": {
 "km": [],
 "visto": "2026-12-27"
@@ -2084,11 +2075,11 @@
 },
 "https://www.holaislascanarias.com/eventos/la-palma/reventon-kids/": {
 "km": [],
-"visto": "2026-12-26"
+"visto": "2027-01-02"
 },
 "https://www.holaislascanarias.com/eventos/la-palma/reventon-trail-el-paso-2027/": {
 "km": [],
-"visto": "2026-12-26"
+"visto": "2027-01-02"
 },
 "https://www.iter5.cat/inscripcions/formCursa.php?id=2313": {
 "km": [],
@@ -2248,9 +2239,5 @@
 "https://xipgroc.cat/ca/curses/OlesaOTM_infantils_2027/sub-20-18/inscripcio/2007-2010?layout=false": {
 "km": [],
 "visto": "2026-12-27"
-},
-"https://xipgroc.cat/ca/curses/Reis2027/yayorun/inscripcio/500m?layout=false": {
-"km": [],
-"visto": "2026-12-31"
 }
 }
